@@ -169,7 +169,7 @@ body.dark .guide-card h4{color:var(--text)}
 .master-btn.on{background:var(--master-bg);color:var(--master-text);border-color:var(--master-border)}
 
 /* Isolated Swipe Stage */
-.swipe-stage{touch-action:pan-y;user-select:none;padding:4px 0 6px;border-radius:12px}
+.swipe-stage{touch-action:pan-y;user-select:text;-webkit-user-select:text;padding:4px 0 6px;border-radius:12px}
 @keyframes swipeInLeft{from{opacity:.25;transform:translateX(26px)}to{opacity:1;transform:translateX(0)}}
 @keyframes swipeInRight{from{opacity:.25;transform:translateX(-26px)}to{opacity:1;transform:translateX(0)}}
 .swipe-anim-left{animation:swipeInLeft .2s cubic-bezier(.22,1,.36,1)}
