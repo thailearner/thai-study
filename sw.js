@@ -1,7 +1,10 @@
-const CACHE_NAME = 'thai-study-v36';
+const CACHE_NAME = 'thai-study-v37';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './data-words.js',
+  './data-sentences.js',
+  './data-grammar.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
