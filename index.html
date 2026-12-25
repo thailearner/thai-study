@@ -1212,6 +1212,7 @@ function toggleCurrentMastered(){
   if(ms.has(th)){ms.delete(th);saveMasteredSet(ms);_syncMasterWordBtn(window.currentWord);_showToast('암기 완료를 해제했어요.',1800)}
   else{ms.add(th);saveMasteredSet(ms);_syncMasterWordBtn(window.currentWord);recordStudyActivity();_showToast('암기 완료로 표시했어요 ✓',1800)}
   let f=document.getElementById('categoryFilter');if(f)renderThemeProgress(f.value);
+  if(onlyUnmastered)renderWords(false,false);
   updateHome();
 }
 function getSavedSents(){try{return JSON.parse(localStorage.getItem('thaiStudySavedSents')||'[]')}catch(e){return[]}}
@@ -1228,6 +1229,9 @@ function toggleCurrentSavedSent(){
   let arr=getSavedSents();
   if(arr.includes(s.thai)){arr=arr.filter(x=>x!==s.thai);localStorage.setItem('thaiStudySavedSents',JSON.stringify(arr));_syncSaveSentBtn(s);_showToast('문장 북마크를 해제했어요.',1800)}
   else{arr.push(s.thai);localStorage.setItem('thaiStudySavedSents',JSON.stringify(arr));_syncSaveSentBtn(s);_showToast('문장을 북마크했어요 ★',1800)}
+  _initSentenceCats();
+  let f=document.getElementById('sentenceCatFilter');
+  if(f&&f.value==='__BOOKMARK__')renderSentence(false,false);
 }
 function _animateStage(id,dir){
   let el=document.getElementById(id);if(!el)return;
