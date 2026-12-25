@@ -1,10 +1,12 @@
-const CACHE_NAME = 'thai-study-v39-1';
-const CORE_ASSETS = [
+const CACHE_NAME = 'thai-study-v40';
+const REQUIRED_ASSETS = [
   './',
   './index.html',
   './data-words.js',
   './data-sentences.js',
-  './data-grammar.js',
+  './data-grammar.js'
+];
+const OPTIONAL_ASSETS = [
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -13,9 +15,16 @@ const CORE_ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
-  self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).catch(() => {})
+    caches.open(CACHE_NAME).then(async (cache) => {
+      // Required core files: if any fails, abort installation cleanly
+      await cache.addAll(REQUIRED_ASSETS);
+      // Optional assets (manifest, icons): cache individually, allow failure
+      await Promise.allSettled(
+        OPTIONAL_ASSETS.map((asset) => cache.add(asset).catch(() => {}))
+      );
+      await self.skipWaiting();
+    })
   );
 });
 
