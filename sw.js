@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thai-study-v35-1';
+const CACHE_NAME = 'thai-study-v36';
 const CORE_ASSETS = [
   './',
   './index.html',
