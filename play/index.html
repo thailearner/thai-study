@@ -36,6 +36,9 @@
   --amber:#F59E0B;
   --amber-soft:#FEF3C7;
   --amber-ink:#9A5B04;
+  --purple:#8B5CF6;
+  --purple-soft:#F3E8FF;
+  --purple-ink:#5B21B6;
   --border:2px solid #1C1917;
   --shadow:0 4px 0 #1C1917;
   --shadow-sm:0 3px 0 #1C1917;
@@ -462,6 +465,28 @@ select:focus,input[type="text"]:focus{outline:none;background:#fff;box-shadow:0 
 }
 .modal-box h3{margin:0 0 10px;font-size:17px;font-weight:900}
 .modal-box ul{margin:0 0 14px;padding-left:18px;font-size:13px;line-height:1.65;color:#3F3A35}
+
+.btn-purple{background:var(--purple);color:#fff}
+.tag-purple{background:var(--purple-soft);color:var(--purple-ink)}
+.prog-amber{background:var(--amber)}
+.prog-purple{background:var(--purple)}
+.tk-amber{background:linear-gradient(135deg,#FFFFFF 60%, var(--amber-soft) 100%)}
+.tk-purple{background:linear-gradient(135deg,#FFFFFF 60%, var(--purple-soft) 100%)}
+.tk-ico.c-amber{background:var(--amber)}
+.tk-ico.c-purple{background:var(--purple)}
+.ox-stage{background:var(--amber-soft);border:var(--border);border-radius:18px;padding:22px 14px;text-align:center;margin:10px 0 14px}
+.ox-thai{font-family:'Sarabun',sans-serif;font-size:36px;font-weight:700;line-height:1.3;color:var(--ink)}
+.ox-eq{font-size:13px;font-weight:800;color:var(--amber-ink);margin:10px 0 6px}
+.ox-meaning{font-size:22px;font-weight:900;color:var(--ink);line-height:1.35}
+.ox-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.ox-btn{padding:18px 10px;border-radius:18px;border:var(--border);box-shadow:var(--shadow);font-family:'Outfit',sans-serif;font-size:34px;font-weight:900;cursor:pointer;transition:transform .08s ease,box-shadow .08s ease}
+.ox-btn:active:not(:disabled){transform:translateY(4px);box-shadow:0 0 0 #1C1917}
+.ox-btn-o{background:var(--mint);color:#fff}
+.ox-btn-x{background:var(--coral);color:#fff}
+.hearts-bar{font-size:18px;letter-spacing:3px;color:var(--coral);font-weight:900}
+.reply-bubble{background:var(--purple-soft);border:var(--border);border-radius:18px;padding:16px 14px;margin:10px 0 12px;text-align:center}
+.reply-q-th{font-family:'Sarabun',sans-serif;font-size:23px;font-weight:700;color:var(--ink);line-height:1.5}
+.reply-q-ko{font-size:13.5px;color:var(--purple-ink);font-weight:700;margin-top:6px}
 </style>
 </head>
 <body>
@@ -522,10 +547,36 @@ select:focus,input[type="text"]:focus{outline:none;background:#fff;box-shadow:0 
         <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
       </div>
       <div class="tk-body">
-        <span class="tag tag-mint en">60s TIME ATTACK · 239 PAIRS</span>
+        <span class="tag tag-mint en">60s TIME ATTACK · 263 PAIRS</span>
         <div class="tk-title">60초 스피드 매칭</div>
         <div class="tk-desc">반대말·테마 단어 4×4 콤보 타임어택</div>
         <div class="tk-meta" id="homeMatchMeta"></div>
+      </div>
+      <div class="tk-go"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </button>
+
+    <button class="ticket tk-amber" onclick="openView('ox')">
+      <div class="tk-ico c-amber">
+        <svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><line x1="15" y1="8" x2="21" y2="16"/><line x1="21" y1="8" x2="15" y2="16"/></svg>
+      </div>
+      <div class="tk-body">
+        <span class="tag tag-amber en">NO TIMER · O/X SURVIVAL</span>
+        <div class="tk-title">O/X 단어 서바이벌</div>
+        <div class="tk-desc">시간 제한 없이 하트 3개로 도전하는 O/X 단어 판별</div>
+        <div class="tk-meta" id="homeOxMeta"></div>
+      </div>
+      <div class="tk-go"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+    </button>
+
+    <button class="ticket tk-purple" onclick="openView('reply')">
+      <div class="tk-ico c-purple">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </div>
+      <div class="tk-body">
+        <span class="tag tag-purple en">QUICK REPLY · 57 PAIRS</span>
+        <div class="tk-title">티키타카 실전 대화</div>
+        <div class="tk-desc">상대방의 태국어 말을 듣고 가장 자연스러운 응답 고르기</div>
+        <div class="tk-meta" id="homeReplyMeta"></div>
       </div>
       <div class="tk-go"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
     </button>
@@ -570,9 +621,9 @@ select:focus,input[type="text"]:focus{outline:none;background:#fff;box-shadow:0 
     <div class="card">
       <label class="small" for="earPoolSel"><b>출제 범위</b></label>
       <select id="earPoolSel">
-        <option value="all">전체 미니멀 페어 (114세트 · 255단어)</option>
-        <option value="t">성조만 구분하기 (63세트 · 같은 모음 길이)</option>
-        <option value="l">장단음 + 성조 구분하기 (51세트)</option>
+        <option value="all">전체 미니멀 페어 (274세트 · 672단어)</option>
+        <option value="t">성조만 구분하기 (120세트 · 같은 모음 길이)</option>
+        <option value="l">장단음 + 성조 구분하기 (154세트)</option>
       </select>
       <label class="small" for="earCountSel"><b>문제 수</b></label>
       <select id="earCountSel">
@@ -819,13 +870,12 @@ select:focus,input[type="text"]:focus{outline:none;background:#fff;box-shadow:0 
       <label class="small" for="matchDeckSel"><b>매칭 덱 선택</b></label>
       <select id="matchDeckSel">
         <option value="ts_wrong">★ Thai Study 오답 단어 복습</option>
-        <option value="ant">[반대말] 239쌍 · 태국어 대 반대말</option>
-        <option value="★ 초보 필수 200">[뜻 매칭] 초보 필수 200</option>
+        <option value="ant">[반대말] 263쌍 · 태국어 대 반대말</option>
+        <option value="★ 초보 필수 단어">[뜻 매칭] 초보 필수 단어 400</option>
         <option value="★ 일상 고빈도 200">[뜻 매칭] 일상 고빈도 200</option>
         <option value="★ 여행 생존 150">[뜻 매칭] 여행 생존 150</option>
         <option value="★ 감정·회화 150">[뜻 매칭] 감정·회화 150</option>
-        <option value="★ 드라마·구어 100">[뜻 매칭] 드라마·구어 100</option>
-        <option value="all">[뜻 매칭] 전체 3,300단어</option>
+        <option value="all">[뜻 매칭] 전체 5,000단어</option>
       </select>
       <label class="toggle-row" id="matchAntHintRow">
         <span>반대말 카드에 작은 한국어 뜻 힌트 표시</span>
@@ -877,6 +927,166 @@ select:focus,input[type="text"]:focus{outline:none;background:#fff;box-shadow:0 
       <div class="row" style="margin-top:14px">
         <button class="btn btn-mint" onclick="startMatchGame()">다시 60초 도전</button>
         <button class="btn btn-soft" onclick="exitMatchGame()">덱 바꾸기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== GAME 4: O/X SURVIVAL (AMBER, NO TIMER) ===== -->
+<section id="sec-ox" class="hidden">
+  <div id="oxIntro">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="openView('home')">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>홈
+      </button>
+      <h2>O/X 단어 서바이벌</h2>
+      <span class="qnum"></span>
+    </div>
+    <div class="card">
+      <label class="small" for="oxDeckSel"><b>출제 덱 선택</b></label>
+      <select id="oxDeckSel">
+        <option value="all">전체 5,000단어</option>
+        <option value="ts_wrong">★ Thai Study 오답 단어</option>
+        <option value="★ 초보 필수 단어">초보 필수 단어 400</option>
+        <option value="★ 일상 고빈도 200">일상 고빈도 200</option>
+        <option value="★ 여행 생존 150">여행 생존 150</option>
+        <option value="★ 감정·회화 150">감정·회화 150</option>
+      </select>
+      <label class="toggle-row">
+        <span>문제 나올 때 태국어 발음 자동 재생</span>
+        <input type="checkbox" id="oxAutoSpeak">
+      </label>
+      <div class="rules-strip">
+        <span class="tag tag-amber">시간 제한 없음</span>
+        <span class="tag tag-coral">하트 3개 서바이벌</span>
+        <span class="tag tag-mint">연속 정답 기록</span>
+      </div>
+      <button class="btn btn-amber" style="width:100%" onclick="startOxGame()">서바이벌 시작</button>
+    </div>
+  </div>
+
+  <div id="oxGame" class="hidden">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="exitOxGame()">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>종료
+      </button>
+      <h2>O/X 서바이벌</h2>
+      <span class="hearts-bar" id="oxHearts">♥♥♥</span>
+    </div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="tag tag-amber en" id="oxScoreBadge">SCORE 0</span>
+        <span class="en" style="font-size:12.5px;font-weight:800;color:var(--amber-ink)" id="oxStreakBadge">STREAK ×0</span>
+      </div>
+      <div class="ox-stage">
+        <div class="ox-thai" id="oxThai"></div>
+        <button class="btn btn-sm" style="margin-top:8px" id="oxSpeakBtn">발음 듣기</button>
+        <div class="ox-eq">이 단어의 뜻이 맞을까?</div>
+        <div class="ox-meaning" id="oxMeaning"></div>
+      </div>
+      <div class="ox-btns" id="oxBtns">
+        <button class="ox-btn ox-btn-o" onclick="answerOx(true)">O</button>
+        <button class="ox-btn ox-btn-x" onclick="answerOx(false)">X</button>
+      </div>
+      <div id="oxFeedback" class="feedback hidden"></div>
+      <div id="oxNextRow" class="row hidden">
+        <button class="btn btn-dark" id="oxNextBtn" onclick="nextOxQuestion()">다음 문제</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="oxResult" class="hidden">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="openView('home')">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>홈
+      </button>
+      <h2>O/X 서바이벌 결과</h2>
+      <span class="qnum">DONE</span>
+    </div>
+    <div class="card" style="text-align:center">
+      <div id="oxNewBest" class="tag tag-amber en hidden" style="margin-bottom:6px">NEW BEST</div>
+      <div class="score-big" id="oxFinalScore">0</div>
+      <p class="small" id="oxFinalDesc"></p>
+      <div id="oxRevList" style="text-align:left;margin-top:12px"></div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn btn-amber" onclick="startOxGame()">다시 도전</button>
+        <button class="btn btn-soft" onclick="exitOxGame()">덱 바꾸기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GAME 5: QUICK REPLY (PURPLE, NO TIMER) ===== -->
+<section id="sec-reply" class="hidden">
+  <div id="replyIntro">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="openView('home')">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>홈
+      </button>
+      <h2>티키타카 실전 대화</h2>
+      <span class="qnum"></span>
+    </div>
+    <div class="card">
+      <p class="small" style="margin:0 0 10px">상대방이 건네는 태국어 질문이나 상황에 가장 자연스러운 태국어 대답을 골라 보세요. 시간 제한 없이 천천히 듣고 풀 수 있어요.</p>
+      <label class="toggle-row">
+        <span>상대방 대사의 한국어 뜻 함께 보기</span>
+        <input type="checkbox" id="replyShowKo" checked>
+      </label>
+      <div class="row">
+        <button class="btn btn-purple" onclick="startReplyGame(false)">10문제 시작</button>
+        <button class="btn btn-soft" id="replyWrongBtn" onclick="startReplyGame(true)">오답 복습 (0)</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="replyGame" class="hidden">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="exitReplyGame()">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>설정
+      </button>
+      <h2>티키타카 대화</h2>
+      <span class="qnum" id="replyNum">1 / 10</span>
+    </div>
+    <div class="progress"><div id="replyBar" class="prog-purple"></div></div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="tag tag-purple" id="replyCatPill"></span>
+        <span class="en" style="font-size:12px;font-weight:800;color:var(--purple)">QUICK REPLY</span>
+      </div>
+      <div class="reply-bubble">
+        <div class="reply-q-th" id="replyQThai"></div>
+        <div class="reply-q-ko" id="replyQKo"></div>
+        <div style="margin-top:10px;display:flex;justify-content:center;gap:8px">
+          <button class="btn btn-purple btn-sm" id="replyPlayBtn">상대 말 듣기</button>
+          <button class="btn btn-sm" id="replySlowBtn">0.72× 천천히</button>
+        </div>
+      </div>
+      <div id="replyOpts" class="opt-list"></div>
+      <div id="replyFeedback" class="feedback hidden"></div>
+      <div id="replyNextRow" class="row hidden">
+        <button class="btn btn-soft" id="replyPlayAns">정답 응답 듣기</button>
+        <button class="btn btn-dark" id="replyNextBtn" onclick="nextReplyQuestion()">다음 문제</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="replyResult" class="hidden">
+    <div class="top-bar">
+      <button class="btn btn-sm" onclick="openView('home')">
+        <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>홈
+      </button>
+      <h2>티키타카 결과</h2>
+      <span class="qnum">DONE</span>
+    </div>
+    <div class="card" style="text-align:center">
+      <div id="replyNewBest" class="tag tag-amber en hidden" style="margin-bottom:6px">NEW BEST</div>
+      <div class="score-big" id="replyFinalScore">0 / 10</div>
+      <p class="small" id="replyFinalDesc"></p>
+      <div id="replyRevList" style="text-align:left;margin-top:12px"></div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn btn-purple" onclick="startReplyGame(false)">다시 10문제</button>
+        <button class="btn btn-soft" onclick="exitReplyGame()">설정으로</button>
       </div>
     </div>
   </div>
@@ -944,7 +1154,7 @@ if (typeof _antPairs !== 'undefined') {
 }
 
 // ===== UTILS & PERSISTENCE (100% COMPATIBLE WITH v1 KEYS) =====
-const LS_KEYS = ['thaiPlayStats', 'thaiPlayEarWrong', 'thaiPlayOrderWrong', 'thaiPlayBlankWrong', 'thaiPlayTtsMode', 'thaiPlaySfx'];
+const LS_KEYS = ['thaiPlayStats', 'thaiPlayEarWrong', 'thaiPlayOrderWrong', 'thaiPlayBlankWrong', 'thaiPlayReplyWrong', 'thaiPlayTtsMode', 'thaiPlaySfx'];
 function _esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function shuffle(arr){
   const a = arr.slice();
@@ -956,7 +1166,7 @@ function shuffle(arr){
 }
 function loadJson(k, fb){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch(e){ return fb; } }
 function saveJson(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
-function getStats(){ return loadJson('thaiPlayStats', { earBest: 0, orderBest: 0, blankBest: 0, matchBest: {}, matchMaxCombo: 0 }); }
+function getStats(){ return loadJson('thaiPlayStats', { earBest: 0, orderBest: 0, blankBest: 0, matchBest: {}, matchMaxCombo: 0, oxBest: 0, replyBest: 0 }); }
 function saveStats(st){ saveJson('thaiPlayStats', st); }
 
 let _toastTimer = null;
@@ -1143,13 +1353,15 @@ function openView(id, fromPop = false){
   stopAllSpeech();
   stopMatchTimer();
   document.body.classList.remove('playing');
-  ['home', 'ear', 'sentence', 'match'].forEach(sec => {
+  ['home', 'ear', 'sentence', 'match', 'ox', 'reply'].forEach(sec => {
     document.getElementById('sec-' + sec).classList.toggle('hidden', sec !== id);
   });
   if (id === 'home') { renderHome(); }
   else if (id === 'ear') { showEarSub('intro'); refreshEarIntro(); }
   else if (id === 'sentence') { showSentSub('intro'); refreshSentIntro(); }
   else if (id === 'match') { showMatchSub('intro'); refreshMatchIntro(); }
+  else if (id === 'ox') { showOxSub('intro'); }
+  else if (id === 'reply') { showReplySub('intro'); refreshReplyIntro(); }
   window.scrollTo(0, 0);
   if (!fromPop) _pushView(id);
 }
@@ -1173,7 +1385,10 @@ function renderHome(){
     `<span class="tk-pill">어순 ${st.orderBest || 0}%</span><span class="tk-pill">빈칸 ${st.blankBest || 0}%</span><span class="tk-pill">오답 ${ordW + blkW}개</span>`;
   document.getElementById('homeMatchMeta').innerHTML =
     `<span class="tk-pill">최고 ${topMatch}점</span><span class="tk-pill">최대 ${st.matchMaxCombo || 0}콤보</span>`;
-  document.getElementById('homeDataBadge').textContent = `${WORDS.length.toLocaleString()}단어 · 790문장 실전 아케이드`;
+  document.getElementById('homeOxMeta').innerHTML = `<span class="tk-pill">최고 ${st.oxBest || 0}점</span><span class="tk-pill">하트 3개</span>`;
+  const repW = loadJson('thaiPlayReplyWrong', []).length;
+  document.getElementById('homeReplyMeta').innerHTML = `<span class="tk-pill">최고 ${st.replyBest || 0}%</span><span class="tk-pill">오답 ${repW}개</span>`;
+  document.getElementById('homeDataBadge').textContent = `${WORDS.length.toLocaleString()}단어 · ${SENTS.length.toLocaleString()}문장 실전 아케이드`;
 }
 
 // ===== GAME 1: MINIMAL PAIRS =====
@@ -1970,6 +2185,260 @@ function finishMatchGame(){
   playChime('clear');
 }
 
+
+// ===== GAME 4: O/X SURVIVAL (NO TIMER) =====
+let oxPool = [], oxHearts = 3, oxScore = 0, oxStreak = 0, oxMaxStreak = 0, oxCur = null, oxAnswered = false, oxMissed = [];
+function showOxSub(sub){
+  document.getElementById('oxIntro').classList.toggle('hidden', sub !== 'intro');
+  document.getElementById('oxGame').classList.toggle('hidden', sub !== 'game');
+  document.getElementById('oxResult').classList.toggle('hidden', sub !== 'result');
+  document.body.classList.toggle('playing', sub === 'game');
+}
+function exitOxGame(){
+  stopAllSpeech();
+  showOxSub('intro');
+  _pushView('ox');
+}
+function startOxGame(){
+  const deck = document.getElementById('oxDeckSel').value;
+  if (deck === 'ts_wrong') {
+    const tsWrong = loadJson('thaiStudyWrong', []);
+    oxPool = tsWrong.map(x => WORD_BY_THAI.get(x.thai)).filter(Boolean);
+    if (oxPool.length < 4) {
+      showToast('Thai Study 오답이 4개 미만이라 전체 단어에서 보충할게요.');
+      oxPool = oxPool.concat(shuffle(WORDS).slice(0, 30));
+    }
+  } else if (deck === 'all') {
+    oxPool = WORDS;
+  } else {
+    oxPool = (THEMES_IDX[deck] || []).map(i => WORDS[i]);
+  }
+  if (!oxPool.length) oxPool = WORDS;
+  oxHearts = 3; oxScore = 0; oxStreak = 0; oxMaxStreak = 0; oxMissed = [];
+  showOxSub('game');
+  _pushView('ox:game');
+  nextOxQuestion();
+}
+function nextOxQuestion(){
+  stopAllSpeech();
+  if (oxHearts <= 0) { finishOxGame(); return; }
+  oxAnswered = false;
+  const target = oxPool[Math.floor(Math.random() * oxPool.length)];
+  const isTrue = Math.random() < 0.5;
+  let shownMeaning = target.meaning.split(',')[0].trim();
+  if (!isTrue) {
+    const sameCat = (WORDS_BY_CAT[target.cat] || WORDS).filter(w => w.thai !== target.thai && w.meaning !== target.meaning);
+    const pickPool = sameCat.length ? sameCat : WORDS.filter(w => w.thai !== target.thai);
+    const fake = pickPool[Math.floor(Math.random() * pickPool.length)];
+    shownMeaning = fake.meaning.split(',')[0].trim();
+  }
+  oxCur = { target, isTrue, shownMeaning };
+  document.getElementById('oxHearts').textContent = '♥'.repeat(oxHearts) + '♡'.repeat(3 - oxHearts);
+  document.getElementById('oxScoreBadge').textContent = `SCORE ${oxScore}`;
+  document.getElementById('oxStreakBadge').textContent = `STREAK ×${oxStreak}`;
+  document.getElementById('oxThai').textContent = target.thai;
+  document.getElementById('oxMeaning').textContent = shownMeaning;
+  document.getElementById('oxSpeakBtn').onclick = () => speakThai(target.thai, 0.92);
+  document.getElementById('oxFeedback').className = 'feedback hidden';
+  document.getElementById('oxNextRow').classList.add('hidden');
+  document.getElementById('oxBtns').classList.remove('hidden');
+  if (document.getElementById('oxAutoSpeak').checked) {
+    setTimeout(() => { if (!oxAnswered && !document.getElementById('oxGame').classList.contains('hidden')) speakThai(target.thai, 0.92); }, 160);
+  }
+}
+function answerOx(userVal){
+  if (oxAnswered) return;
+  oxAnswered = true;
+  const { target, isTrue } = oxCur;
+  const ok = userVal === isTrue;
+  document.getElementById('oxBtns').classList.add('hidden');
+  const fb = document.getElementById('oxFeedback');
+  if (ok) {
+    oxScore++; oxStreak++;
+    if (oxStreak > oxMaxStreak) oxMaxStreak = oxStreak;
+    playChime('good');
+    fb.className = 'feedback good';
+    fb.innerHTML = `<b>정답!</b> <span class="th" style="font-size:18px;font-weight:700">${_esc(target.thai)}</span> (${_esc(target.pron)} · ${_esc(target.roman)}) = <b>${_esc(target.meaning)}</b>`;
+  } else {
+    oxHearts--; oxStreak = 0;
+    playChime('bad');
+    if (!oxMissed.some(w => w.thai === target.thai)) oxMissed.push(target);
+    fb.className = 'feedback bad';
+    fb.innerHTML = `<b>오답! (하트 -1)</b> <span class="th" style="font-size:18px;font-weight:700">${_esc(target.thai)}</span> (${_esc(target.pron)} · ${_esc(target.roman)})의 뜻은 <b>${_esc(target.meaning)}</b>입니다.`;
+  }
+  document.getElementById('oxHearts').textContent = '♥'.repeat(Math.max(0, oxHearts)) + '♡'.repeat(3 - Math.max(0, oxHearts));
+  document.getElementById('oxScoreBadge').textContent = `SCORE ${oxScore}`;
+  document.getElementById('oxStreakBadge').textContent = `STREAK ×${oxStreak}`;
+  document.getElementById('oxNextBtn').textContent = oxHearts <= 0 ? '결과 보기' : '다음 문제';
+  document.getElementById('oxNextRow').classList.remove('hidden');
+}
+function finishOxGame(){
+  const st = getStats();
+  const isNew = oxScore > (st.oxBest || 0) && oxScore > 0;
+  if (isNew) { st.oxBest = oxScore; saveStats(st); }
+  document.getElementById('oxNewBest').classList.toggle('hidden', !isNew);
+  document.getElementById('oxFinalScore').textContent = `${oxScore}문제`;
+  document.getElementById('oxFinalDesc').textContent = `최대 연속 정답 ${oxMaxStreak}회 · 틀린 단어 ${oxMissed.length}개`;
+  const rev = document.getElementById('oxRevList');
+  rev.innerHTML = '';
+  if (oxMissed.length) {
+    const h = document.createElement('p');
+    h.className = 'small'; h.innerHTML = '<b>틀린 단어 복습</b>';
+    rev.appendChild(h);
+    oxMissed.forEach(w => {
+      const d = document.createElement('div');
+      d.className = 'rev-item';
+      const info = document.createElement('div');
+      info.innerHTML = `<span class="th">${_esc(w.thai)}</span> · <b>${_esc(w.meaning.split(',')[0])}</b><br><span class="small">${_esc(w.pron)} · ${_esc(w.roman)}</span>`;
+      const b = document.createElement('button');
+      b.className = 'btn btn-sm rev-speak'; b.innerHTML = SVG_SPEAK; b.setAttribute('aria-label', '발음 듣기');
+      b.onclick = () => speakThai(w.thai, 0.9);
+      d.appendChild(info); d.appendChild(b);
+      rev.appendChild(d);
+    });
+  }
+  showOxSub('result');
+  playChime('clear');
+}
+
+// ===== GAME 5: QUICK REPLY (NO TIMER) =====
+const DLG_PAIRS = [[1,2],[3,4],[5,6],[7,8],[78,79],[111,597],[574,599],[575,73],[62,558],[390,576],[449,558],[9,657],[27,603],[663,557],[131,795],[86,660],[127,660],[103,6],[319,793],[411,46],[57,771],[59,615],[294,429],[192,427],[71,610],[69,70],[187,253],[174,259],[268,259],[176,580],[177,178],[261,262],[352,749],[171,172],[265,266],[272,432],[728,768],[733,273],[167,559],[288,557],[364,760],[764,585],[800,801],[802,803],[804,805],[806,807],[808,809],[810,811],[812,813],[814,815],[816,817],[818,819],[820,821],[822,823],[824,825],[826,827],[828,829]];
+let replyQueue = [], replyIdx = 0, replyScore = 0, replyAnswered = false, replyMissed = [];
+function showReplySub(sub){
+  document.getElementById('replyIntro').classList.toggle('hidden', sub !== 'intro');
+  document.getElementById('replyGame').classList.toggle('hidden', sub !== 'game');
+  document.getElementById('replyResult').classList.toggle('hidden', sub !== 'result');
+  document.body.classList.toggle('playing', sub === 'game');
+}
+function refreshReplyIntro(){
+  const w = loadJson('thaiPlayReplyWrong', []);
+  const btn = document.getElementById('replyWrongBtn');
+  btn.textContent = `오답 복습 (${w.length})`;
+  btn.disabled = w.length === 0;
+}
+function exitReplyGame(){
+  stopAllSpeech();
+  showReplySub('intro');
+  refreshReplyIntro();
+  _pushView('reply');
+}
+function startReplyGame(onlyWrong){
+  const validPairs = DLG_PAIRS.filter(([a, b]) => SENTS[a] && SENTS[b]);
+  let pool = [];
+  if (onlyWrong) {
+    const wIds = loadJson('thaiPlayReplyWrong', []);
+    pool = validPairs.filter(([a, b]) => wIds.includes(a));
+    if (!pool.length) { showToast('저장된 대화 오답이 없어요.'); return; }
+  } else {
+    pool = validPairs;
+  }
+  replyQueue = shuffle(pool).slice(0, Math.min(10, pool.length));
+  replyIdx = 0; replyScore = 0; replyMissed = [];
+  showReplySub('game');
+  _pushView('reply:game');
+  renderReplyQuestion();
+}
+function renderReplyQuestion(){
+  replyAnswered = false;
+  const [askIdx, ansIdx] = replyQueue[replyIdx];
+  const askS = SENTS[askIdx], ansS = SENTS[ansIdx];
+  const showKo = document.getElementById('replyShowKo').checked;
+  document.getElementById('replyNum').textContent = `${replyIdx + 1} / ${replyQueue.length}`;
+  document.getElementById('replyBar').style.width = `${(replyIdx / replyQueue.length) * 100}%`;
+  document.getElementById('replyCatPill').textContent = askS.cat;
+  document.getElementById('replyQThai').textContent = askS.thai;
+  document.getElementById('replyQKo').textContent = showKo ? askS.meaning : '뜻 숨김 · 소리와 문맥에 집중해 보세요';
+  document.getElementById('replyFeedback').className = 'feedback hidden';
+  document.getElementById('replyNextRow').classList.add('hidden');
+
+  document.getElementById('replyPlayBtn').onclick = () => speakThai(askS.thai, 0.92);
+  document.getElementById('replySlowBtn').onclick = () => speakThai(askS.thai, 0.72);
+
+  // Pick 3 distractors from other responses
+  const otherAnsIds = [...new Set(DLG_PAIRS.map(p => p[1]))].filter(id => id !== ansIdx && SENTS[id] && SENTS[id].thai !== ansS.thai);
+  const distracts = shuffle(otherAnsIds).slice(0, 3).map(id => SENTS[id]);
+  const opts = shuffle([ansS, ...distracts]);
+  const wrap = document.getElementById('replyOpts');
+  wrap.innerHTML = '';
+  opts.forEach(opt => {
+    const b = document.createElement('button');
+    b.className = 'opt-btn';
+    b.dataset.idx = opt.idx;
+    b.innerHTML = `<span class="th" style="font-size:17px">${_esc(opt.thai)}</span>`;
+    b.onclick = () => answerReply(opt, b, askS, ansS);
+    wrap.appendChild(b);
+  });
+  setTimeout(() => { if (!replyAnswered && !document.getElementById('replyGame').classList.contains('hidden')) speakThai(askS.thai, 0.92); }, 220);
+}
+function answerReply(chosen, btn, askS, ansS){
+  if (replyAnswered) return;
+  replyAnswered = true;
+  const ok = chosen.idx === ansS.idx;
+  let wrongIds = loadJson('thaiPlayReplyWrong', []);
+  if (ok) {
+    replyScore++; playChime('good');
+    wrongIds = wrongIds.filter(id => id !== askS.idx);
+  } else {
+    playChime('bad');
+    replyMissed.push({ askS, ansS });
+    if (!wrongIds.includes(askS.idx)) wrongIds.push(askS.idx);
+  }
+  saveJson('thaiPlayReplyWrong', wrongIds);
+
+  document.getElementById('replyQKo').textContent = `${askS.meaning} (${askS.pron})`;
+  [...document.getElementById('replyOpts').children].forEach(b => {
+    b.disabled = true;
+    const s = SENTS[parseInt(b.dataset.idx, 10)];
+    if (s) b.innerHTML = `<span class="th" style="font-size:16.5px">${_esc(s.thai)}</span><span class="small" style="text-align:right">${_esc(s.meaning)}</span>`;
+    if (parseInt(b.dataset.idx, 10) === ansS.idx) b.classList.add('correct');
+    else if (b === btn && !ok) b.classList.add('wrong');
+  });
+
+  const fb = document.getElementById('replyFeedback');
+  fb.className = 'feedback ' + (ok ? 'good' : 'bad');
+  fb.innerHTML = `<b>${ok ? '자연스러운 응답이에요!' : '아쉬워요!'}</b><p class="th" style="font-size:18px;font-weight:700;margin:4px 0 2px">${_esc(ansS.thai)}</p><p>${_esc(ansS.pron)} · ${_esc(ansS.roman)} — ${_esc(ansS.meaning)}</p>`;
+
+  document.getElementById('replyPlayAns').onclick = () => speakThai(ansS.thai, 0.92);
+  document.getElementById('replyNextBtn').textContent = replyIdx === replyQueue.length - 1 ? '결과 보기' : '다음 문제';
+  document.getElementById('replyNextRow').classList.remove('hidden');
+  speakThai(ansS.thai, 0.92);
+}
+function nextReplyQuestion(){
+  stopAllSpeech();
+  replyIdx++;
+  if (replyIdx >= replyQueue.length) {
+    const pct = Math.round((replyScore / replyQueue.length) * 100);
+    const st = getStats();
+    const isNew = pct > (st.replyBest || 0);
+    if (isNew) { st.replyBest = pct; saveStats(st); }
+    document.getElementById('replyNewBest').classList.toggle('hidden', !isNew);
+    document.getElementById('replyFinalScore').textContent = `${replyScore} / ${replyQueue.length}`;
+    document.getElementById('replyFinalDesc').textContent = `정확도 ${pct}% · ${replyMissed.length ? `틀린 ${replyMissed.length}쌍을 오답 복습에 저장했어요.` : '완벽한 티키타카였어요!'}`;
+    const rev = document.getElementById('replyRevList');
+    rev.innerHTML = '';
+    if (replyMissed.length) {
+      const h = document.createElement('p');
+      h.className = 'small'; h.innerHTML = '<b>다시 볼 대화</b>';
+      rev.appendChild(h);
+      replyMissed.forEach(m => {
+        const d = document.createElement('div');
+        d.className = 'rev-item';
+        const info = document.createElement('div');
+        info.innerHTML = `<span class="small">Q. ${_esc(m.askS.thai)} (${_esc(m.askS.meaning)})</span><br><span class="th">A. ${_esc(m.ansS.thai)}</span> <span class="small">${_esc(m.ansS.meaning)}</span>`;
+        const b = document.createElement('button');
+        b.className = 'btn btn-sm rev-speak'; b.innerHTML = SVG_SPEAK; b.setAttribute('aria-label', '응답 듣기');
+        b.onclick = () => speakThai(m.ansS.thai, 0.9);
+        d.appendChild(info); d.appendChild(b);
+        rev.appendChild(d);
+      });
+    }
+    showReplySub('result');
+    playChime('clear');
+  } else {
+    renderReplyQuestion();
+  }
+}
+
 // ===== BACKUP & RESTORE =====
 function exportData(){
   const payload = { app: 'ThaiPlay', version: 'v2', exportedAt: new Date().toISOString(), storage: {} };
@@ -2048,7 +2517,7 @@ window.addEventListener('popstate', e => {
   try {
     const v = (e.state && e.state.view) || 'home';
     const base = v.split(':')[0];
-    openView(['home', 'ear', 'sentence', 'match'].includes(base) ? base : 'home', true);
+    openView(['home', 'ear', 'sentence', 'match', 'ox', 'reply'].includes(base) ? base : 'home', true);
   } finally { _navLock = false; }
 });
 
