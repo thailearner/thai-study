@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thai-study-v45-0';
+const CACHE_NAME = 'thai-study-v46-0';
 const REQUIRED_ASSETS = [
   './',
   './index.html',
@@ -31,7 +31,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('thai-study-') && k !== CACHE_NAME).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -42,8 +42,9 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
 
-  // Never intercept online TTS audio streams
+  // Never intercept online TTS audio streams or sub-app scopes
   if (url.hostname.includes('translate.google')) return;
+  if (url.origin === self.location.origin && (url.pathname.includes('/play/') || url.pathname.includes('/library/'))) return;
 
   // Same-origin: Network-first with offline cache fallback
   if (url.origin === self.location.origin) {
