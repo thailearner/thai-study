@@ -159,5 +159,22 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/rollercoaster.js",
     "totalScenes": 197,
     "totalPatterns": 50
+  },
+  {
+    "id": "clairebell",
+    "titleEn": "ClaireBell",
+    "spineTitle": "ClaireBell",
+    "titleTh": "คลั่ง | รัก | นักโทษ",
+    "shelf": 1,
+    "slot": 11,
+    "spineColor": "#D3EBD3",
+    "spineBg": "linear-gradient(90deg, #B8DBB8 0%, #E4F4E4 28%, #D3EBD3 82%, #A9CFA9 100%)",
+    "spineTextColor": "#263D2B",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/clairebell.jpg",
+    "dataFile": "./data/clairebell.js",
+    "totalScenes": 200,
+    "totalPatterns": 51
   }
 ];
