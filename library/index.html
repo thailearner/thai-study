@@ -1865,28 +1865,28 @@
 
     /* 파스텔 연노랑(#fff9d6 / #fee8a9) 등 밝은 포인트 테마 고대비 가독성 */
     .is-light-accent .btn-primary {
-      color: #3A311C;
+      color: var(--ink);
       border: 1px solid var(--border-strong);
       box-shadow: 0 4px 12px rgba(138, 118, 66, 0.14);
     }
     .is-light-accent .tab-btn.active {
-      color: #3A311C;
+      color: var(--ink);
       border-color: var(--border-strong);
       box-shadow: 0 3px 9px rgba(138, 118, 66, 0.14);
     }
     .is-light-accent .sub-pill.active {
       background: var(--btn-grad);
-      color: #3A311C;
+      color: var(--ink);
       border-color: var(--border-strong);
     }
     .is-light-accent .pattern-num-badge {
       background: var(--accent-light);
-      color: #3A311C;
+      color: var(--ink);
       border: 1px solid var(--border);
     }
     .is-light-accent .pat-chip.active {
       background: var(--accent-pale);
-      color: #3A311C;
+      color: var(--ink);
       border-color: var(--border-strong);
     }
     .is-light-accent .pat-chip.active .num {
@@ -1896,14 +1896,14 @@
       border-left: 3.5px solid var(--accent-light);
     }
     .is-light-accent .ep-bar-fill {
-      background: linear-gradient(90deg, #FEE8A9 0%, #D9BE6C 100%);
+      background: var(--btn-grad);
     }
     .is-light-accent .ep-dot.partial {
-      background: #E8CF7F;
+      background: var(--accent-light);
     }
     .is-light-accent .progress-pill {
-      background: rgba(255, 249, 214, 0.92);
-      color: #3A311C;
+      background: var(--accent-pale);
+      color: var(--ink);
       border-color: var(--border-strong);
     }
 
@@ -2365,7 +2365,7 @@
 
       <div class="lib-editorial-strip">
         <span class="strip-left"><a href="../" class="lib-back-study" aria-label="Thai Study로 돌아가기">← Thai Study</a><span class="strip-dot" aria-hidden="true">·</span>Thai Pattern Archive</span>
-        <span class="strip-right" id="libVolumeCount">10 Volumes</span>
+        <span class="strip-right" id="libVolumeCount">11 Volumes</span>
       </div>
 
       <div class="studio-stage" id="studioStage">
@@ -3320,7 +3320,7 @@
         btn.className = 'ep-card';
         btn.innerHTML =
           '<div class="ep-top">' +
-            '<span class="ep-num">EP.' + ep + '</span>' +
+            '<span class="ep-num">' + escHtml(epObj.label || ('EP.' + ep)) + '</span>' +
             '<span class="ep-dot ' + dotCls + '"></span>' +
           '</div>' +
           '<div class="ep-meta">장면 ' + epScenes.length + ' · 패턴 ' + epPatternCount + '</div>' +
@@ -3346,6 +3346,12 @@
       btnToggleRoman.textContent = pr.hideRoman ? '병음 보이기' : '병음 가리기';
       btnToggleKo.classList.toggle('active', pr.hideKo);
       btnToggleKo.textContent = pr.hideKo ? '뜻 보이기' : '뜻 가리기';
+    }
+
+    function getEpLabel(epNum) {
+      if (!currentDrama || !currentDrama.episodes) return 'EP.' + epNum;
+      const found = currentDrama.episodes.find(e => e.ep === epNum);
+      return (found && found.label) ? found.label : ('EP.' + epNum);
     }
 
     function getPartCountForEp(epNum) {
@@ -3403,7 +3409,8 @@
       'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์',
       'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'นพ', 'ยูกิ',
       'ปริก', 'ตำหนักบัว', 'ตำหนักสน', 'แครอน', 'ดาวพลูโต', 'พลูโต',
-      'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท'
+      'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท',
+      'แคลร์', 'ป้าพร', 'ดีดี้', 'เบล'
     ].sort((a, b) => b.length - a.length);
 
     const LEADING_VOWELS = new Set(['เ', 'แ', 'โ', 'ใ', 'ไ']);
@@ -3715,7 +3722,7 @@
       card.innerHTML =
         '<div class="card-header">' +
           '<div class="card-tags">' +
-            '<span class="tag-ep">' + (s.workLabel ? escHtml(s.workLabel) + ' · ' : '') + 'EP.' + s.ep + ' · ' + fmtTime(s.sec) + '</span>' +
+            '<span class="tag-ep">' + (s.workLabel ? escHtml(s.workLabel) + ' · ' : '') + escHtml(getEpLabel(s.ep)) + ' · ' + fmtTime(s.sec) + '</span>' +
             '<span class="tag-spk' + spkCls + '">' + escHtml(s.spk) + '</span>' +
             '<span class="tag-pat"><b>' + escHtml(pat.id) + '</b> <span class="th">' + escHtml(pat.th) + '</span></span>' +
           '</div>' +
@@ -3749,7 +3756,7 @@
 
       card.querySelector('.sentence-box').addEventListener('click', (e) => {
         if (e.target.closest('.word-tok') || e.target.closest('.sent-th')) return;
-        const lbl = 'EP.' + s.ep + ' (' + s.part + '/' + getPartCountForEp(s.ep) + ') · ' + fmtTime(s.sec) + ' · ' + s.spk;
+        const lbl = getEpLabel(s.ep) + ' (' + s.part + '/' + getPartCountForEp(s.ep) + ') · ' + fmtTime(s.sec) + ' · ' + s.spk;
         playVideoAt(s.vid, s.sec, s.id, lbl);
       });
 
@@ -4141,14 +4148,14 @@
 
           matched = d.scenes.filter(s => (nav.workId === 'ALL' || s.work === nav.workId) && matchesSearch(s, qNorm));
         } else {
-          studyTitle.textContent = 'EP.' + nav.ep + ' 패턴 학습';
+          const _curEpObj = d.episodes.find(e => e.ep === nav.ep); studyTitle.textContent = (_curEpObj && _curEpObj.label ? _curEpObj.label : ('EP.' + nav.ep)) + ' 패턴 학습';
           const subFrag = document.createDocumentFragment();
           d.episodes.forEach(epObj => {
             const ep = epObj.ep;
             const b = document.createElement('button');
             b.type = 'button';
             b.className = 'sub-pill ep-font' + (nav.ep === ep ? ' active' : '');
-            b.textContent = 'EP.' + ep;
+            b.textContent = epObj.label || ('EP.' + ep);
             b.addEventListener('click', () => {
               nav.ep = ep;
               openExpId = null;
