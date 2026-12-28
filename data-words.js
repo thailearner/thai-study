@@ -6676,6 +6676,13 @@ const extraRows=`
 แต่แรก|때랙|tàe-râek|처음부터, 애초부터|시간
 ค้างไว้|캉와이|kháang-wái|미뤄 두다, 남겨 두다|동사
 ทวงสัญญา|투앙싼야|thuang-sǎn-yaa|약속을 재촉하다, 약속을 받으러 오다|드라마·구어
+เครดิต|크레딧|khree-dìt|크레딧, 신용, 계좌 잔액|금융
+ฟุ้งซ่าน|풍싼|fúng-sâan|잡념이 많다, 심란하다|감정
+รูมเมต|룸멧|ruum-mèet|룸메이트|사람
+ตอนกิ่ง|떤낑|toon-kìng|취목하다, 가지를 번식시키다|자연
+ขี้อวด|키우엇|khîi-ùat|자랑하기 좋아하는, 뽐내는|성격
+เสวยสุข|싸워이쑥|sà-wǒei-sùk|호사를 누리다, 편히 즐기다|표현
+หมาบ้า|마바|mǎa-bâa|미친개|동물
 `;
 function parseRows(s){return s.trim().split('\n').filter(Boolean).map(l=>{let [thai,pron,roman,meaning,cat]=l.split('|');return{thai,pron,roman,meaning,cat}})}
 const words=[...parseRows(wordRows),...parseRows(extraRows)].filter((w,i,a)=>a.findIndex(x=>x.thai===w.thai)===i);
