@@ -1,0 +1,4929 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F2EFE9" id="metaThemeColor" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Library" />
+  <title>Library · 시청각자료실</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Kinfolk Editorial Library 기본 변수 */
+      --paper: #F2EFE9;
+      --paper-warm: #ECE8E0;
+      --paper-deep: #E5E0D6;
+      --hairline: rgba(33, 31, 28, 0.11);
+      --hairline-strong: rgba(33, 31, 28, 0.22);
+      --shelf-plank: #F8F6F1;
+      --shelf-lip: #D9D3C7;
+      --shelf-recess: #E7E2D8;
+      --lib-ink: #211F1C;
+      --lib-muted: #706A61;
+      --lib-soft: #9E978D;
+
+      /* 드라마별 동적 테마 변수 (기본값: The Loyal Pin) */
+      --bg: #F5EFE2;
+      --surface: #FCF9F4;
+      --surface-soft: #EFE7D6;
+      --border: rgba(150, 112, 56, 0.24);
+      --border-strong: rgba(150, 112, 56, 0.44);
+      --accent: #967038;
+      --accent-deep: #745324;
+      --accent-light: #B8935A;
+      --accent-pale: #E5D4B3;
+      --accent-tint: rgba(150, 112, 56, 0.10);
+      --btn-grad: linear-gradient(135deg, #A37B41 0%, #785625 100%);
+      --banner-grad: linear-gradient(135deg, #FBF7EE 0%, #EFE5D1 100%);
+      --ink: #2E241C;
+      --ink-muted: #6E5D4E;
+      --ink-soft: #978573;
+      --ok: #5E734A;
+      --ok-soft: rgba(94, 115, 74, 0.13);
+      --star: #B5872E;
+      --shadow-sm: 0 2px 8px rgba(46, 36, 28, 0.05);
+      --shadow-md: 0 8px 22px rgba(46, 36, 28, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    html {
+      background: #E4DFD5;
+      color: var(--lib-ink);
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 상단 고정(sticky) 보호: body에만 overflow-x: clip 적용 */
+    body {
+      overflow-x: clip;
+      min-height: 100dvh;
+      background: #E4DFD5;
+      display: flex;
+      justify-content: center;
+    }
+
+    button, input { font-family: inherit; }
+
+    .app-shell {
+      width: 100%;
+      max-width: 520px;
+      min-height: 100dvh;
+      position: relative;
+      box-shadow: 0 0 48px rgba(30, 26, 22, 0.10);
+      background: var(--paper);
+    }
+
+    .is-hidden { display: none !important; }
+
+    /* ==================== 1. LIBRARY 서재 메인 (Kinfolk Editorial) ==================== */
+    #libraryView {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background:
+        radial-gradient(ellipse at 14% 8%, rgba(255, 255, 255, 0.62) 0%, transparent 56%),
+        linear-gradient(180deg, var(--paper) 0%, var(--paper-warm) 100%);
+      padding-bottom: max(14px, env(safe-area-inset-bottom));
+    }
+
+    /* 미세한 고급 인쇄지 텍스처 */
+    #libraryView::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.22;
+      background-image:
+        radial-gradient(rgba(74, 68, 60, 0.13) 0.55px, transparent 0.55px),
+        radial-gradient(rgba(255, 255, 255, 0.45) 0.55px, transparent 0.55px);
+      background-size: 16px 16px;
+      background-position: 0 0, 8px 8px;
+      z-index: 0;
+    }
+
+    /* 상단 마스트헤드 */
+    .lib-topbar {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .lib-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--lib-ink);
+      text-align: left;
+    }
+
+    .lib-brand-en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 25px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      line-height: 1;
+    }
+
+    .lib-brand-sep {
+      width: 1px;
+      height: 13px;
+      background: var(--hairline-strong);
+      display: inline-block;
+    }
+
+    .lib-brand-ko {
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--lib-muted);
+      letter-spacing: 0.18em;
+    }
+
+    .lib-backup-btn {
+      border: 1px solid var(--hairline-strong);
+      background: rgba(250, 248, 244, 0.55);
+      color: var(--lib-muted);
+      border-radius: 2px;
+      padding: 5px 10px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lib-backup-btn:hover {
+      background: rgba(250, 248, 244, 0.92);
+      color: var(--lib-ink);
+    }
+
+    /* 킨포크 에디토리얼 메타 바 */
+    .lib-editorial-strip {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 11px 20px;
+      border-bottom: 1px solid var(--hairline);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .strip-left {
+      font-size: 11.5px;
+      letter-spacing: 0.20em;
+      text-transform: uppercase;
+      color: var(--lib-muted);
+      font-weight: 500;
+    }
+
+    .strip-right {
+      font-style: italic;
+      font-size: 12.5px;
+      letter-spacing: 0.06em;
+      color: var(--lib-soft);
+    }
+
+    /* 메인 갤러리 스테이지: 좌측 여백 + 우측 4단 킨포크 책장 */
+    .studio-stage {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: grid;
+      grid-template-columns: 36% 64%;
+      padding: 20px 18px 14px 20px;
+      min-height: 490px;
+    }
+
+    .wall-zone {
+      position: relative;
+      padding-right: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .wall-hint {
+      position: absolute;
+      top: 10px;
+      left: 0;
+      right: 12px;
+      transition: opacity 0.25s ease;
+    }
+
+    .wall-hint.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .wall-hint-label {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 10.5px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--lib-soft);
+      margin-bottom: 10px;
+    }
+
+    .wall-hint-rule {
+      width: 22px;
+      height: 1px;
+      background: var(--hairline-strong);
+      margin-bottom: 11px;
+    }
+
+    .wall-hint-text {
+      font-size: 11px;
+      line-height: 1.8;
+      color: var(--lib-muted);
+      font-weight: 300;
+      letter-spacing: 0.02em;
+    }
+
+    .wall-issue-note {
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 11.5px;
+      color: var(--lib-soft);
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+      pointer-events: none;
+    }
+
+    /* 선택 시 나타나는 미니멀 전시 제목 카드 (제목 + 화살표만) */
+    .title-placard {
+      position: absolute;
+      left: 0;
+      right: 14px;
+      z-index: 20;
+      background: rgba(251, 249, 245, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(33, 31, 28, 0.13);
+      border-left: 2px solid var(--placard-accent, #211F1C);
+      padding: 12px 12px 11px;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(28, 25, 21, 0.07);
+      opacity: 0;
+      transform: translateY(-50%) translateX(-5px);
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .title-placard.visible {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+      pointer-events: auto;
+    }
+
+    .title-placard:active {
+      transform: translateY(-50%) scale(0.98);
+    }
+
+    .placard-en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 17px;
+      line-height: 1.12;
+      color: var(--lib-ink);
+      word-break: keep-all;
+    }
+
+    .placard-row {
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .placard-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 11px;
+      color: var(--lib-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .placard-arrow {
+      font-size: 12px;
+      color: var(--placard-accent, #211F1C);
+      flex-shrink: 0;
+      line-height: 1;
+    }
+
+    .leader-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 15;
+    }
+
+    /* 미니멀 건축 책장 프레임 */
+    .bookcase-frame {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-left: 1px solid var(--hairline-strong);
+      border-right: 1px solid var(--hairline-strong);
+      border-top: 1px solid var(--hairline-strong);
+      background: rgba(248, 246, 241, 0.52);
+      padding: 6px 6px 0 6px;
+    }
+
+    .shelf-bay {
+      position: relative;
+      flex: 1;
+      min-height: 106px;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px 4px 0 4px;
+      gap: 1.5px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg,
+          rgba(33, 31, 28, 0.085) 0%,
+          rgba(33, 31, 28, 0.025) 18%,
+          rgba(33, 31, 28, 0.00) 58%,
+          rgba(33, 31, 28, 0.035) 100%),
+        var(--shelf-recess);
+      border-bottom: 6px solid var(--shelf-plank);
+      box-shadow:
+        inset 0 1px 0 rgba(33, 31, 28, 0.07),
+        0 1px 0 var(--shelf-lip);
+      margin-bottom: 8px;
+    }
+
+    .shelf-bay:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 미세한 린넨·종이 무채색 책등 */
+    .spine {
+      position: relative;
+      flex-shrink: 0;
+      border-radius: 0.8px 0.8px 0 0;
+      box-shadow:
+        inset 1px 0 0 rgba(255, 255, 255, 0.42),
+        inset -1px 0 1.5px rgba(24, 21, 18, 0.16),
+        1px 0 1.5px rgba(24, 21, 18, 0.06);
+    }
+
+    .spine::before {
+      content: "";
+      position: absolute;
+      left: 20%; right: 20%;
+      top: 13%;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .spine::after {
+      content: "";
+      position: absolute;
+      left: 22%; right: 22%;
+      bottom: 12%;
+      height: 1px;
+      background: rgba(33, 31, 28, 0.11);
+    }
+
+    .spine.lean-r { transform: rotate(-3.2deg); transform-origin: bottom right; margin-left: 2px; }
+    .spine.lean-l { transform: rotate(2.8deg); transform-origin: bottom left; margin-right: 2px; }
+
+    /* 미니멀 수평 도록 더미 */
+    .book-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 1px;
+      margin: 0 2px;
+      flex-shrink: 0;
+    }
+
+    .stack-item {
+      border-radius: 0.6px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.6),
+        inset 0 -1px 1px rgba(33, 31, 28, 0.14);
+    }
+
+    /* 클릭 가능한 드라마 포인트 양장본 */
+    .drama-book {
+      position: relative;
+      flex-shrink: 0;
+      border: none;
+      border-radius: 1px 1px 0 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      z-index: 4;
+      box-shadow:
+        inset 2px 0 1.5px rgba(255, 255, 255, 0.28),
+        inset -1.5px 0 2.5px rgba(15, 12, 10, 0.34),
+        1px 0 4px rgba(20, 18, 15, 0.18);
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.2s ease;
+    }
+
+    .drama-book::before {
+      content: "";
+      position: absolute;
+      top: 9px; left: 3px; right: 3px;
+      height: 0.8px;
+      background: rgba(253, 249, 241, 0.52);
+    }
+
+    .drama-book::after {
+      content: "";
+      position: absolute;
+      bottom: 9px; left: 3px; right: 3px;
+      height: 0.8px;
+      background: rgba(253, 249, 241, 0.52);
+    }
+
+    .drama-book:hover {
+      transform: translateY(-4px);
+      filter: brightness(1.04);
+    }
+
+    .drama-book.is-active {
+      transform: translateY(-9px) scale(1.05);
+      z-index: 12;
+      box-shadow:
+        inset 2px 0 2px rgba(255, 255, 255, 0.42),
+        inset -2px 0 3px rgba(15, 12, 10, 0.32),
+        0 10px 20px rgba(25, 21, 16, 0.28);
+    }
+
+    .spine-title {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 9px;
+      letter-spacing: 0.07em;
+      color: rgba(253, 249, 241, 0.94);
+      white-space: nowrap;
+      overflow: hidden;
+      max-height: 74%;
+      text-shadow: 0 1px 1px rgba(0, 0, 0, 0.22);
+      pointer-events: none;
+    }
+
+    .lib-footer {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      padding: 12px 20px 2px;
+      border-top: 1px solid var(--hairline);
+      font-size: 10px;
+      color: var(--lib-soft);
+      letter-spacing: 0.14em;
+    }
+
+    @media (max-height: 700px) {
+      .lib-topbar { padding: 13px 18px 10px; }
+      .lib-editorial-strip { padding: 8px 18px; }
+      .studio-stage { padding: 14px 16px 10px 18px; min-height: 410px; }
+      .shelf-bay { min-height: 88px; }
+    }
+
+    /* 백업 모달 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(25, 22, 18, 0.42);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 360px;
+      background: #FAF8F4;
+      border: 1px solid rgba(33, 31, 28, 0.16);
+      border-radius: 12px;
+      padding: 22px 20px;
+      box-shadow: 0 18px 44px rgba(20, 18, 14, 0.20);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .modal-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--lib-ink);
+    }
+
+    .modal-desc {
+      font-size: 12px;
+      line-height: 1.6;
+      color: var(--lib-muted);
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .modal-btn {
+      width: 100%;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid rgba(33, 31, 28, 0.18);
+      background: #FFFFFF;
+      color: var(--lib-ink);
+    }
+
+    .modal-btn.dark {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+
+    /* ==================== 2. 드라마 홈 화면 (The Loyal Pin v4 통일 표준) ==================== */
+    #dramaHomeView {
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      padding-bottom: max(10px, env(safe-area-inset-bottom));
+    }
+
+    .hero-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--bg);
+      overflow: clip;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 25%;
+      display: block;
+      filter: saturate(0.95) contrast(0.99);
+      opacity: 1;
+      transition: opacity 0.16s ease;
+    }
+
+    .hero-img.is-loading {
+      opacity: 0;
+      transition: none;
+    }
+
+    .hero-fade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(40, 34, 28, 0.18) 0%, rgba(40, 34, 28, 0) 34%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0) 58%, var(--bg) 100%);
+      pointer-events: none;
+    }
+
+    /* 좌상단 Library 로고 버튼 (서재 메인으로 복귀) */
+    .btn-lib-float {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(252, 249, 244, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-strong);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent-deep);
+      cursor: pointer;
+      letter-spacing: 0.03em;
+    }
+
+    .progress-pill {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(252, 249, 244, 0.90);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-strong);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-deep);
+      letter-spacing: -0.01em;
+    }
+
+    .progress-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .home-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0 14px 10px;
+      margin-top: -20px;
+      position: relative;
+      z-index: 3;
+      gap: 12px;
+    }
+
+    .ep-section {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .title-block {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1px;
+    }
+
+    .title-en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 1.04;
+      color: var(--accent-deep);
+      letter-spacing: 0.02em;
+    }
+
+    .title-th {
+      font-family: 'Sarabun', sans-serif;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+
+    .cta-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-primary, .btn-secondary {
+      border-radius: 12px;
+      padding: 10px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .btn-primary:active, .btn-secondary:active { transform: scale(0.985); }
+
+    .btn-primary {
+      background: var(--btn-grad);
+      color: #FDF9F0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 4px 14px rgba(40, 34, 28, 0.18);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--accent-deep);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      padding: 0 2px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 3px;
+      height: 11px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, var(--accent-light), var(--accent-deep));
+    }
+
+    .section-sub {
+      font-size: 10.5px;
+      color: var(--ink-soft);
+    }
+
+    .ep-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-rows: repeat(var(--ep-rows, 4), minmax(54px, 1fr));
+      gap: 7px;
+    }
+
+    .ep-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 8px 8px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .ep-card:active { transform: scale(0.97); }
+    .ep-card:hover { border-color: var(--border-strong); }
+
+    .ep-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .ep-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1;
+      color: var(--accent-deep);
+    }
+
+    .ep-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #DED2BC;
+    }
+
+    .ep-dot.partial { background: var(--accent-light); }
+    .ep-dot.done { background: var(--ok); }
+
+    .ep-meta {
+      font-size: 9.5px;
+      line-height: 1.25;
+      color: var(--ink-muted);
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+    }
+
+    .ep-bar {
+      width: 100%;
+      height: 3px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      overflow: clip;
+    }
+
+    .ep-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-light), var(--accent-deep));
+      transition: width 0.25s ease;
+    }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .quick-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .quick-card:active { transform: scale(0.985); }
+
+    .quick-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-deep);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .quick-title .arrow { font-size: 11px; color: var(--accent-light); }
+
+    .quick-desc {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      letter-spacing: -0.02em;
+    }
+
+    .home-footer {
+      text-align: center;
+      padding: 2px 12px 2px;
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      letter-spacing: 0.01em;
+    }
+
+    .home-footer .th { font-family: 'Sarabun', sans-serif; }
+
+    /* 작은 화면(모바일 1스크린 최적화 — 커버 16:9 비율 유지) */
+    @media (max-height: 690px) {
+      .home-body { margin-top: -28px; gap: 6px; padding: 0 12px 6px; }
+      .title-en { font-size: 23px; }
+      .title-th { font-size: 12.5px; }
+      .btn-primary, .btn-secondary { padding: 8px 8px; font-size: 11.5px; }
+      .section-head { margin-bottom: 4px; }
+      .ep-grid { grid-template-rows: repeat(var(--ep-rows, 4), minmax(46px, 1fr)); gap: 5px; }
+      .ep-card { padding: 5px 6px; gap: 2px; }
+      .ep-num { font-size: 13px; }
+      .ep-meta { font-size: 8.5px; }
+      .quick-card { padding: 7px 10px; }
+      .quick-title { font-size: 12px; }
+      .quick-desc { font-size: 10px; }
+      .home-footer { font-size: 10px; }
+    }
+
+    @media (min-height: 980px) {
+      #dramaHomeView { min-height: auto; }
+      .ep-grid { grid-template-rows: repeat(var(--ep-rows, 4), 78px); }
+    }
+
+    /* ==================== 3. 학습 화면 (The Loyal Pin v4 통일 표준) ==================== */
+    #studyView {
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      padding-bottom: max(28px, env(safe-area-inset-bottom));
+    }
+
+    .study-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 9px 12px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .btn-lib-top {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-home {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--accent-deep);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .study-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex: 1;
+    }
+
+    .study-pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-deep);
+      background: var(--accent-tint);
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    /* 상단 고정 플레이어 (sticky) */
+    .player-sticky {
+      position: -webkit-sticky;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 8px 12px 9px;
+      box-shadow: 0 4px 14px rgba(46, 36, 28, 0.06);
+    }
+
+    .player-frame-wrap {
+      width: 100%;
+      margin: 0 auto;
+      transition: width 0.2s ease, max-width 0.2s ease;
+    }
+
+    .player-frame-wrap.is-small {
+      width: 58%;
+      max-width: 240px;
+    }
+
+    .player-ratio {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #1D1712;
+      border-radius: 10px;
+      overflow: clip;
+      border: 1px solid var(--border-strong);
+    }
+
+    #ytPlayerMount, #ytPlayerMount iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .player-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: #EAE4DA;
+      text-align: center;
+      padding: 12px;
+      background: radial-gradient(circle at center, #332E29 0%, #1C1916 100%);
+    }
+
+    .player-placeholder .en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .player-placeholder .sub {
+      font-size: 11px;
+      color: rgba(234, 228, 218, 0.8);
+    }
+
+    .now-playing-bar {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .now-playing-text {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-weight: 600;
+      color: var(--accent-deep);
+    }
+
+    .player-controls {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .ctrl-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      text-decoration: none;
+      line-height: 1.1;
+    }
+
+    .ctrl-btn.primary {
+      background: var(--accent-deep);
+      color: #FDF9F0;
+      border-color: var(--accent-deep);
+    }
+
+    .ctrl-btn.active {
+      background: var(--accent-tint);
+      border-color: var(--accent);
+      color: var(--accent-deep);
+    }
+
+    .ctrl-btn:active { transform: scale(0.96); }
+
+    /* 4개 탭 */
+    .study-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+      padding: 10px 12px 6px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      border-radius: 10px;
+      padding: 8px 4px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .tab-btn.active {
+      background: var(--btn-grad);
+      color: #FDF9F0;
+      border-color: transparent;
+      box-shadow: 0 3px 10px rgba(40, 34, 28, 0.16);
+    }
+
+    /* 검색 & 토글 바 */
+    .tools-bar {
+      padding: 4px 12px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .search-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-input {
+      width: 100%;
+      min-width: 0;
+      padding: 11px 38px 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.35;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-deep);
+      box-shadow: 0 0 0 3px var(--accent-tint);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 26px;
+      border: none;
+      border-radius: 50%;
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+      font-size: 14px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible { display: inline-flex; }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .toggle-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .toggle-chip {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .toggle-chip.active {
+      background: var(--accent-deep);
+      color: #FDF9F0;
+      border-color: var(--accent-deep);
+    }
+
+    .result-count {
+      font-size: 11px;
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    /* 접이식 핵심 패턴 바로가기 드로어 */
+    .drawer-box {
+      margin: 0 12px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .drawer-toggle {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 10px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-deep);
+      cursor: pointer;
+    }
+
+    .drawer-content {
+      padding: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      border-top: 1px solid var(--border);
+    }
+
+    .pat-chip {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 9px;
+      padding: 6px 9px;
+      font-size: 11.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pat-chip .num {
+      font-weight: 700;
+      color: var(--accent-deep);
+      font-size: 11px;
+    }
+
+    .pat-chip .th {
+      font-family: 'Sarabun', sans-serif;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+
+    .pat-chip.active {
+      background: var(--accent-deep);
+      color: #FDF9F0;
+      border-color: var(--accent-deep);
+    }
+
+    .pat-chip.active .num { color: var(--accent-pale); }
+
+    /* 서브 필터 */
+    .sub-filter-bar {
+      margin: 0 12px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .sub-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sub-pill.ep-font {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+    }
+
+    .sub-pill.active {
+      background: var(--accent-deep);
+      color: #FDF9F0;
+      border-color: var(--accent-deep);
+    }
+
+    /* 패턴 배너 & 문장 카드 */
+    .content-list {
+      padding: 0 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pattern-banner {
+      background: var(--banner-grad);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-top: 4px;
+    }
+
+    .pattern-banner-top {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pattern-num-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #FDF9F0;
+      background: var(--accent-deep);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .pattern-banner-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .pattern-banner-roman {
+      font-size: 12px;
+      color: var(--accent-deep);
+      font-weight: 500;
+    }
+
+    .pattern-banner-ko {
+      margin-top: 3px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .scene-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .scene-card.is-playing {
+      border-color: var(--accent-deep);
+      box-shadow: 0 0 0 2px var(--accent-tint);
+    }
+
+    .scene-card.is-learned {
+      background: #F9FAF6;
+      border-color: rgba(94, 115, 74, 0.34);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 9px;
+    }
+
+    .card-tags {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .tag-ep {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: 12.5px;
+      color: var(--accent-deep);
+      background: var(--accent-tint);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .tag-spk {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--accent-tint);
+      color: var(--accent-deep);
+    }
+
+    .tag-spk.alt {
+      background: rgba(110, 93, 78, 0.11);
+      color: var(--ink-muted);
+    }
+
+    .tag-pat {
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 6px;
+      max-width: 100%;
+    }
+
+    .tag-pat .th { font-family: 'Sarabun', sans-serif; font-weight: 600; }
+
+    .card-actions-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .icon-action {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-soft);
+      font-size: 15px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-action.bookmarked {
+      color: var(--star);
+      border-color: rgba(181, 135, 46, 0.45);
+      background: rgba(181, 135, 46, 0.10);
+    }
+
+    .icon-action.learned {
+      color: var(--ok);
+      border-color: rgba(94, 115, 74, 0.45);
+      background: var(--ok-soft);
+      font-weight: 700;
+    }
+
+    .sentence-box {
+      width: 100%;
+      text-align: left;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 12px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sentence-box:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-soft);
+    }
+
+    .sentence-box:active { transform: scale(0.992); }
+
+    .sent-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--ink);
+      cursor: default;
+    }
+
+    .sent-roman {
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--accent-deep);
+      font-weight: 500;
+    }
+
+    .sent-ko {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .masked-text { display: none !important; }
+
+    .card-footer {
+      margin-top: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tts-btn, .exp-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--accent-deep);
+      border-radius: 9px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .tts-btn.speaking {
+      background: var(--accent-deep);
+      color: #FDF9F0;
+      border-color: var(--accent-deep);
+    }
+
+    .tts-svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    .exp-panel {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .exp-block-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-deep);
+      margin-bottom: 3px;
+    }
+
+    .exp-formula {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-family: 'Sarabun', 'Noto Sans KR', sans-serif;
+    }
+
+    .vocab-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .vocab-chip {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 11.5px;
+    }
+
+    .vocab-chip .th { font-family: 'Sarabun', sans-serif; font-weight: 700; color: var(--ink); }
+    .vocab-chip .rm { color: var(--accent-deep); margin: 0 4px; font-size: 11px; }
+    .vocab-chip .ko { color: var(--ink-muted); }
+
+    .exp-nuance {
+      font-family: 'Sarabun', 'Noto Sans KR', sans-serif;
+      color: var(--ink-muted);
+    }
+
+    .exp-nuance + .exp-nuance {
+      margin-top: 4px;
+      padding-top: 4px;
+      border-top: 1px dotted var(--border);
+    }
+
+    /* 전체영상 탭 */
+    .ep-video-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 11px 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ep-video-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .ep-video-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent-deep);
+    }
+
+    .ep-video-parts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .part-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 8px;
+    }
+
+    .part-row.active {
+      border-color: var(--accent-deep);
+      background: var(--accent-tint);
+    }
+
+    .part-play-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .part-play-btn .dur {
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    .part-ext-link {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-deep);
+      text-decoration: none;
+      padding: 4px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      flex-shrink: 0;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 18px;
+      color: var(--ink-soft);
+      font-size: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .study-footer {
+      margin-top: 22px;
+      padding: 16px 14px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .btn-reset {
+      border: 1px solid rgba(145, 72, 58, 0.35);
+      background: var(--surface);
+      color: #8A4638;
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sig-line {
+      font-size: 11px;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+
+    .sig-line .th { font-family: 'Sarabun', sans-serif; }
+  
+    /* Girl Rules 3쌍 홈 카드(1열 폭 맞춤) & 다크 테마 고대비 가독성 */
+    .ep-grid.is-pairs {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .ep-card.pair-home-card {
+      width: 100%;
+      padding: 13px 15px;
+      gap: 7px;
+      text-align: left;
+      align-items: stretch;
+    }
+    .ep-card.pair-home-card .pair-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+    }
+    .ep-card.pair-home-card .pair-row-left {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      min-width: 0;
+    }
+    .ep-card.pair-home-card .ep-num {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .ep-card.pair-home-card .pair-th-sub {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .ep-card.pair-home-card .pair-row-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+    .search-input {
+      width: 100%;
+      min-width: 0;
+    }
+
+    /* 다크 테마 전용 고대비 보정 (기존 밝은 4개 드라마에는 영향 없음) */
+    .is-dark-theme .hero-img {
+      filter: sepia(0.28) hue-rotate(-24deg) saturate(1.35) contrast(1.04) brightness(0.86);
+    }
+    .is-dark-theme .btn-lib-float,
+    .is-dark-theme .progress-pill {
+      background: rgba(26, 12, 15, 0.80);
+      color: #FFF6F7;
+      border-color: rgba(244, 186, 195, 0.52);
+    }
+    .is-dark-theme .progress-pill::before {
+      background: #E87A8B;
+    }
+    .is-dark-theme .title-en {
+      color: #FFE4E8;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+    }
+    .is-dark-theme .title-th {
+      color: #F7CFD5;
+    }
+    .is-dark-theme .btn-secondary,
+    .is-dark-theme .btn-home,
+    .is-dark-theme .study-pill,
+    .is-dark-theme .now-playing-text,
+    .is-dark-theme .drawer-toggle,
+    .is-dark-theme .quick-title,
+    .is-dark-theme .ep-num,
+    .is-dark-theme .tts-btn,
+    .is-dark-theme .exp-btn,
+    .is-dark-theme .part-ext-link,
+    .is-dark-theme .ep-video-title,
+    .is-dark-theme .exp-block-label,
+    .is-dark-theme .pair-row-right {
+      color: #F7CFD5;
+    }
+    .is-dark-theme .sent-roman,
+    .is-dark-theme .pattern-banner-roman,
+    .is-dark-theme .vocab-chip .rm,
+    .is-dark-theme .pat-chip .num,
+    .is-dark-theme .pair-th-sub {
+      color: #E8A6B1;
+    }
+    .is-dark-theme .tag-ep {
+      color: #FFE4E8;
+      background: rgba(185, 59, 77, 0.28);
+      border-color: rgba(244, 186, 195, 0.35);
+    }
+    .is-dark-theme .tag-spk {
+      color: #F7CFD5;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .is-dark-theme .tag-spk.alt {
+      color: #E3C8CD;
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .is-dark-theme .ctrl-btn.active {
+      color: #FFE4E8;
+      border-color: #F4BAC3;
+      background: rgba(185, 59, 77, 0.32);
+    }
+    .is-dark-theme .scene-card.is-learned {
+      background: #222620;
+      border-color: rgba(156, 224, 178, 0.42);
+    }
+    .is-dark-theme .btn-reset {
+      color: #F7CFD5;
+      border-color: rgba(244, 186, 195, 0.45);
+    }
+    .is-dark-theme .ep-dot {
+      background: rgba(255, 255, 255, 0.24);
+    }
+    .is-dark-theme .ep-bar {
+      background: rgba(255, 255, 255, 0.10);
+    }
+
+
+    /* 파스텔 연노랑(#fff9d6 / #fee8a9) 등 밝은 포인트 테마 고대비 가독성 */
+    .is-light-accent .btn-primary {
+      color: #3A311C;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(138, 118, 66, 0.14);
+    }
+    .is-light-accent .tab-btn.active {
+      color: #3A311C;
+      border-color: var(--border-strong);
+      box-shadow: 0 3px 9px rgba(138, 118, 66, 0.14);
+    }
+    .is-light-accent .sub-pill.active {
+      background: var(--btn-grad);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+    .is-light-accent .pattern-num-badge {
+      background: var(--accent-light);
+      color: #3A311C;
+      border: 1px solid var(--border);
+    }
+    .is-light-accent .pat-chip.active {
+      background: var(--accent-pale);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+    .is-light-accent .pat-chip.active .num {
+      color: var(--accent-deep);
+    }
+    .is-light-accent .ep-card.pair-home-card {
+      border-left: 3.5px solid var(--accent-light);
+    }
+    .is-light-accent .ep-bar-fill {
+      background: linear-gradient(90deg, #FEE8A9 0%, #D9BE6C 100%);
+    }
+    .is-light-accent .ep-dot.partial {
+      background: #E8CF7F;
+    }
+    .is-light-accent .progress-pill {
+      background: rgba(255, 249, 214, 0.92);
+      color: #3A311C;
+      border-color: var(--border-strong);
+    }
+
+  
+    /* 책장 통합검색 (버튼 토글형 · Kinfolk 심미 유지) */
+    .lib-topbar-actions { display: inline-flex; align-items: center; gap: 6px; }
+    .lib-search-btn {
+      border: 1px solid var(--hairline-strong);
+      background: rgba(250, 248, 244, 0.55);
+      color: var(--lib-muted);
+      border-radius: 2px;
+      padding: 5px 10px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .lib-search-btn:hover, .lib-search-btn.is-open {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+    .global-search-panel {
+      position: relative;
+      z-index: 18;
+      background: #FAF8F4;
+      border-bottom: 1px solid var(--hairline-strong);
+      padding: 12px 18px 14px;
+    }
+    .gs-input-row { position: relative; display: flex; align-items: center; }
+    .gs-input {
+      width: 100%;
+      padding: 9px 34px 9px 12px;
+      border: 1px solid rgba(33, 31, 28, 0.24);
+      border-radius: 4px;
+      background: #FFFFFF;
+      color: var(--lib-ink);
+      font-size: 13px;
+      outline: none;
+    }
+    .gs-input:focus { border-color: #272522; }
+    .gs-clear {
+      position: absolute; right: 7px;
+      border: none; background: #ECE8E0; color: #5C564E;
+      width: 22px; height: 22px; border-radius: 50%;
+      font-size: 12px; cursor: pointer; display: none;
+      align-items: center; justify-content: center;
+    }
+    .gs-clear.visible { display: inline-flex; }
+    .gs-meta { margin-top: 7px; font-size: 11px; color: var(--lib-muted); }
+    .ph-filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0 8px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .ph-filter-row::-webkit-scrollbar { display: none; }
+    .ph-chip {
+      flex: 0 0 auto;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--paper-rule, #D8D1C5);
+      background: transparent;
+      color: var(--ink-muted, #6E675F);
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ph-chip.active {
+      background: var(--ink, #2B2825);
+      color: #F2EFE9;
+      border-color: var(--ink, #2B2825);
+    }
+    .ph-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--paper-rule, #DED7CB);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.6);
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .ph-item:hover { background: #FFFFFF; }
+    .ph-item-top {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .ph-drama-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #ECE7DE;
+      color: #4A443E;
+    }
+    .ph-num {
+      font-size: 11px;
+      font-weight: 600;
+      color: #8A8177;
+    }
+    .ph-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #2B2825;
+    }
+    .ph-roman {
+      font-size: 12px;
+      color: #7A7269;
+    }
+    .ph-ko {
+      font-size: 12.5px;
+      color: #554F48;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .ph-cnt {
+      font-size: 11px;
+      color: #8A8177;
+      white-space: nowrap;
+    }
+
+    .gs-results {
+      margin-top: 9px; max-height: 340px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .gs-card {
+      width: 100%; text-align: left; background: #FFFFFF;
+      border: 1px solid rgba(33, 31, 28, 0.13);
+      border-left: 3px solid var(--card-accent, #272522);
+      border-radius: 6px; padding: 9px 11px; cursor: pointer;
+    }
+    .gs-card:active { transform: scale(0.99); }
+    .gs-card-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 6px; margin-bottom: 4px; font-size: 10.5px; color: var(--lib-muted);
+    }
+    .gs-drama-badge { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--lib-ink); }
+    .gs-dot { width: 7px; height: 7px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.18); display: inline-block; }
+    .gs-th { font-family: 'Sarabun', sans-serif; font-size: 15px; font-weight: 600; color: var(--lib-ink); line-height: 1.4; }
+    .gs-roman { font-size: 11px; color: #7A565B; margin-top: 2px; }
+    .gs-ko { font-size: 11.5px; color: var(--lib-muted); margin-top: 2px; line-height: 1.4; }
+    .gs-hl { background: #F4E6C3; color: #211F1C; padding: 0 2px; border-radius: 2px; }
+
+    /* 바형 스마트폰 좁은 화면 레이아웃 보정 */
+    .lib-brand, .lib-brand-en, .lib-brand-ko,
+    .lib-search-btn, .lib-backup-btn, .ctrl-btn {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 480px) {
+      .lib-topbar {
+        padding: 14px 12px 12px;
+        gap: 6px;
+      }
+      .lib-brand {
+        gap: 7px;
+      }
+      .lib-brand-en {
+        font-size: 20px;
+        letter-spacing: 0.04em;
+      }
+      .lib-brand-sep {
+        height: 11px;
+      }
+      .lib-brand-ko {
+        font-size: 9.5px;
+        letter-spacing: 0.06em;
+      }
+      .lib-topbar-actions {
+        gap: 4px;
+      }
+      .lib-search-btn, .lib-backup-btn {
+        padding: 5px 7px;
+        font-size: 9.5px;
+        letter-spacing: 0.02em;
+      }
+      .player-controls {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        overflow-x: visible;
+        gap: 3px;
+      }
+      .player-controls .ctrl-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 5px 2px;
+        font-size: 9.8px;
+        letter-spacing: -0.02em;
+      }
+      .now-playing-actions .ctrl-btn {
+        padding: 4px 7px;
+        font-size: 10px;
+      }
+    }
+
+    /* 대사 속 패턴 하이라이트 (드라마 포인트컬러 형광펜 20%) */
+    .pat-hl {
+      background: color-mix(in srgb, var(--accent, #8B6F56) 20%, transparent);
+      color: inherit;
+      border-bottom: none;
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+
+    .now-playing-text {
+      min-width: 0;
+      flex: 1;
+    }
+    .now-playing-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .now-playing-actions .ctrl-btn {
+      padding: 4px 8px;
+      font-size: 10.5px;
+    }
+
+    /* 작은 화면 점프 시 상단 영상 가림 방지 */
+    .scene-card {
+      scroll-margin-top: 250px;
+    }
+    @media (max-width: 480px) {
+      .scene-card {
+        scroll-margin-top: 280px;
+      }
+    }
+
+    /* 패턴 모아보기 중복 묶기 작품 칩 */
+    .ph-group-card {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      border: 1px solid var(--paper-rule, #DED7CB);
+      border-radius: 10px;
+      background: rgba(255,255,255,0.6);
+      overflow: hidden;
+    }
+    .ph-group-card .ph-item {
+      border: none;
+      border-radius: 0;
+      background: transparent;
+    }
+    .ph-group-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 0 12px 10px;
+    }
+    .ph-drama-jump {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--paper-rule, #D8D1C5);
+      background: #F6F3EC;
+      color: #3D3833;
+      font-size: 11.5px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .ph-drama-jump:hover {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+
+    /* 문장 속 단어 탭 사전 팝업 (킨포크 무드) */
+    .word-tok {
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background 0.14s ease;
+      padding: 0 1px;
+    }
+    .word-tok:hover, .word-tok.is-selected {
+      background: rgba(139, 111, 86, 0.22);
+    }
+    .word-tok.pat-hl {
+      background: color-mix(in srgb, var(--accent, #8B6F56) 20%, transparent);
+    }
+    .word-tok.pat-hl.is-selected {
+      background: color-mix(in srgb, var(--accent, #8B6F56) 38%, transparent);
+      outline: 1px solid color-mix(in srgb, var(--accent, #8B6F56) 55%, transparent);
+    }
+    .dict-popup {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      width: min(520px, calc(100vw - 24px));
+      background: #FAF8F4;
+      border: 1px solid var(--hairline-strong, rgba(39,37,34,0.22));
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(28, 25, 22, 0.18);
+      padding: 13px 15px;
+      z-index: 900;
+      color: #272522;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+    .dict-popup.is-hidden { display: none; }
+    .dict-pop-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .dict-pop-th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #1F1D1A;
+    }
+    .dict-pop-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .dict-pop-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid rgba(39,37,34,0.22);
+      background: #F2EFE9;
+      color: #272522;
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1;
+      cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .dict-pop-btn:hover {
+      background: #E8E3D9;
+    }
+    .dict-pop-btn:active {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+    .dict-pop-meta {
+      font-size: 12px;
+      color: #6B645C;
+      margin-bottom: 5px;
+    }
+    .dict-pop-mean {
+      font-size: 14px;
+      font-weight: 500;
+      color: #272522;
+      line-height: 1.45;
+    }
+    .dict-pop-parts {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(39,37,34,0.16);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .dict-part-chip {
+      font-size: 11.5px;
+      background: #EFECE5;
+      border-radius: 6px;
+      padding: 3px 7px;
+      color: #46403A;
+    }
+  
+    .lib-back-study {
+      color: var(--lib-ink);
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid var(--hairline-strong);
+      padding-bottom: 1px;
+      transition: opacity 0.15s ease;
+    }
+    .lib-back-study:hover { opacity: 0.68; }
+    .strip-dot { margin: 0 7px; opacity: 0.45; }
+    .dict-pop-btn.is-saved {
+      background: #272522;
+      color: #FAF8F4;
+      border-color: #272522;
+    }
+    .dict-pop-btn.is-saved:hover {
+      background: #3d3934;
+    }
+    .dict-pop-status {
+      margin-top: 6px;
+      font-size: 11px;
+      color: #6E563B;
+      min-height: 15px;
+    }
+    .dict-pop-status.is-hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div id="wordDictPopup" class="dict-popup is-hidden" role="dialog" aria-label="단어 사전 팝업">
+    <div class="dict-pop-head">
+      <div class="dict-pop-th" id="dictPopTh"></div>
+      <div class="dict-pop-actions">
+        <button type="button" id="dictPopSpeak" class="dict-pop-btn" aria-label="발음 듣기"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg><span>듣기</span></button>
+        <button type="button" id="dictPopSave" class="dict-pop-btn" aria-label="Thai Study 내 단어장에 저장">내 단어장</button>
+        <button type="button" id="dictPopClose" class="dict-pop-btn">닫기</button>
+      </div>
+    </div>
+    <div class="dict-pop-meta" id="dictPopMeta"></div>
+    <div class="dict-pop-mean" id="dictPopMean"></div>
+    <div class="dict-pop-parts" id="dictPopParts"></div>
+    <div class="dict-pop-status is-hidden" id="dictPopStatus"></div>
+  </div>
+  <main class="app-shell">
+    <!-- ==================== 1. LIBRARY 서재 메인 (Kinfolk Editorial) ==================== -->
+    <section id="libraryView" aria-label="시청각자료실 메인">
+      <header class="lib-topbar">
+        <button type="button" id="btnLibResetSelect" class="lib-brand" aria-label="Library 시청각자료실">
+          <span class="lib-brand-en">Library</span>
+          <span class="lib-brand-sep" aria-hidden="true"></span>
+          <span class="lib-brand-ko">시청각자료실</span>
+        </button>
+        <div class="lib-topbar-actions">
+          <button type="button" id="btnTogglePatternHub" class="lib-search-btn" aria-expanded="false">패턴 모아보기</button>
+          <button type="button" id="btnToggleGlobalSearch" class="lib-search-btn" aria-expanded="false">통합검색</button>
+          <button type="button" id="btnOpenBackup" class="lib-backup-btn">기록 백업</button>
+        </div>
+      </header>
+
+      <div id="globalSearchPanel" class="global-search-panel is-hidden">
+        <div class="gs-input-row">
+          <input id="globalSearchInput" class="gs-input" type="search" autocomplete="off" placeholder="전 작품 태국어 · 로마자(성조 무시) · 한국어 통합검색">
+          <button id="globalSearchClear" class="gs-clear" type="button" aria-label="지우기">×</button>
+        </div>
+        <div id="globalSearchMeta" class="gs-meta"></div>
+        <div id="globalSearchResults" class="gs-results"></div>
+      </div>
+
+      <div id="patternHubPanel" class="global-search-panel is-hidden">
+        <div class="gs-input-row">
+          <input id="patternHubInput" class="gs-input" type="search" autocomplete="off" placeholder="전 작품 패턴 태국어 · 병음 · 한국어 필터">
+          <button id="patternHubClear" class="gs-clear" type="button" aria-label="지우기">×</button>
+        </div>
+        <div id="patternHubDramas" class="ph-filter-row"></div>
+        <div id="patternHubMeta" class="gs-meta"></div>
+        <div id="patternHubResults" class="gs-results"></div>
+      </div>
+
+      <div class="lib-editorial-strip">
+        <span class="strip-left"><a href="../" class="lib-back-study" aria-label="Thai Study로 돌아가기">← Thai Study</a><span class="strip-dot" aria-hidden="true">·</span>Thai Pattern Archive</span>
+        <span class="strip-right" id="libVolumeCount">10 Volumes</span>
+      </div>
+
+      <div class="studio-stage" id="studioStage">
+        <svg class="leader-svg" id="leaderSvg" aria-hidden="true"></svg>
+
+        <div class="wall-zone" id="wallZone">
+          <div class="wall-hint" id="wallHint">
+            <div class="wall-hint-label">Index</div>
+            <div class="wall-hint-rule"></div>
+            <div class="wall-hint-text">책장에서 책을<br/>꺼내어 주세요</div>
+          </div>
+
+          <button type="button" class="title-placard" id="titlePlacard" aria-label="선택한 드라마 열기">
+            <div class="placard-en" id="placardEn"></div>
+            <div class="placard-row">
+              <span class="placard-th" id="placardTh"></span>
+              <span class="placard-arrow">→</span>
+            </div>
+          </button>
+
+          <div class="wall-issue-note">Edition<br/>Quiet Study</div>
+        </div>
+
+        <div class="bookcase-frame" id="bookcaseFrame"></div>
+      </div>
+
+      <footer class="lib-footer">Library 시청각자료실 | ㅇㅣㄹ ㅇㅕ</footer>
+    </section>
+
+    <!-- ==================== 2. 드라마 홈 화면 ==================== -->
+    <section id="dramaHomeView" class="is-hidden" aria-label="드라마 홈 화면">
+      <div class="hero-wrap">
+        <img id="heroImg" class="hero-img" alt="드라마 커버 이미지" />
+        <div class="hero-fade"></div>
+        <button type="button" id="btnDramaToLibrary" class="btn-lib-float">◂ Library</button>
+        <div id="homeProgressPill" class="progress-pill">익힘 0 / 0</div>
+      </div>
+
+      <div class="home-body">
+        <header class="title-block">
+          <h1 id="dramaTitleEn" class="title-en"></h1>
+          <div id="dramaTitleTh" class="title-th"></div>
+        </header>
+
+        <div class="cta-row">
+          <button type="button" id="btnAllPatterns" class="btn-primary">전체 패턴 모아보기</button>
+          <button type="button" id="btnContinue" class="btn-secondary">이어서 듣기 ▸</button>
+        </div>
+
+        <section class="ep-section" aria-label="에피소드별 패턴 보기">
+          <div class="section-head">
+            <div id="homeEpLabel" class="section-label">에피소드별 패턴 보기</div>
+            <div id="homeEpSub" class="section-sub"></div>
+          </div>
+          <div id="homeEpGrid" class="ep-grid"></div>
+        </section>
+
+        <section class="quick-grid" aria-label="빠른 이동">
+          <button type="button" id="btnHomeReview" class="quick-card">
+            <div class="quick-title">복습함 <span class="arrow">▸</span></div>
+            <div id="homeReviewDesc" class="quick-desc">북마크 0 · 미익힘 0</div>
+          </button>
+          <button type="button" id="btnHomeVideos" class="quick-card">
+            <div class="quick-title">전체영상 <span class="arrow">▸</span></div>
+            <div id="homeVideosDesc" class="quick-desc"></div>
+          </button>
+        </section>
+      </div>
+
+      <footer id="dramaHomeFooter" class="home-footer"></footer>
+    </section>
+
+    <!-- ==================== 3. 학습 화면 ==================== -->
+    <section id="studyView" class="is-hidden" aria-label="학습 화면">
+      <header class="study-topbar">
+        <div class="topbar-left">
+          <button type="button" id="btnStudyToLibrary" class="btn-lib-top">Library</button>
+          <button type="button" id="btnGoDramaHome" class="btn-home">◂ 홈</button>
+        </div>
+        <div id="studyTitle" class="study-title">전체 패턴</div>
+        <div id="studyProgressPill" class="study-pill">익힘 0 / 0</div>
+      </header>
+
+      <div class="player-sticky" id="playerSticky">
+        <div id="playerFrameWrap" class="player-frame-wrap">
+          <div class="player-ratio">
+            <div id="ytPlayerMount"></div>
+            <div id="playerPlaceholder" class="player-placeholder">
+              <div id="placeholderTitle" class="en">Library</div>
+              <div class="sub">문장 상자를 누르면 해당 대사 시점부터 재생됩니다</div>
+            </div>
+          </div>
+        </div>
+        <div class="now-playing-bar">
+          <div id="nowPlayingText" class="now-playing-text">재생 중인 장면 없음</div>
+          <div class="now-playing-actions">
+            <button type="button" id="ctrlSizeToggle" class="ctrl-btn">작게</button>
+            <a id="ctrlYoutubeExt" class="ctrl-btn" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">유튜브 ↗</a>
+          </div>
+        </div>
+        <div class="player-controls">
+          <button type="button" id="btnPrevScene" class="ctrl-btn">◂ 이전</button>
+          <button type="button" id="ctrlLineTime" class="ctrl-btn">대사 시점</button>
+          <button type="button" id="btnNextScene" class="ctrl-btn">다음 ▸</button>
+          <button type="button" id="ctrlBack3" class="ctrl-btn">-3초</button>
+          <button type="button" id="ctrlPlayToggle" class="ctrl-btn primary">재생</button>
+          <button type="button" id="ctrlFwd3" class="ctrl-btn">+3초</button>
+          <button type="button" class="ctrl-btn speed-btn" data-rate="0.75">0.75x</button>
+          <button type="button" class="ctrl-btn speed-btn" data-rate="0.9">0.9x</button>
+          <button type="button" class="ctrl-btn speed-btn active" data-rate="1">1.0x</button>
+        </div>
+      </div>
+
+      <nav class="study-tabs" aria-label="학습 메뉴">
+        <button type="button" class="tab-btn active" data-tab="patterns" id="tabPatterns">패턴</button>
+        <button type="button" class="tab-btn" data-tab="episodes" id="tabEpisodes">에피소드</button>
+        <button type="button" class="tab-btn" data-tab="review" id="tabReview">복습함</button>
+        <button type="button" class="tab-btn" data-tab="videos" id="tabVideos">전체영상</button>
+      </nav>
+
+      <div id="toolsBar" class="tools-bar">
+        <div class="search-wrap">
+          <input id="searchInput" class="search-input" type="search" autocomplete="off" spellcheck="false" placeholder="태국어·병음(성조 무시)·한국어 뜻 검색..." />
+          <button type="button" id="btnSearchClear" class="search-clear" aria-label="검색어 지우기">×</button>
+        </div>
+        <div class="toggle-row">
+          <div class="toggle-group">
+            <button type="button" id="btnToggleRoman" class="toggle-chip">병음 가리기</button>
+            <button type="button" id="btnToggleKo" class="toggle-chip">뜻 가리기</button>
+          </div>
+          <div id="resultCount" class="result-count"></div>
+        </div>
+      </div>
+
+      <div id="pairDrawer" class="drawer-box is-hidden">
+        <button type="button" id="btnPairDrawerToggle" class="drawer-toggle">
+          <span id="pairDrawerTitleText">인물 조합 바로가기</span>
+          <span id="pairDrawerArrow">▾</span>
+        </button>
+        <div id="pairDrawerContent" class="drawer-content is-hidden"></div>
+      </div>
+
+      <div id="patternDrawer" class="drawer-box is-hidden">
+        <button type="button" id="btnDrawerToggle" class="drawer-toggle">
+          <span id="drawerTitleText">핵심 패턴 바로가기</span>
+          <span id="drawerArrow">▾</span>
+        </button>
+        <div id="drawerContent" class="drawer-content is-hidden"></div>
+      </div>
+
+      <div id="subFilterBar" class="sub-filter-bar is-hidden"></div>
+
+      <div id="contentList" class="content-list"></div>
+
+      <footer class="study-footer">
+        <button type="button" id="btnResetProgress" class="btn-reset">이 드라마 학습 기록 초기화</button>
+        <div id="studyFooterSig" class="sig-line"></div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- 백업 모달 -->
+  <div id="backupModal" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-label="학습 기록 백업">
+    <div class="modal-card">
+      <div class="modal-title">전체 학습 기록 백업 · 복원</div>
+      <div class="modal-desc">모든 드라마의 익힘 체크, 북마크, 최근 재생 위치를 JSON 파일로 저장하거나 다른 기기에서 불러올 수 있습니다.</div>
+      <div class="modal-actions">
+        <button type="button" id="btnExportBackup" class="modal-btn dark">백업 파일 내보내기 (.json)</button>
+        <button type="button" id="btnImportBackup" class="modal-btn">백업 파일 불러오기</button>
+        <button type="button" id="btnCloseBackup" class="modal-btn">닫기</button>
+      </div>
+      <input type="file" id="backupFileInput" accept="application/json,.json" class="is-hidden" />
+    </div>
+  </div>
+
+  <!-- 드라마 카탈로그 (새 드라마 추가 시 이 파일만 수정) -->
+  <script src="../data-words.js"></script>
+  <script src="./data/catalog.js"></script>
+  <script>
+    window.DRAMA_DATA = window.DRAMA_DATA || {};
+    const CATALOG = Array.isArray(window.LIBRARY_CATALOG) ? window.LIBRARY_CATALOG : [];
+    const CATALOG_MAP = Object.fromEntries(CATALOG.map(d => [d.id, d]));
+
+    const STORAGE_KEY = 'thai_library_unified_state_v1';
+    const defaultGlobalState = {
+      prefs: { videoSmall: false, hideRoman: false, hideKo: false, playbackRate: 1 },
+      dramas: {}
+    };
+
+    function loadGlobalState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(defaultGlobalState));
+        const parsed = JSON.parse(raw);
+        return {
+          prefs: {
+            videoSmall: Boolean(parsed.prefs && parsed.prefs.videoSmall),
+            hideRoman: Boolean(parsed.prefs && parsed.prefs.hideRoman),
+            hideKo: Boolean(parsed.prefs && parsed.prefs.hideKo),
+            playbackRate: (parsed.prefs && [0.75, 0.9, 1].includes(parsed.prefs.playbackRate)) ? parsed.prefs.playbackRate : 1
+          },
+          dramas: (parsed.dramas && typeof parsed.dramas === 'object') ? parsed.dramas : {}
+        };
+      } catch (e) {
+        return JSON.parse(JSON.stringify(defaultGlobalState));
+      }
+    }
+
+    let globalState = loadGlobalState();
+    function saveGlobalState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(globalState)); } catch (e) {}
+    }
+
+    function getDramaState(dramaId) {
+      if (!globalState.dramas[dramaId]) {
+        globalState.dramas[dramaId] = { learned: [], bookmarks: [], lastSceneId: null };
+      }
+      const st = globalState.dramas[dramaId];
+      if (!Array.isArray(st.learned)) st.learned = [];
+      if (!Array.isArray(st.bookmarks)) st.bookmarks = [];
+      return st;
+    }
+
+    // 동적 드라마 데이터 로더 (새 드라마 추가 시에도 index.html 수정 불필요)
+    const loadingPromises = {};
+    function loadDramaData(dramaId) {
+      if (window.DRAMA_DATA[dramaId]) return Promise.resolve(window.DRAMA_DATA[dramaId]);
+      if (loadingPromises[dramaId]) return loadingPromises[dramaId];
+      const meta = CATALOG_MAP[dramaId];
+      if (!meta || !meta.dataFile) return Promise.reject(new Error('Unknown drama: ' + dramaId));
+      loadingPromises[dramaId] = new Promise((resolve, reject) => {
+        const s = document.createElement('script');
+        s.src = meta.dataFile;
+        s.onload = () => {
+          if (window.DRAMA_DATA[dramaId]) resolve(window.DRAMA_DATA[dramaId]);
+          else reject(new Error('Drama data missing after load: ' + dramaId));
+        };
+        s.onerror = () => reject(new Error('Failed to load ' + meta.dataFile));
+        document.head.appendChild(s);
+      });
+      return loadingPromises[dramaId];
+    }
+
+    // 현재 로드된 드라마 런타임 컨텍스트
+    let currentDrama = null;
+    let PATTERN_MAP = {};
+    let SCENE_MAP = {};
+
+    // 네비게이션 상태
+    let nav = {
+      view: 'library',        // 'library' | 'dramaHome' | 'study'
+      dramaId: null,
+      tab: 'patterns',        // 'patterns' | 'episodes' | 'review' | 'videos'
+      patternId: 'ALL',
+      pairId: 'ALL',
+      workId: 'ALL',
+      ep: 1,
+      reviewMode: 'unlearned' // 'unlearned' | 'bookmarked' | 'learned'
+    };
+
+    let selectedBookId = null;
+    let drawerOpen = false;
+    let pairDrawerOpen = false;
+    let openExpId = null;
+    let currentPlaying = { vid: null, sec: 0, sceneId: null, label: '' };
+
+    const $ = id => document.getElementById(id);
+    const metaThemeColor = $('metaThemeColor');
+    const libraryView = $('libraryView');
+    const dramaHomeView = $('dramaHomeView');
+    const studyView = $('studyView');
+    const libVolumeCount = $('libVolumeCount');
+    const studioStage = $('studioStage');
+    const bookcaseFrame = $('bookcaseFrame');
+    const leaderSvg = $('leaderSvg');
+    const wallHint = $('wallHint');
+    const titlePlacard = $('titlePlacard');
+    const placardEn = $('placardEn');
+    const placardTh = $('placardTh');
+    const heroImg = $('heroImg');
+    const dramaTitleEn = $('dramaTitleEn');
+    const dramaTitleTh = $('dramaTitleTh');
+    const homeProgressPill = $('homeProgressPill');
+    const btnAllPatterns = $('btnAllPatterns');
+    const homeEpSub = $('homeEpSub');
+    const homeEpGrid = $('homeEpGrid');
+    const homeReviewDesc = $('homeReviewDesc');
+    const homeVideosDesc = $('homeVideosDesc');
+    const dramaHomeFooter = $('dramaHomeFooter');
+    const studyTitle = $('studyTitle');
+    const studyProgressPill = $('studyProgressPill');
+    const playerFrameWrap = $('playerFrameWrap');
+    const playerPlaceholder = $('playerPlaceholder');
+    const placeholderTitle = $('placeholderTitle');
+    const nowPlayingText = $('nowPlayingText');
+    const ctrlPlayToggle = $('ctrlPlayToggle');
+    const ctrlSizeToggle = $('ctrlSizeToggle');
+    const ctrlYoutubeExt = $('ctrlYoutubeExt');
+    const tabPatterns = $('tabPatterns');
+    const tabEpisodes = $('tabEpisodes');
+    const toolsBar = $('toolsBar');
+    const searchInput = $('searchInput');
+    const btnSearchClear = $('btnSearchClear');
+    const btnToggleRoman = $('btnToggleRoman');
+    const btnToggleKo = $('btnToggleKo');
+    const resultCount = $('resultCount');
+    const homeEpLabel = $('homeEpLabel');
+    const pairDrawer = $('pairDrawer');
+    const pairDrawerTitleText = $('pairDrawerTitleText');
+    const pairDrawerContent = $('pairDrawerContent');
+    const pairDrawerArrow = $('pairDrawerArrow');
+    const patternDrawer = $('patternDrawer');
+    const drawerTitleText = $('drawerTitleText');
+    const drawerContent = $('drawerContent');
+    const drawerArrow = $('drawerArrow');
+    const subFilterBar = $('subFilterBar');
+    const contentList = $('contentList');
+    const studyFooterSig = $('studyFooterSig');
+    const backupModal = $('backupModal');
+    const backupFileInput = $('backupFileInput');
+
+    // 성조·하이픈 무시 정규화 검색 (Unicode NFD)
+    function normalizeForSearch(str) {
+      return String(str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[-‐‑‒–—·.,!?()\[\]"'’‘]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function fmtTime(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+    }
+
+    function escHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // ==================== 테마 적용 ====================
+    function applyDramaTheme(drama) {
+      const root = document.documentElement.style;
+      if (!drama || !drama.theme) {
+        ['--bg','--surface','--surface-soft','--border','--border-strong',
+         '--accent','--accent-deep','--accent-light','--accent-pale','--accent-tint',
+         '--btn-grad','--banner-grad','--ink','--ink-muted','--ink-soft',
+         '--ok','--ok-soft','--star'].forEach(k => root.removeProperty(k));
+        document.documentElement.classList.remove('is-dark-theme', 'is-light-accent');
+        metaThemeColor.setAttribute('content', '#F2EFE9');
+        return;
+      }
+      const t = drama.theme;
+      root.setProperty('--bg', t.bg);
+      root.setProperty('--surface', t.surface);
+      root.setProperty('--surface-soft', t.surfaceSoft);
+      root.setProperty('--border', t.border);
+      root.setProperty('--border-strong', t.borderStrong);
+      root.setProperty('--accent', t.accent);
+      root.setProperty('--accent-deep', t.accentDeep);
+      root.setProperty('--accent-light', t.accentLight);
+      root.setProperty('--accent-pale', t.accentPale);
+      root.setProperty('--accent-tint', t.accentTint);
+      root.setProperty('--btn-grad', t.btnGrad);
+      root.setProperty('--banner-grad', t.bannerGrad);
+      root.setProperty('--ink', t.ink);
+      root.setProperty('--ink-muted', t.inkMuted);
+      root.setProperty('--ink-soft', t.inkSoft);
+      root.setProperty('--ok', t.ok);
+      root.setProperty('--ok-soft', t.okSoft);
+      root.setProperty('--star', t.star);
+      document.documentElement.classList.toggle('is-dark-theme', Boolean(t.isDark));
+      document.documentElement.classList.toggle('is-light-accent', Boolean(t.isLightAccent));
+      metaThemeColor.setAttribute('content', t.bg);
+    }
+
+    // ==================== 1. LIBRARY 책장 렌더링 (Kinfolk Editorial) ====================
+    const NEUTRAL_PALETTE = [
+      '#F3F0EA','#ECE8DF','#E4DFD4','#DBD5C8','#D0C9BB',
+      '#C4BDB0','#B7B0A2','#A59E91','#8E877B','#767065',
+      '#5C574F','#44403A','#302D29','#9A8A78','#B6A794','#EAE5DC'
+    ];
+
+    function makeStackHTML(variant) {
+      if (variant === 'stackA') {
+        return `<div class="book-stack" style="width:36px;">
+          <div class="stack-item" style="height:5px;background:#F3F0EA;"></div>
+          <div class="stack-item" style="height:6px;background:#DFD9CD;"></div>
+          <div class="stack-item" style="height:5px;background:#ECE8DF;"></div>
+          <div class="stack-item" style="height:6px;background:#CFC8BA;"></div>
+        </div>`;
+      }
+      return `<div class="book-stack" style="width:32px;">
+        <div class="stack-item" style="height:5px;background:#E8E3D9;"></div>
+        <div class="stack-item" style="height:6px;background:#D4CEC1;"></div>
+        <div class="stack-item" style="height:5px;background:#F1EEE7;"></div>
+      </div>`;
+    }
+
+    const SHELF_SPECS = [
+      { stack: 'stackA', stackPos: 'start', stackW: 40, seed: 17 },
+      { stack: null,     stackPos: null,    stackW: 0,  seed: 37 },
+      { stack: 'stackB', stackPos: 'end',   stackW: 36, seed: 61 },
+      { stack: null,     stackPos: null,    stackW: 0,  seed: 89 },
+    ];
+
+    function buildBookcase() {
+      libVolumeCount.textContent = String(CATALOG.length).padStart(2, '0') + ' Volumes';
+      bookcaseFrame.innerHTML = '';
+
+      // 책장 실제 가로 폭 측정 (패딩/테두리 제외) — 얇은 책 권수를 자동으로 늘려 끝까지 꽉 채움
+      const frameInnerW = bookcaseFrame.clientWidth > 80
+        ? (bookcaseFrame.clientWidth - 22)
+        : 276;
+      const GAP = 1.5;
+
+      const byShelf = [[], [], [], []];
+      CATALOG.forEach((d, idx) => {
+        const sh = typeof d.shelf === 'number' ? Math.max(0, Math.min(3, d.shelf)) : (idx % 4);
+        byShelf[sh].push(d);
+      });
+
+      SHELF_SPECS.forEach((spec, sIdx) => {
+        const bay = document.createElement('div');
+        bay.className = 'shelf-bay';
+
+        let rand = spec.seed;
+        const nextR = () => { rand = (rand * 9301 + 49297) % 233280; return rand / 233280; };
+
+        const shelfDramas = byShelf[sIdx].slice().sort((a, b) => (a.slot || 0) - (b.slot || 0));
+        let fixedW = spec.stack ? (spec.stackW + GAP) : 0;
+        shelfDramas.forEach(d => { fixedW += (d.spineW || 20) + GAP; });
+
+        // 남은 가로 폭을 얇은 책(5~10px) 권수로 촘촘하게 끝까지 채우기
+        const fillers = [];
+        let usedW = fixedW;
+        while (usedW + 7.5 <= frameInnerW && fillers.length < 60) {
+          const w = Math.floor(5 + nextR() * 5.8); // 5px ~ 10px 얇은 두께 유지
+          const h = Math.floor(64 + nextR() * 29);
+          const c = NEUTRAL_PALETTE[Math.floor(nextR() * NEUTRAL_PALETTE.length)];
+          const leanRoll = nextR();
+          const lean = leanRoll > 0.94 ? (nextR() > 0.5 ? 'lean-r' : 'lean-l') : '';
+          if (usedW + w + GAP > frameInnerW + 2) {
+            const rem = Math.floor(frameInnerW - usedW);
+            if (rem >= 5) {
+              fillers.push({ w: rem, h, c, lean: '' });
+              usedW += rem + GAP;
+            }
+            break;
+          }
+          fillers.push({ w, h, c, lean });
+          usedW += w + GAP;
+        }
+
+        // 시퀀스 조립: 얇은 책들 사이에 드라마 책(비율 위치)과 수평 더미 배치
+        const seq = fillers.map(f => ({ filler: f }));
+        shelfDramas.forEach((d, j) => {
+          const ratio = typeof d.slot === 'number'
+            ? Math.min(0.86, Math.max(0.08, d.slot / 14))
+            : Math.min(0.82, 0.2 + j * 0.28);
+          const pos = Math.min(seq.length, Math.max(0, Math.round(seq.length * ratio)));
+          seq.splice(pos, 0, { drama: d });
+        });
+
+        if (spec.stack === 'stackA' && spec.stackPos === 'start') {
+          seq.unshift({ stack: 'stackA' });
+        } else if (spec.stack === 'stackB' && spec.stackPos === 'end') {
+          const insertAt = Math.max(0, seq.length - 3);
+          seq.splice(insertAt, 0, { stack: 'stackB' });
+        }
+
+        seq.forEach(item => {
+          if (item.drama) {
+            const d = item.drama;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'drama-book' + (selectedBookId === d.id ? ' is-active' : '');
+            btn.dataset.id = d.id;
+            btn.style.width = (d.spineW || 20) + 'px';
+            btn.style.height = (d.spineH || 95) + '%';
+            btn.style.background = d.spineBg || d.spineColor || '#8A7763';
+            btn.setAttribute('aria-label', d.titleEn + ' 책 선택');
+            const titleStyle = d.spineTextColor ? ' style="color:' + escHtml(d.spineTextColor) + ';text-shadow:none;"' : '';
+            btn.innerHTML = '<span class="spine-title"' + titleStyle + '>' + escHtml(d.spineTitle || d.titleEn) + '</span>';
+            btn.addEventListener('click', e => {
+              e.stopPropagation();
+              if (selectedBookId === d.id) {
+                openDramaHome(d.id);
+              } else {
+                selectBook(d.id);
+              }
+            });
+            bay.appendChild(btn);
+          } else if (item.stack) {
+            bay.insertAdjacentHTML('beforeend', makeStackHTML(item.stack));
+          } else {
+            const f = item.filler;
+            const div = document.createElement('div');
+            div.className = 'spine' + (f.lean ? ' ' + f.lean : '');
+            div.style.width = f.w + 'px';
+            div.style.height = f.h + '%';
+            div.style.background = f.c;
+            bay.appendChild(div);
+          }
+        });
+
+        bookcaseFrame.appendChild(bay);
+      });
+    }
+
+    function clearSelection() {
+      selectedBookId = null;
+      document.querySelectorAll('.drama-book.is-active').forEach(b => b.classList.remove('is-active'));
+      titlePlacard.classList.remove('visible');
+      wallHint.classList.remove('hidden');
+      leaderSvg.innerHTML = '';
+    }
+
+    function selectBook(dramaId) {
+      const d = CATALOG_MAP[dramaId];
+      if (!d) return;
+      selectedBookId = dramaId;
+      document.querySelectorAll('.drama-book').forEach(b => {
+        b.classList.toggle('is-active', b.dataset.id === dramaId);
+      });
+      wallHint.classList.add('hidden');
+      titlePlacard.style.setProperty('--placard-accent', d.spineColor || '#211F1C');
+      placardEn.textContent = d.titleEn;
+      placardTh.textContent = d.titleTh;
+      titlePlacard.classList.add('visible');
+      requestAnimationFrame(() => positionPlacardAndLine(dramaId));
+    }
+
+    function positionPlacardAndLine(dramaId) {
+      const d = CATALOG_MAP[dramaId];
+      const bookEl = bookcaseFrame.querySelector('.drama-book[data-id="' + dramaId + '"]');
+      if (!d || !bookEl || nav.view !== 'library') return;
+
+      const stageRect = studioStage.getBoundingClientRect();
+      const bRect = bookEl.getBoundingClientRect();
+      const targetY = bRect.top + bRect.height * 0.44 - stageRect.top;
+      const clampedY = Math.max(48, Math.min(stageRect.height - 54, targetY));
+      titlePlacard.style.top = clampedY + 'px';
+
+      const pRect = titlePlacard.getBoundingClientRect();
+      const x1 = pRect.right - stageRect.left;
+      const y1 = pRect.top + pRect.height / 2 - stageRect.top;
+      const x2 = bRect.left - stageRect.left + 2;
+      const y2 = bRect.top + bRect.height * 0.44 - stageRect.top;
+      const midX = x1 + Math.max(10, (x2 - x1) * 0.36);
+
+      leaderSvg.innerHTML =
+        '<polyline points="' + x1 + ',' + y1 + ' ' + midX + ',' + y1 + ' ' + x2 + ',' + y2 + '" fill="none" stroke="' + (d.spineColor || '#211F1C') + '" stroke-width="0.9" stroke-opacity="0.78"/>' +
+        '<circle cx="' + x2 + '" cy="' + y2 + '" r="2.2" fill="' + (d.spineColor || '#211F1C') + '"/>';
+    }
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      if (nav.view === 'library') {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          buildBookcase();
+          if (selectedBookId) positionPlacardAndLine(selectedBookId);
+        }, 80);
+      }
+    });
+
+    // ==================== YouTube IFrame API ====================
+    let ytPlayer = null;
+    let ytApiReady = false;
+    let pendingPlay = null;
+
+    (function loadYT() {
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(tag);
+    })();
+
+    window.onYouTubeIframeAPIReady = function () {
+      ytApiReady = true;
+      if (pendingPlay) {
+        const p = pendingPlay;
+        pendingPlay = null;
+        playVideoAt(p.vid, p.sec, p.sceneId, p.label);
+      }
+    };
+
+    function playVideoAt(vid, sec, sceneId, label) {
+      stopTTS();
+      currentPlaying = { vid, sec: Math.max(0, Math.floor(sec || 0)), sceneId: sceneId || null, label: label || '' };
+      if (currentDrama && sceneId && SCENE_MAP[sceneId]) {
+        const dst = getDramaState(currentDrama.id);
+        dst.lastSceneId = sceneId;
+        saveGlobalState();
+      }
+      playerPlaceholder.classList.add('is-hidden');
+      nowPlayingText.textContent = label || '재생 중';
+      ctrlYoutubeExt.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(vid) + '&t=' + currentPlaying.sec + 's';
+      highlightPlayingCard();
+
+      if (!ytApiReady) {
+        pendingPlay = { vid, sec: currentPlaying.sec, sceneId, label };
+        return;
+      }
+
+      if (!ytPlayer) {
+        ytPlayer = new YT.Player('ytPlayerMount', {
+          videoId: vid,
+          playerVars: {
+            autoplay: 1,
+            playsinline: 1,
+            rel: 0,
+            modestbranding: 1,
+            start: currentPlaying.sec
+          },
+          events: {
+            onReady: function (ev) {
+              try {
+                ev.target.setPlaybackRate(globalState.prefs.playbackRate || 1);
+                ev.target.seekTo(currentPlaying.sec, true);
+                ev.target.playVideo();
+              } catch (e) {}
+            },
+            onStateChange: function (ev) {
+              ctrlPlayToggle.textContent = (ev.data === YT.PlayerState.PLAYING) ? '정지' : '재생';
+            }
+          }
+        });
+      } else {
+        try {
+          const loadedUrl = ytPlayer.getVideoUrl ? ytPlayer.getVideoUrl() : '';
+          if (loadedUrl.includes(vid)) {
+            ytPlayer.seekTo(currentPlaying.sec, true);
+            ytPlayer.playVideo();
+          } else {
+            ytPlayer.loadVideoById({ videoId: vid, startSeconds: currentPlaying.sec });
+          }
+          ytPlayer.setPlaybackRate(globalState.prefs.playbackRate || 1);
+        } catch (e) {}
+      }
+    }
+
+    function stopVideo() {
+      try {
+        if (ytPlayer && ytPlayer.pauseVideo) ytPlayer.pauseVideo();
+      } catch (e) {}
+      ctrlPlayToggle.textContent = '재생';
+    }
+
+    function highlightPlayingCard() {
+      document.querySelectorAll('.scene-card.is-playing').forEach(el => el.classList.remove('is-playing'));
+      if (currentPlaying.sceneId) {
+        const card = document.querySelector('.scene-card[data-scene-id="' + currentPlaying.sceneId + '"]');
+        if (card) card.classList.add('is-playing');
+      }
+      document.querySelectorAll('.part-row.active').forEach(el => el.classList.remove('active'));
+      if (currentPlaying.vid && !currentPlaying.sceneId) {
+        const pr = document.querySelector('.part-row[data-vid="' + currentPlaying.vid + '"]');
+        if (pr) pr.classList.add('active');
+      }
+    }
+
+    // ==================== 태국어 TTS (크롬·삼성 브라우저 호환) ====================
+    let speakingSceneId = null;
+    let cachedThaiVoice = null;
+    let ttsResumeTimer = null;
+
+    function pickThaiVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      if (!voices.length) return null;
+      cachedThaiVoice =
+        voices.find(v => /^th[-_]?TH$/i.test(v.lang) && /google|samsung|kanya|premwadee|niwat/i.test(v.name)) ||
+        voices.find(v => /^th[-_]?TH$/i.test(v.lang)) ||
+        voices.find(v => /^th/i.test(v.lang)) ||
+        null;
+      return cachedThaiVoice;
+    }
+
+    if ('speechSynthesis' in window) {
+      pickThaiVoice();
+      if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+        window.speechSynthesis.onvoiceschanged = pickThaiVoice;
+      }
+    }
+
+    function svgSpeaker() {
+      return '<svg class="tts-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>';
+    }
+
+    function svgStop() {
+      return '<svg class="tts-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"></rect></svg>';
+    }
+
+    function refreshTTSButtons() {
+      document.querySelectorAll('.tts-btn').forEach(btn => {
+        const isMe = btn.dataset.sceneId === speakingSceneId;
+        btn.classList.toggle('speaking', isMe);
+        btn.innerHTML = (isMe ? svgStop() : svgSpeaker()) + '<span>' + (isMe ? '정지' : '듣기') + '</span>';
+      });
+    }
+
+    function stopTTS() {
+      if (ttsResumeTimer) { clearInterval(ttsResumeTimer); ttsResumeTimer = null; }
+      speakingSceneId = null;
+      window.__ttsUtterance = null;
+      try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) {}
+      refreshTTSButtons();
+    }
+
+    function speakThai(sceneId, text) {
+      if (!('speechSynthesis' in window)) {
+        alert('이 브라우저에서는 음성 듣기(TTS)를 지원하지 않습니다.');
+        return;
+      }
+      if (speakingSceneId === sceneId) { stopTTS(); return; }
+      stopVideo();
+      stopTTS();
+
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'th-TH';
+      utter.rate = 0.9;
+      utter.pitch = 1.0;
+      const v = cachedThaiVoice || pickThaiVoice();
+      if (v) utter.voice = v;
+
+      window.__ttsUtterance = utter;
+      speakingSceneId = sceneId;
+      refreshTTSButtons();
+
+      utter.onend = () => stopTTS();
+      utter.onerror = () => stopTTS();
+
+      try {
+        window.speechSynthesis.cancel();
+        setTimeout(() => {
+          window.speechSynthesis.speak(utter);
+          ttsResumeTimer = setInterval(() => {
+            if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+              window.speechSynthesis.pause();
+              window.speechSynthesis.resume();
+            } else if (!window.speechSynthesis.speaking) {
+              clearInterval(ttsResumeTimer);
+              ttsResumeTimer = null;
+            }
+          }, 10000);
+        }, 40);
+      } catch (e) {
+        stopTTS();
+      }
+    }
+
+    // ==================== 2. 드라마 홈 화면 렌더링 ====================
+    function getCounts() {
+      if (!currentDrama) return { total: 0, learnedCount: 0, unlearnedCount: 0, bookmarkCount: 0, learnedSet: new Set(), bmSet: new Set() };
+      const dst = getDramaState(currentDrama.id);
+      const validIds = new Set(currentDrama.scenes.map(s => s.id));
+      const learnedSet = new Set(dst.learned.filter(id => validIds.has(id)));
+      const bmSet = new Set(dst.bookmarks.filter(id => validIds.has(id)));
+      const total = currentDrama.scenes.length;
+      const learnedCount = learnedSet.size;
+      const unlearnedCount = total - learnedCount; // 북마크와 중복 합산 방지
+      const bookmarkCount = bmSet.size;
+      return { total, learnedCount, unlearnedCount, bookmarkCount, learnedSet, bmSet };
+    }
+
+    let heroLoadToken = 0;
+    const preloadedCovers = {};
+    function preloadAllCovers() {
+      CATALOG.forEach(item => {
+        if (!item.cover || preloadedCovers[item.cover]) return;
+        const img = new Image();
+        img.decoding = 'async';
+        img.src = item.cover;
+        preloadedCovers[item.cover] = img;
+      });
+    }
+
+    function clearHeroCover() {
+      heroLoadToken++;
+      heroImg.classList.add('is-loading');
+      heroImg.removeAttribute('src');
+      heroImg.dataset.loadedSrc = '';
+    }
+
+    function setHeroCover(src, pos, alt) {
+      const token = ++heroLoadToken;
+      heroImg.style.objectPosition = pos || '50% 25%';
+      heroImg.alt = alt || '드라마 커버 이미지';
+
+      if (heroImg.dataset.loadedSrc === src && heroImg.complete && heroImg.naturalWidth > 0) {
+        heroImg.classList.remove('is-loading');
+        return;
+      }
+
+      // 직전 드라마 커버 잔상 차단: 버퍼 즉시 비우고 새 이미지 디코딩 완료 후 노출
+      heroImg.classList.add('is-loading');
+      heroImg.removeAttribute('src');
+      heroImg.dataset.loadedSrc = '';
+
+      const loader = preloadedCovers[src] || new Image();
+      if (!loader.src) loader.src = src;
+
+      const reveal = () => {
+        if (token !== heroLoadToken) return;
+        heroImg.src = src;
+        heroImg.dataset.loadedSrc = src;
+        requestAnimationFrame(() => {
+          if (token === heroLoadToken) heroImg.classList.remove('is-loading');
+        });
+      };
+
+      if (loader.complete && loader.naturalWidth > 0) {
+        if (typeof loader.decode === 'function') {
+          loader.decode().then(reveal).catch(reveal);
+        } else {
+          reveal();
+        }
+      } else {
+        const fresh = new Image();
+        fresh.decoding = 'async';
+        fresh.onload = () => {
+          preloadedCovers[src] = fresh;
+          if (typeof fresh.decode === 'function') {
+            fresh.decode().then(reveal).catch(reveal);
+          } else {
+            reveal();
+          }
+        };
+        fresh.onerror = () => {
+          if (token === heroLoadToken) {
+            heroImg.src = src;
+            heroImg.classList.remove('is-loading');
+          }
+        };
+        fresh.src = src;
+      }
+    }
+
+    function renderDramaHome() {
+      if (!currentDrama) return;
+      const d = currentDrama;
+      const c = getCounts();
+      const epCount = d.episodes.length;
+      const partCount = d.episodes.reduce((acc, e) => acc + e.parts.length, 0);
+      const epRows = Math.ceil(epCount / 4);
+
+      setHeroCover(d.coverDataUri || d.cover, d.coverPos || '50% 25%', d.titleEn + ' 커버 이미지');
+      dramaTitleEn.textContent = d.titleEn;
+      dramaTitleTh.textContent = d.titleTh;
+      homeProgressPill.textContent = '익힘 ' + c.learnedCount + ' / ' + c.total;
+      btnAllPatterns.textContent = '전체 패턴 모아보기 (' + d.patterns.length + '개)';
+      homeEpSub.textContent = '총 ' + epCount + '화 · ' + partCount + '파트';
+      homeReviewDesc.textContent = '북마크 ' + c.bookmarkCount + ' · 미익힘 ' + c.unlearnedCount;
+      homeVideosDesc.textContent = '총 ' + epCount + '화 · ' + partCount + '파트 본편';
+      dramaHomeFooter.innerHTML = escHtml(d.titleEn) + ' <span class="th">' + escHtml(d.titleTh) + '</span> 패턴 학습 | ㅇㅣㄹ ㅇㅕ';
+
+      const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      const isWorksMode = d.layoutMode === 'works' && Array.isArray(d.works);
+      homeEpGrid.classList.toggle('is-pairs', isPairsMode || isWorksMode);
+      homeEpLabel.textContent = isWorksMode ? '작품별 모아보기' : (isPairsMode ? '세 쌍의 대화 바로가기' : '에피소드별 패턴 보기');
+
+      if (isWorksMode) {
+        homeEpSub.textContent = '총 ' + d.works.length + '작품 · ' + c.total + '장면';
+        homeVideosDesc.textContent = '총 ' + d.works.length + '작품 · ' + partCount + '파트 본편';
+        const frag = document.createDocumentFragment();
+        d.works.forEach(wk => {
+          const wScenes = d.scenes.filter(s => s.work === wk.id);
+          const wLearned = wScenes.filter(s => c.learnedSet.has(s.id)).length;
+          const pct = wScenes.length ? Math.round((wLearned / wScenes.length) * 100) : 0;
+          const dotCls = wLearned === 0 ? '' : (wLearned === wScenes.length ? 'done' : 'partial');
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'ep-card pair-home-card';
+          btn.innerHTML =
+            '<div class="pair-row-top">' +
+              '<div class="pair-row-left">' +
+                '<span class="ep-num">' + escHtml(wk.label) + '</span>' +
+                '<span class="pair-th-sub">' + escHtml(wk.sub || '') + '</span>' +
+              '</div>' +
+              '<span class="pair-row-right">' +
+                '<span>장면 ' + wScenes.length + '</span>' +
+                '<span class="ep-dot ' + dotCls + '"></span>' +
+                '<span>▸</span>' +
+              '</span>' +
+            '</div>' +
+            '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
+          btn.addEventListener('click', () => {
+            navigateTo({ view: 'study', dramaId: d.id, tab: 'episodes', workId: wk.id, patternId: 'ALL' }, true);
+          });
+          frag.appendChild(btn);
+        });
+        homeEpGrid.innerHTML = '';
+        homeEpGrid.appendChild(frag);
+        return;
+      } else if (isPairsMode) {
+        const mainPairs = d.pairs.filter(p => p.main);
+        homeEpSub.textContent = '클릭 시 바로 이동 · 총 ' + epCount + '화';
+        const frag = document.createDocumentFragment();
+        mainPairs.forEach(pair => {
+          const pScenes = d.scenes.filter(s => s.pair === pair.id);
+          const pLearned = pScenes.filter(s => c.learnedSet.has(s.id)).length;
+          const pct = pScenes.length ? Math.round((pLearned / pScenes.length) * 100) : 0;
+          const dotCls = pLearned === 0 ? '' : (pLearned === pScenes.length ? 'done' : 'partial');
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'ep-card pair-home-card';
+          btn.innerHTML =
+            '<div class="pair-row-top">' +
+              '<div class="pair-row-left">' +
+                '<span class="ep-num">' + escHtml(pair.label) + '</span>' +
+                '<span class="pair-th-sub">' + escHtml(pair.sub || '') + '</span>' +
+              '</div>' +
+              '<span class="pair-row-right">' +
+                '<span>장면 ' + pScenes.length + '</span>' +
+                '<span class="ep-dot ' + dotCls + '"></span>' +
+                '<span>▸</span>' +
+              '</span>' +
+            '</div>' +
+            '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
+          btn.addEventListener('click', () => {
+            navigateTo({ view: 'study', dramaId: d.id, tab: 'patterns', patternId: 'ALL', pairId: pair.id }, true);
+          });
+          frag.appendChild(btn);
+        });
+        homeEpGrid.innerHTML = '';
+        homeEpGrid.appendChild(frag);
+        return;
+      }
+
+      homeEpGrid.style.setProperty('--ep-rows', String(epRows));
+      const frag = document.createDocumentFragment();
+      d.episodes.forEach(epObj => {
+        const ep = epObj.ep;
+        const epScenes = d.scenes.filter(s => s.ep === ep);
+        const epPatternCount = new Set(epScenes.map(s => s.p)).size;
+        const epLearned = epScenes.filter(s => c.learnedSet.has(s.id)).length;
+        const pct = epScenes.length ? Math.round((epLearned / epScenes.length) * 100) : 0;
+        const dotCls = epLearned === 0 ? '' : (epLearned === epScenes.length ? 'done' : 'partial');
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'ep-card';
+        btn.innerHTML =
+          '<div class="ep-top">' +
+            '<span class="ep-num">EP.' + ep + '</span>' +
+            '<span class="ep-dot ' + dotCls + '"></span>' +
+          '</div>' +
+          '<div class="ep-meta">장면 ' + epScenes.length + ' · 패턴 ' + epPatternCount + '</div>' +
+          '<div class="ep-bar"><div class="ep-bar-fill" style="width:' + pct + '%"></div></div>';
+        btn.addEventListener('click', () => {
+          navigateTo({ view: 'study', dramaId: d.id, tab: 'episodes', ep: ep }, true);
+        });
+        frag.appendChild(btn);
+      });
+      homeEpGrid.innerHTML = '';
+      homeEpGrid.appendChild(frag);
+    }
+
+    // ==================== 3. 학습 화면 렌더링 ====================
+    function syncPlayerUI() {
+      const pr = globalState.prefs;
+      playerFrameWrap.classList.toggle('is-small', pr.videoSmall);
+      ctrlSizeToggle.textContent = pr.videoSmall ? '크게' : '작게';
+      document.querySelectorAll('.speed-btn').forEach(b => {
+        b.classList.toggle('active', Number(b.dataset.rate) === pr.playbackRate);
+      });
+      btnToggleRoman.classList.toggle('active', pr.hideRoman);
+      btnToggleRoman.textContent = pr.hideRoman ? '병음 보이기' : '병음 가리기';
+      btnToggleKo.classList.toggle('active', pr.hideKo);
+      btnToggleKo.textContent = pr.hideKo ? '뜻 보이기' : '뜻 가리기';
+    }
+
+    function getPartCountForEp(epNum) {
+      if (!currentDrama) return 4;
+      const found = currentDrama.episodes.find(e => e.ep === epNum);
+      return found ? found.parts.length : 4;
+    }
+
+    let WORDS_DICT = null;
+    let WORDS_DICT_BY_FIRST = null;
+    let WORDS_DICT_LOADING = null;
+
+    function _indexWordsDict(obj) {
+      WORDS_DICT = obj || {};
+      const byFirst = {};
+      Object.keys(WORDS_DICT).forEach(k => {
+        if (!k) return;
+        const ch = k[0];
+        if (!byFirst[ch]) byFirst[ch] = [];
+        byFirst[ch].push(k);
+      });
+      Object.keys(byFirst).forEach(ch => {
+        byFirst[ch].sort((a, b) => b.length - a.length);
+      });
+      WORDS_DICT_BY_FIRST = byFirst;
+      return WORDS_DICT;
+    }
+
+    function ensureWordsDict() {
+      if (WORDS_DICT) return Promise.resolve(WORDS_DICT);
+      if (typeof words !== 'undefined' && Array.isArray(words) && words.length) {
+        const obj = {};
+        for (let i = 0; i < words.length; i++) {
+          const w = words[i];
+          if (w && w.thai) obj[w.thai] = [w.pron || '', w.roman || '', w.meaning || '', w.cat || ''];
+        }
+        return Promise.resolve(_indexWordsDict(obj));
+      }
+      if (WORDS_DICT_LOADING) return WORDS_DICT_LOADING;
+      WORDS_DICT_LOADING = fetch('./data/words-dict.json')
+        .then(r => r.ok ? r.json() : {})
+        .then(obj => _indexWordsDict(obj))
+        .catch(() => _indexWordsDict({}));
+      return WORDS_DICT_LOADING;
+    }
+    ensureWordsDict();
+
+    const PROTECTED_NAMES = [
+      'ปิลันธิตา', 'อนิลภัทร', 'ท่านอาปัทม์', 'สุทธิรักษ์', 'คุณเอื้อง', 'เหวยหลิง',
+      'คุณสาม', 'คุณปิ่น', 'คุณสม', 'น้ำพราว', 'ยายบัว', 'ลุงยุทธ', 'เอฟวัน',
+      'พี่หยา', 'ชาช่า', 'กรกมล', 'เกริก', 'จันทรา', 'นุ่มนิ่ม', 'เมธาวี',
+      'ม่านมุก', 'แมวน้ำ', 'กอหญ้า', 'แบมบี้', 'สายธาร', 'มิเชล', 'ลลิน',
+      'ลัลล์', 'อนิล', 'ไวน์', 'ม่อน', 'เมย์', 'วาฬ', 'แพม', 'พิม',
+      'กวี', 'ติ๊ต่าง', 'ภีม', 'เอก', 'ช่า', 'ปลิม', 'มิน', 'แพรว', 'แอร์รี่',
+      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์',
+      'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'นพ', 'ยูกิ',
+      'ปริก', 'ตำหนักบัว', 'ตำหนักสน', 'แครอน', 'ดาวพลูโต', 'พลูโต',
+      'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท'
+    ].sort((a, b) => b.length - a.length);
+
+    const LEADING_VOWELS = new Set(['เ', 'แ', 'โ', 'ใ', 'ไ']);
+
+    function isGoodThaiBoundary(text, i, j) {
+      // Prevent slicing right before a trailing Thai vowel/tone mark or leaving a stray leading vowel
+      if (j < text.length && /[\u0E30-\u0E3A\u0E45\u0E47-\u0E4E]/.test(text[j])) return false;
+      if (i > 0 && LEADING_VOWELS.has(text[i - 1])) return false;
+      return true;
+    }
+
+    function segmentThaiText(text) {
+      if (!WORDS_DICT || !WORDS_DICT_BY_FIRST) return [{ text, isWord: false }];
+      const n = text.length;
+      const dpScore = new Array(n + 1).fill(0);
+      const dpNext = new Array(n + 1).fill(1);
+      const dpKind = new Array(n + 1).fill('plain'); // 'name' | 'word' | 'plain'
+
+      for (let i = n - 1; i >= 0; i--) {
+        let bestScore = dpScore[i + 1];
+        let bestNext = i + 1;
+        let bestKind = 'plain';
+
+        // 1) Protected character/proper names: keep intact without inner word chips
+        const DRAMA_EXTRA_NAMES = {
+          'gap': ['สาม'],
+          'rollercoaster': ['แอร์'],
+          'pluto': ['ไอ'],
+          'kapook-ciize': ['พิมพ์', 'แตงกวา', 'ซี']
+        };
+        const extraNm = (typeof currentDrama !== 'undefined' && currentDrama && DRAMA_EXTRA_NAMES[currentDrama.id]) || null;
+        const activeNames = extraNm ? PROTECTED_NAMES.concat(extraNm) : PROTECTED_NAMES;
+        for (let p = 0; p < activeNames.length; p++) {
+          const nm = activeNames[p];
+          if (text.startsWith(nm, i)) {
+            const j = i + nm.length;
+            if (!isGoodThaiBoundary(text, i, j)) continue;
+            const sc = nm.length * 3 + 4 + dpScore[j];
+            if (sc > bestScore) {
+              bestScore = sc;
+              bestNext = j;
+              bestKind = 'name';
+            }
+          }
+        }
+
+        // 2) Dictionary words (prefer multi-char words over 1-2 char accidental fragments)
+        const cands = WORDS_DICT_BY_FIRST[text[i]];
+        if (cands) {
+          for (let k = 0; k < cands.length; k++) {
+            const w = cands[k];
+            if (!text.startsWith(w, i)) continue;
+            const j = i + w.length;
+            if (!isGoodThaiBoundary(text, i, j)) continue;
+            const bonus = w.length >= 3 ? w.length * 2.4 : (w.length === 2 ? 1.5 : 0.4);
+            const sc = bonus + dpScore[j];
+            if (sc > bestScore) {
+              bestScore = sc;
+              bestNext = j;
+              bestKind = 'word';
+            }
+          }
+        }
+
+        dpScore[i] = bestScore;
+        dpNext[i] = bestNext;
+        dpKind[i] = bestKind;
+      }
+
+      const out = [];
+      let i = 0;
+      while (i < n) {
+        const j = dpNext[i];
+        const seg = text.slice(i, j);
+        const kind = dpKind[i];
+        if (kind === 'word') {
+          out.push({ text: seg, isWord: true });
+        } else if (out.length && !out[out.length - 1].isWord && /^[\u0E00-\u0E7F]+$/.test(out[out.length - 1].text) && /^[\u0E00-\u0E7F]+$/.test(seg)) {
+          out[out.length - 1].text += seg;
+        } else {
+          out.push({ text: seg, isWord: false });
+        }
+        i = j;
+      }
+      return out;
+    }
+
+    function highlightPatternInThai(sentenceTh, patternTh) {
+      const cleanPat = String(patternTh || '').replace(/\([^)]*\)/g, '');
+      const rawPatTokens = cleanPat.match(/[\u0E00-\u0E7F]{2,}/g) || [];
+      const COLLOQ_ALIAS = {
+        'หรือยัง': ['หรือยัง', 'ยัง'],
+        'ใช่ไหม': ['ใช่ไหม', 'ใช่มั้ย', 'ใช่ป่ะ'],
+        'ได้ไหม': ['ได้ไหม', 'ได้มั้ย', 'ได้ป่ะ'],
+        'อะไร': ['อะไร', 'ไร'],
+        'อย่างไร': ['อย่างไร', 'ยังไง'],
+        'หรือเปล่า': ['หรือเปล่า', 'รึเปล่า', 'เปล่า'],
+        'เถอะ': ['เถอะ', 'เหอะ']
+      };
+      const expanded = [];
+      rawPatTokens.forEach(t => {
+        expanded.push(t);
+        if (COLLOQ_ALIAS[t]) expanded.push(...COLLOQ_ALIAS[t]);
+      });
+      const patTokens = Array.from(new Set(expanded)).sort((a, b) => b.length - a.length);
+
+      const patRanges = [];
+      if (patTokens.length) {
+        const re = new RegExp('(' + patTokens.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+        let m;
+        while ((m = re.exec(sentenceTh)) !== null) {
+          patRanges.push([m.index, m.index + m[0].length]);
+        }
+      }
+      function overlapsPat(start, end) {
+        return patRanges.some(([s, e]) => start < e && end > s);
+      }
+
+      const segs = segmentThaiText(sentenceTh);
+      let cursor = 0;
+      return segs.map(seg => {
+        const start = cursor;
+        const end = cursor + seg.text.length;
+        cursor = end;
+        const isHl = overlapsPat(start, end);
+        const cls = (seg.isWord ? 'word-tok ' : '') + (isHl ? 'pat-hl' : '');
+        if (seg.isWord || isHl) {
+          return '<span class="' + cls.trim() + '" data-word="' + escHtml(seg.text) + '">' + escHtml(seg.text) + '</span>';
+        }
+        return escHtml(seg.text);
+      }).join('');
+    }
+
+    (function initWordPopup() {
+      const popup = $('wordDictPopup');
+      const thEl = $('dictPopTh');
+      const metaEl = $('dictPopMeta');
+      const meanEl = $('dictPopMean');
+      const partsEl = $('dictPopParts');
+      const closeBtn = $('dictPopClose');
+      const speakBtn = $('dictPopSpeak');
+      const saveBtn = $('dictPopSave');
+      const statusEl = $('dictPopStatus');
+      if (!popup) return;
+
+      const TS_MY_WORDS_KEY = 'thaiStudyMyWords';
+      let activeWord = '';
+      let activeEntry = null;
+      let activeEl = null;
+      let statusTimer = null;
+
+      function getTsMyWords() {
+        try {
+          const raw = localStorage.getItem(TS_MY_WORDS_KEY);
+          const arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (e) { return []; }
+      }
+      function isWordSaved(th) {
+        return !!th && getTsMyWords().some(x => x && x.thai === th);
+      }
+      function syncSaveBtn() {
+        if (!saveBtn) return;
+        const saved = isWordSaved(activeWord);
+        saveBtn.classList.toggle('is-saved', saved);
+        saveBtn.textContent = saved ? '✓ 저장됨' : '내 단어장';
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.disabled = !activeEntry;
+        saveBtn.style.opacity = activeEntry ? '' : '0.45';
+      }
+      function showPopStatus(msg) {
+        if (!statusEl) return;
+        statusEl.textContent = msg;
+        statusEl.classList.remove('is-hidden');
+        clearTimeout(statusTimer);
+        statusTimer = setTimeout(() => { statusEl.classList.add('is-hidden'); }, 2200);
+      }
+
+      function hidePopup() {
+        popup.classList.add('is-hidden');
+        if (activeEl) activeEl.classList.remove('is-selected');
+        activeEl = null;
+      }
+
+      function showPopup(word, targetEl) {
+        ensureWordsDict().then(dict => {
+          if (activeEl) activeEl.classList.remove('is-selected');
+          activeEl = targetEl || null;
+          if (activeEl) activeEl.classList.add('is-selected');
+          activeWord = word;
+
+          const entry = dict[word] || null;
+          activeEntry = entry;
+          thEl.textContent = word;
+          if (entry) {
+            const [pron, roman, meaning, cat] = entry;
+            metaEl.textContent = (cat ? '[' + cat + '] ' : '') + (pron ? pron + ' · ' : '') + (roman || '');
+            meanEl.textContent = meaning || '뜻 정보 없음';
+          } else {
+            metaEl.textContent = '사전 미등록 조합';
+            meanEl.textContent = '단일 항목이 없어 구성 단어를 아래에서 확인해 보세요.';
+          }
+          if (statusEl) statusEl.classList.add('is-hidden');
+          syncSaveBtn();
+
+          // Sub-word breakdown for compound words
+          const parts = [];
+          for (let i = 0; i < word.length; i++) {
+            for (let len = Math.min(word.length - i, 10); len >= 2; len--) {
+              const sub = word.slice(i, i + len);
+              if (sub !== word && dict[sub]) {
+                parts.push(sub + ' (' + dict[sub][2] + ')');
+                i += len - 1;
+                break;
+              }
+            }
+          }
+          if (parts.length) {
+            partsEl.innerHTML = parts.slice(0, 6).map(p => '<span class="dict-part-chip">' + escHtml(p) + '</span>').join('');
+            partsEl.classList.remove('is-hidden');
+          } else {
+            partsEl.innerHTML = '';
+            partsEl.classList.add('is-hidden');
+          }
+
+          popup.classList.remove('is-hidden');
+        });
+      }
+
+      window.__hideWordPopup = hidePopup;
+
+      document.addEventListener('click', e => {
+        const tok = e.target.closest('.word-tok');
+        if (tok) {
+          e.stopPropagation();
+          if (activeEl === tok && !popup.classList.contains('is-hidden')) {
+            hidePopup();
+            return;
+          }
+          const w = tok.dataset.word || tok.textContent.trim();
+          if (w) showPopup(w, tok);
+          return;
+        }
+        if (!popup.contains(e.target)) {
+          hidePopup();
+        }
+      });
+
+      if (saveBtn) {
+        saveBtn.addEventListener('click', () => {
+          if (!activeWord || !activeEntry) return;
+          const [pron, roman, meaning, cat] = activeEntry;
+          let arr = getTsMyWords();
+          const exists = arr.some(x => x && x.thai === activeWord);
+          if (exists) {
+            arr = arr.filter(x => !(x && x.thai === activeWord));
+            try { localStorage.setItem(TS_MY_WORDS_KEY, JSON.stringify(arr)); } catch (e) {}
+            syncSaveBtn();
+            showPopStatus('Thai Study 내 단어장에서 제거했어요.');
+          } else {
+            arr.push({ thai: activeWord, pron: pron || '', roman: roman || '', meaning: meaning || '', cat: cat || '드라마·구어' });
+            try { localStorage.setItem(TS_MY_WORDS_KEY, JSON.stringify(arr)); } catch (e) {}
+            syncSaveBtn();
+            showPopStatus('Thai Study 내 단어장에 저장했어요.');
+          }
+        });
+      }
+
+      closeBtn.addEventListener('click', hidePopup);
+      speakBtn.addEventListener('click', () => {
+        if (!activeWord || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(activeWord);
+        u.lang = 'th-TH';
+        u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      });
+    })();
+
+    function buildSceneCard(s, c) {
+      const pat = PATTERN_MAP[s.p];
+      const isLearned = c.learnedSet.has(s.id);
+      const isBm = c.bmSet.has(s.id);
+      const isExp = openExpId === s.id;
+      const isPlaying = currentPlaying.sceneId === s.id;
+      const isSpeaking = speakingSceneId === s.id;
+      const pr = globalState.prefs;
+      const firstSpk = currentDrama.scenes[0] ? currentDrama.scenes[0].spk : '';
+      const spkCls = (s.spk === firstSpk) ? '' : ' alt';
+
+      const card = document.createElement('article');
+      card.className = 'scene-card' + (isLearned ? ' is-learned' : '') + (isPlaying ? ' is-playing' : '');
+      card.dataset.sceneId = s.id;
+
+      const vocabHtml = (s.vocab || []).map(v =>
+        '<span class="vocab-chip"><span class="th">' + escHtml(v[0]) + '</span><span class="rm">' + escHtml(v[1]) + '</span><span class="ko">' + escHtml(v[2]) + '</span></span>'
+      ).join('');
+
+      const formulaText = pat.formula || (pat.th + ' (' + pat.roman + ') — ' + pat.ko);
+      let nuanceHtml = '';
+      if (s.note) nuanceHtml += '<div class="exp-nuance">' + escHtml(s.note) + '</div>';
+      if (pat.nuance && pat.nuance !== s.note && pat.nuance !== pat.ko) {
+        nuanceHtml += '<div class="exp-nuance">' + escHtml(pat.nuance) + '</div>';
+      }
+      if (!nuanceHtml && pat.ko) {
+        nuanceHtml = '<div class="exp-nuance">' + escHtml(pat.ko) + '</div>';
+      }
+
+      card.innerHTML =
+        '<div class="card-header">' +
+          '<div class="card-tags">' +
+            '<span class="tag-ep">' + (s.workLabel ? escHtml(s.workLabel) + ' · ' : '') + 'EP.' + s.ep + ' · ' + fmtTime(s.sec) + '</span>' +
+            '<span class="tag-spk' + spkCls + '">' + escHtml(s.spk) + '</span>' +
+            '<span class="tag-pat"><b>' + escHtml(pat.id) + '</b> <span class="th">' + escHtml(pat.th) + '</span></span>' +
+          '</div>' +
+          '<div class="card-actions-top">' +
+            '<button type="button" class="icon-action btn-bm' + (isBm ? ' bookmarked' : '') + '" aria-label="북마크">' + (isBm ? '★' : '☆') + '</button>' +
+            '<button type="button" class="icon-action btn-lrn' + (isLearned ? ' learned' : '') + '" aria-label="익힘 체크">✓</button>' +
+          '</div>' +
+        '</div>' +
+        '<button type="button" class="sentence-box" aria-label="이 장면 재생">' +
+          '<div class="sent-th">' + highlightPatternInThai(s.th, pat ? pat.th : '') + '</div>' +
+          '<div class="sent-roman' + (pr.hideRoman ? ' masked-text' : '') + '">' + escHtml(s.roman) + '</div>' +
+          '<div class="sent-ko' + (pr.hideKo ? ' masked-text' : '') + '">' + escHtml(s.ko) + '</div>' +
+        '</button>' +
+        '<div class="card-footer">' +
+          '<button type="button" class="tts-btn' + (isSpeaking ? ' speaking' : '') + '" data-scene-id="' + s.id + '">' +
+            (isSpeaking ? svgStop() : svgSpeaker()) + '<span>' + (isSpeaking ? '정지' : '듣기') + '</span>' +
+          '</button>' +
+          '<button type="button" class="exp-btn">' + (isExp ? '해설 접기 ▴' : '해설 보기 ▾') + '</button>' +
+        '</div>' +
+        '<div class="exp-panel' + (isExp ? '' : ' is-hidden') + '">' +
+          '<div>' +
+            '<div class="exp-block-label">패턴 공식</div>' +
+            '<div class="exp-formula">' + escHtml(formulaText) + '</div>' +
+          '</div>' +
+          (vocabHtml ? '<div><div class="exp-block-label">단어별 병음 · 뜻</div><div class="vocab-list">' + vocabHtml + '</div></div>' : '') +
+          '<div>' +
+            '<div class="exp-block-label">패턴 설명</div>' +
+            nuanceHtml +
+          '</div>' +
+        '</div>';
+
+      card.querySelector('.sentence-box').addEventListener('click', (e) => {
+        if (e.target.closest('.word-tok') || e.target.closest('.sent-th')) return;
+        const lbl = 'EP.' + s.ep + ' (' + s.part + '/' + getPartCountForEp(s.ep) + ') · ' + fmtTime(s.sec) + ' · ' + s.spk;
+        playVideoAt(s.vid, s.sec, s.id, lbl);
+      });
+
+      card.querySelector('.btn-bm').addEventListener('click', () => {
+        const prevY = window.scrollY;
+        const prevCount = Math.max(SCENE_PAGE_SIZE, renderedSceneCount);
+        const dst = getDramaState(currentDrama.id);
+        const idx = dst.bookmarks.indexOf(s.id);
+        if (idx >= 0) dst.bookmarks.splice(idx, 1);
+        else dst.bookmarks.push(s.id);
+        saveGlobalState();
+        renderStudy({ minScenes: prevCount, preserveScrollY: prevY });
+      });
+
+      card.querySelector('.btn-lrn').addEventListener('click', () => {
+        const prevY = window.scrollY;
+        const prevCount = Math.max(SCENE_PAGE_SIZE, renderedSceneCount);
+        const dst = getDramaState(currentDrama.id);
+        const idx = dst.learned.indexOf(s.id);
+        if (idx >= 0) dst.learned.splice(idx, 1);
+        else dst.learned.push(s.id);
+        saveGlobalState();
+        renderStudy({ minScenes: prevCount, preserveScrollY: prevY });
+      });
+
+      card.querySelector('.tts-btn').addEventListener('click', () => {
+        speakThai(s.id, s.th);
+      });
+
+      // 아코디언 해설: 새 해설 펼치면 이전 해설 자동 접기
+      const expBtn = card.querySelector('.exp-btn');
+      const expPanel = card.querySelector('.exp-panel');
+      expBtn.addEventListener('click', () => {
+        if (openExpId === s.id) {
+          openExpId = null;
+          expPanel.classList.add('is-hidden');
+          expBtn.textContent = '해설 보기 ▾';
+        } else {
+          if (openExpId) {
+            const prevCard = contentList.querySelector('.scene-card[data-scene-id="' + openExpId + '"]');
+            if (prevCard) {
+              const prevPanel = prevCard.querySelector('.exp-panel');
+              const prevBtn = prevCard.querySelector('.exp-btn');
+              if (prevPanel) prevPanel.classList.add('is-hidden');
+              if (prevBtn) prevBtn.textContent = '해설 보기 ▾';
+            }
+          }
+          openExpId = s.id;
+          expPanel.classList.remove('is-hidden');
+          expBtn.textContent = '해설 접기 ▴';
+        }
+      });
+
+      return card;
+    }
+
+    function matchesSearch(s, qNorm) {
+      if (!qNorm) return true;
+      const pat = PATTERN_MAP[s.p];
+      const hay = [
+        s.th, s.roman, s.ko, s.spk, 'EP.' + s.ep, 'EP' + s.ep,
+        pat.id, pat.th, pat.roman, pat.ko,
+        ...(s.vocab || []).flat()
+      ].join(' ');
+      return normalizeForSearch(hay).includes(qNorm);
+    }
+
+    function renderPairDrawer() {
+      const d = currentDrama;
+      const isWorks = d && d.layoutMode === 'works' && Array.isArray(d.works);
+      const isPairs = d && d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      if (!isWorks && !isPairs) return;
+
+      const frag = document.createDocumentFragment();
+      if (isWorks) {
+        const activeWork = d.works.find(w => w.id === nav.workId);
+        pairDrawerTitleText.textContent = '작품별 필터 (' + (activeWork ? activeWork.short : '전체 ' + d.works.length + '작품') + ')';
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'pat-chip' + (nav.workId === 'ALL' ? ' active' : '');
+        allBtn.innerHTML = '<span class="num">전체</span><span>모든 작품</span>';
+        allBtn.addEventListener('click', () => {
+          nav.workId = 'ALL';
+          pairDrawerOpen = false;
+          renderStudy();
+        });
+        frag.appendChild(allBtn);
+
+        d.works.forEach(w => {
+          const cnt = d.scenes.filter(s => s.work === w.id).length;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pat-chip' + (nav.workId === w.id ? ' active' : '');
+          b.innerHTML = '<span>' + escHtml(w.short) + '</span><span class="num">' + cnt + '</span>';
+          b.addEventListener('click', () => {
+            nav.workId = w.id;
+            pairDrawerOpen = false;
+            renderStudy();
+          });
+          frag.appendChild(b);
+        });
+      } else {
+        const activePair = d.pairs.find(p => p.id === nav.pairId);
+        pairDrawerTitleText.textContent = '인물 조합 (' + (activePair ? activePair.label : '전체 ' + d.pairs.length + '쌍') + ')';
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'pat-chip' + (nav.pairId === 'ALL' ? ' active' : '');
+        allBtn.innerHTML = '<span class="num">전체</span><span>모든 조합</span>';
+        allBtn.addEventListener('click', () => {
+          nav.pairId = 'ALL';
+          pairDrawerOpen = false;
+          renderStudy();
+        });
+        frag.appendChild(allBtn);
+
+        d.pairs.forEach(p => {
+          const cnt = d.scenes.filter(s => s.pair === p.id).length;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pat-chip' + (nav.pairId === p.id ? ' active' : '');
+          b.innerHTML = '<span>' + escHtml(p.label) + '</span><span class="num">' + cnt + '</span>';
+          b.addEventListener('click', () => {
+            nav.pairId = p.id;
+            pairDrawerOpen = false;
+            renderStudy();
+          });
+          frag.appendChild(b);
+        });
+      }
+
+      pairDrawerContent.innerHTML = '';
+      pairDrawerContent.appendChild(frag);
+      pairDrawerContent.classList.toggle('is-hidden', !pairDrawerOpen);
+      pairDrawerArrow.textContent = pairDrawerOpen ? '▴' : '▾';
+    }
+
+    function renderPatternDrawer() {
+      const d = currentDrama;
+      drawerTitleText.textContent = '핵심 패턴 바로가기 (' + d.patterns.length + '개)';
+      const frag = document.createDocumentFragment();
+      const allBtn = document.createElement('button');
+      allBtn.type = 'button';
+      allBtn.className = 'pat-chip' + (nav.patternId === 'ALL' ? ' active' : '');
+      allBtn.innerHTML = '<span class="num">전체</span><span>' + d.patterns.length + '개 모두</span>';
+      allBtn.addEventListener('click', () => {
+        nav.patternId = 'ALL';
+        drawerOpen = false;
+      pairDrawerOpen = false;
+        renderStudy();
+      });
+      frag.appendChild(allBtn);
+
+      d.patterns.forEach(p => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pat-chip' + (nav.patternId === p.id ? ' active' : '');
+        b.innerHTML = '<span class="num">' + p.id + '</span><span class="th">' + escHtml(p.th) + '</span>';
+        b.addEventListener('click', () => {
+          nav.patternId = p.id;
+          drawerOpen = false;
+          renderStudy();
+        });
+        frag.appendChild(b);
+      });
+      drawerContent.innerHTML = '';
+      drawerContent.appendChild(frag);
+      drawerContent.classList.toggle('is-hidden', !drawerOpen);
+      drawerArrow.textContent = drawerOpen ? '▴' : '▾';
+    }
+
+    const SCENE_PAGE_SIZE = 30;
+    let pendingRenderItems = [];
+    let pendingRenderCursor = 0;
+    let renderedSceneCount = 0;
+    let currentRenderCounts = null;
+    let listObserver = null;
+    let listSentinel = null;
+
+    function resetLazyList() {
+      if (listObserver) {
+        listObserver.disconnect();
+        listObserver = null;
+      }
+      if (listSentinel && listSentinel.parentNode) {
+        listSentinel.parentNode.removeChild(listSentinel);
+      }
+      listSentinel = null;
+      pendingRenderItems = [];
+      pendingRenderCursor = 0;
+      renderedSceneCount = 0;
+      currentRenderCounts = null;
+    }
+
+    function appendNextSceneBatch(targetSceneCount) {
+      if (!currentRenderCounts || pendingRenderCursor >= pendingRenderItems.length) {
+        if (listObserver) {
+          listObserver.disconnect();
+          listObserver = null;
+        }
+        if (listSentinel && listSentinel.parentNode) {
+          listSentinel.parentNode.removeChild(listSentinel);
+        }
+        listSentinel = null;
+        return;
+      }
+
+      const limit = typeof targetSceneCount === 'number'
+        ? targetSceneCount
+        : (renderedSceneCount + SCENE_PAGE_SIZE);
+      const frag = document.createDocumentFragment();
+
+      while (pendingRenderCursor < pendingRenderItems.length && renderedSceneCount < limit) {
+        const item = pendingRenderItems[pendingRenderCursor++];
+        if (item.type === 'banner') {
+          const p = item.pattern;
+          const banner = document.createElement('div');
+          banner.className = 'pattern-banner';
+          banner.innerHTML =
+            '<div class="pattern-banner-top">' +
+              '<span class="pattern-num-badge">' + p.id + '</span>' +
+              '<span class="pattern-banner-th">' + escHtml(p.th) + '</span>' +
+              '<span class="pattern-banner-roman">' + escHtml(p.roman) + '</span>' +
+            '</div>' +
+            '<div class="pattern-banner-ko">' + escHtml(p.ko) + '</div>';
+          frag.appendChild(banner);
+        } else {
+          frag.appendChild(buildSceneCard(item.scene, currentRenderCounts));
+          renderedSceneCount++;
+        }
+      }
+
+      if (listSentinel && listSentinel.parentNode === contentList) {
+        contentList.insertBefore(frag, listSentinel);
+      } else {
+        contentList.appendChild(frag);
+      }
+
+      if (pendingRenderCursor >= pendingRenderItems.length) {
+        if (listObserver) {
+          listObserver.disconnect();
+          listObserver = null;
+        }
+        if (listSentinel && listSentinel.parentNode) {
+          listSentinel.parentNode.removeChild(listSentinel);
+        }
+        listSentinel = null;
+      }
+    }
+
+    function startLazyRender(items, counts, initialScenes) {
+      pendingRenderItems = items;
+      pendingRenderCursor = 0;
+      renderedSceneCount = 0;
+      currentRenderCounts = counts;
+
+      listSentinel = document.createElement('div');
+      listSentinel.className = 'list-sentinel';
+      listSentinel.style.height = '1px';
+      contentList.appendChild(listSentinel);
+
+      appendNextSceneBatch(Math.max(SCENE_PAGE_SIZE, initialScenes || SCENE_PAGE_SIZE));
+
+      if (pendingRenderCursor < pendingRenderItems.length && listSentinel && 'IntersectionObserver' in window) {
+        listObserver = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) {
+            appendNextSceneBatch();
+          }
+        }, { rootMargin: '300px 0px' });
+        listObserver.observe(listSentinel);
+      } else if (pendingRenderCursor < pendingRenderItems.length) {
+        appendNextSceneBatch(items.length);
+      }
+    }
+
+    function ensureSceneRenderedAndScroll(sceneId) {
+      if (!sceneId) return;
+      let el = contentList.querySelector('.scene-card[data-scene-id="' + sceneId + '"]');
+      if (!el && pendingRenderCursor < pendingRenderItems.length) {
+        const targetPos = pendingRenderItems.findIndex(item => item.type === 'scene' && item.scene.id === sceneId);
+        if (targetPos >= 0) {
+          let neededScenes = 0;
+          for (let i = 0; i <= targetPos; i++) {
+            if (pendingRenderItems[i].type === 'scene') neededScenes++;
+          }
+          appendNextSceneBatch(Math.max(renderedSceneCount, neededScenes));
+          el = contentList.querySelector('.scene-card[data-scene-id="' + sceneId + '"]');
+        }
+      }
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function renderStudy(options) {
+      if (!currentDrama) return;
+      const opts = options || {};
+      const d = currentDrama;
+      const c = getCounts();
+      studyProgressPill.textContent = '익힘 ' + c.learnedCount + ' / ' + c.total;
+      tabPatterns.textContent = '패턴 (' + d.patterns.length + ')';
+      placeholderTitle.textContent = d.titleEn;
+      studyFooterSig.innerHTML = escHtml(d.titleEn) + ' <span class="th">' + escHtml(d.titleTh) + '</span> 패턴 학습 | ㅇㅣㄹ ㅇㅕ';
+      syncPlayerUI();
+
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === nav.tab);
+      });
+
+      const qNorm = normalizeForSearch(searchInput.value);
+      btnSearchClear.classList.toggle('visible', searchInput.value.length > 0);
+
+      const isVideoTab = nav.tab === 'videos';
+      toolsBar.classList.toggle('is-hidden', isVideoTab);
+      const isPairsMode = d.layoutMode === 'pairs' && Array.isArray(d.pairs);
+      const isWorksMode = d.layoutMode === 'works' && Array.isArray(d.works);
+      tabEpisodes.textContent = isWorksMode ? '모아보기' : '에피소드';
+      pairDrawer.classList.toggle('is-hidden', !(isPairsMode || isWorksMode) || nav.tab !== 'patterns');
+      patternDrawer.classList.toggle('is-hidden', nav.tab !== 'patterns');
+      subFilterBar.classList.toggle('is-hidden', nav.tab !== 'episodes' && nav.tab !== 'review');
+
+      resetLazyList();
+      contentList.innerHTML = '';
+
+      if (nav.tab === 'patterns') {
+        const activePairObj = isPairsMode ? d.pairs.find(p => p.id === nav.pairId) : null;
+        const activeWorkObj = isWorksMode ? d.works.find(w => w.id === nav.workId) : null;
+        const baseTitle = nav.patternId === 'ALL'
+          ? '전체 패턴 (' + d.patterns.length + '개)'
+          : nav.patternId + ' ' + (PATTERN_MAP[nav.patternId] ? PATTERN_MAP[nav.patternId].th : '');
+        studyTitle.textContent = activeWorkObj
+          ? activeWorkObj.short + ' · ' + baseTitle
+          : (activePairObj ? activePairObj.label + ' · ' + baseTitle : baseTitle);
+        if (isPairsMode || isWorksMode) renderPairDrawer();
+        renderPatternDrawer();
+
+        const targetPatterns = nav.patternId === 'ALL' ? d.patterns : (PATTERN_MAP[nav.patternId] ? [PATTERN_MAP[nav.patternId]] : d.patterns);
+        let shown = 0;
+        const items = [];
+        targetPatterns.forEach(p => {
+          const matched = d.scenes.filter(s =>
+            s.p === p.id &&
+            (!isPairsMode || nav.pairId === 'ALL' || s.pair === nav.pairId) &&
+            (!isWorksMode || nav.workId === 'ALL' || s.work === nav.workId) &&
+            matchesSearch(s, qNorm)
+          );
+          if (!matched.length) return;
+          items.push({ type: 'banner', pattern: p });
+          matched.forEach(s => {
+            items.push({ type: 'scene', scene: s });
+            shown++;
+          });
+        });
+        resultCount.textContent = shown + '개 장면';
+        if (!shown) {
+          contentList.innerHTML = '<div class="empty-state">검색 조건에 맞는 대사가 없습니다.</div>';
+        } else {
+          startLazyRender(items, c, opts.minScenes);
+        }
+      } else if (nav.tab === 'episodes') {
+        let matched = [];
+        if (isWorksMode) {
+          const activeWorkObj = d.works.find(w => w.id === nav.workId);
+          studyTitle.textContent = activeWorkObj ? activeWorkObj.label + ' 모아보기' : '전체 작품 모아보기';
+          const subFrag = document.createDocumentFragment();
+          const allBtn = document.createElement('button');
+          allBtn.type = 'button';
+          allBtn.className = 'sub-pill' + (nav.workId === 'ALL' ? ' active' : '');
+          allBtn.textContent = '전체 (' + d.scenes.length + ')';
+          allBtn.addEventListener('click', () => {
+            nav.workId = 'ALL';
+            openExpId = null;
+            renderStudy();
+          });
+          subFrag.appendChild(allBtn);
+
+          d.works.forEach(w => {
+            const cnt = d.scenes.filter(s => s.work === w.id).length;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'sub-pill' + (nav.workId === w.id ? ' active' : '');
+            b.textContent = w.short + ' (' + cnt + ')';
+            b.addEventListener('click', () => {
+              nav.workId = w.id;
+              openExpId = null;
+              renderStudy();
+            });
+            subFrag.appendChild(b);
+          });
+          subFilterBar.innerHTML = '';
+          subFilterBar.appendChild(subFrag);
+
+          matched = d.scenes.filter(s => (nav.workId === 'ALL' || s.work === nav.workId) && matchesSearch(s, qNorm));
+        } else {
+          studyTitle.textContent = 'EP.' + nav.ep + ' 패턴 학습';
+          const subFrag = document.createDocumentFragment();
+          d.episodes.forEach(epObj => {
+            const ep = epObj.ep;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'sub-pill ep-font' + (nav.ep === ep ? ' active' : '');
+            b.textContent = 'EP.' + ep;
+            b.addEventListener('click', () => {
+              nav.ep = ep;
+              openExpId = null;
+              renderStudy();
+            });
+            subFrag.appendChild(b);
+          });
+          subFilterBar.innerHTML = '';
+          subFilterBar.appendChild(subFrag);
+
+          matched = d.scenes.filter(s => s.ep === nav.ep && matchesSearch(s, qNorm));
+        }
+        resultCount.textContent = matched.length + '개 장면';
+        if (!matched.length) {
+          contentList.innerHTML = '<div class="empty-state">조건에 맞는 장면이 없습니다.</div>';
+        } else {
+          const items = matched.map(s => ({ type: 'scene', scene: s }));
+          startLazyRender(items, c, opts.minScenes);
+        }
+      } else if (nav.tab === 'review') {
+        studyTitle.textContent = '복습함';
+        const modes = [
+          { id: 'unlearned', label: '미익힘 (' + c.unlearnedCount + ')' },
+          { id: 'bookmarked', label: '북마크 (' + c.bookmarkCount + ')' },
+          { id: 'learned', label: '익힘 완료 (' + c.learnedCount + ')' }
+        ];
+        const subFrag = document.createDocumentFragment();
+        modes.forEach(m => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'sub-pill' + (nav.reviewMode === m.id ? ' active' : '');
+          b.textContent = m.label;
+          b.addEventListener('click', () => {
+            nav.reviewMode = m.id;
+            openExpId = null;
+            renderStudy();
+          });
+          subFrag.appendChild(b);
+        });
+        subFilterBar.innerHTML = '';
+        subFilterBar.appendChild(subFrag);
+
+        let list = [];
+        if (nav.reviewMode === 'unlearned') list = d.scenes.filter(s => !c.learnedSet.has(s.id));
+        else if (nav.reviewMode === 'bookmarked') list = d.scenes.filter(s => c.bmSet.has(s.id));
+        else list = d.scenes.filter(s => c.learnedSet.has(s.id));
+
+        const matched = list.filter(s => matchesSearch(s, qNorm));
+        resultCount.textContent = matched.length + '개 장면';
+        if (!matched.length) {
+          const msg = nav.reviewMode === 'bookmarked'
+            ? '북마크한 문장이 아직 없습니다.'
+            : (nav.reviewMode === 'learned' ? '익힘 완료한 문장이 아직 없습니다.' : '모든 문장을 익혔습니다.');
+          contentList.innerHTML = '<div class="empty-state">' + msg + '</div>';
+        } else {
+          const items = matched.map(s => ({ type: 'scene', scene: s }));
+          startLazyRender(items, c, opts.minScenes);
+        }
+      } else if (nav.tab === 'videos') {
+        const partCount = d.episodes.reduce((a, e) => a + e.parts.length, 0);
+        studyTitle.textContent = '전체영상 (' + d.episodes.length + '화 · ' + partCount + '파트)';
+        const frag = document.createDocumentFragment();
+        d.episodes.forEach(epObj => {
+          const totalParts = epObj.parts.length;
+          const box = document.createElement('div');
+          box.className = 'ep-video-group';
+          const partsHtml = epObj.parts.map(p =>
+            '<div class="part-row' + (currentPlaying.vid === p.vid && !currentPlaying.sceneId ? ' active' : '') + '" data-vid="' + p.vid + '">' +
+              '<button type="button" class="part-play-btn" data-vid="' + p.vid + '" data-ep="' + epObj.ep + '" data-part="' + p.part + '" data-total="' + totalParts + '">' +
+                '<span>파트 ' + p.part + '/' + totalParts + '</span>' +
+                (p.dur ? '<span class="dur">' + p.dur + '</span>' : '') +
+              '</button>' +
+              '<a class="part-ext-link" href="https://www.youtube.com/watch?v=' + p.vid + '" target="_blank" rel="noopener noreferrer">↗</a>' +
+            '</div>'
+          ).join('');
+          box.innerHTML =
+            '<div class="ep-video-head">' +
+              '<div class="ep-video-title">' + escHtml(epObj.label || ('EP.' + epObj.ep)) + '</div>' +
+              '<span class="section-sub">' + totalParts + '파트 본편</span>' +
+            '</div>' +
+            '<div class="ep-video-parts">' + partsHtml + '</div>';
+
+          box.querySelectorAll('.part-play-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+              const lbl = (epObj.label || ('EP.' + btn.dataset.ep)) + ' (' + btn.dataset.part + '/' + btn.dataset.total + ') 전체 재생';
+              playVideoAt(btn.dataset.vid, 0, null, lbl);
+            });
+          });
+          frag.appendChild(box);
+        });
+        contentList.appendChild(frag);
+      }
+
+      if (typeof opts.preserveScrollY === 'number') {
+        window.scrollTo(0, opts.preserveScrollY);
+      }
+    }
+
+    // ==================== 3단 네비게이션 & History API ====================
+    function setActiveDrama(drama) {
+      const switched = !currentDrama || currentDrama.id !== drama.id;
+      currentDrama = drama;
+      PATTERN_MAP = Object.fromEntries(drama.patterns.map(p => [p.id, p]));
+      SCENE_MAP = Object.fromEntries(drama.scenes.map(s => [s.id, s]));
+      applyDramaTheme(drama);
+      if (switched) {
+        stopVideo();
+        stopTTS();
+        currentPlaying = { vid: null, sec: 0, sceneId: null, label: '' };
+        playerPlaceholder.classList.remove('is-hidden');
+        nowPlayingText.textContent = '재생 중인 장면 없음';
+      }
+    }
+
+    async function openDramaHome(dramaId) {
+      try {
+        const drama = await loadDramaData(dramaId);
+        setActiveDrama(drama);
+        navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
+      } catch (e) {
+        alert('드라마 데이터를 불러오지 못했습니다. 네트워크를 확인해 주세요.');
+      }
+    }
+
+    async function applyNav(nextNav) {
+      const wasStudy = nav.view === 'study';
+      openExpId = null;
+      drawerOpen = false;
+      nav = { ...nav, ...nextNav };
+
+      if (nav.view === 'library') {
+        if (wasStudy) { stopVideo(); stopTTS(); }
+        searchInput.value = '';
+        clearHeroCover();
+        applyDramaTheme(null);
+        document.title = 'Library · 시청각자료실';
+        dramaHomeView.classList.add('is-hidden');
+        studyView.classList.add('is-hidden');
+        libraryView.classList.remove('is-hidden');
+        buildBookcase();
+        clearSelection();
+      } else {
+        if (!currentDrama || currentDrama.id !== nav.dramaId) {
+          if (nav.dramaId && CATALOG_MAP[nav.dramaId]) {
+            const loaded = await loadDramaData(nav.dramaId);
+            setActiveDrama(loaded);
+          } else {
+            applyNav({ view: 'library' });
+            return;
+          }
+        }
+        document.title = currentDrama.titleEn + ' ' + currentDrama.titleTh;
+        if (nav.view === 'dramaHome') {
+          if (wasStudy) { stopVideo(); stopTTS(); }
+          searchInput.value = '';
+          renderDramaHome();
+          libraryView.classList.add('is-hidden');
+          studyView.classList.add('is-hidden');
+          dramaHomeView.classList.remove('is-hidden');
+        } else {
+          libraryView.classList.add('is-hidden');
+          dramaHomeView.classList.add('is-hidden');
+          studyView.classList.remove('is-hidden');
+          renderStudy();
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function navigateTo(nextNav, push) {
+      if (typeof window.__hideWordPopup === 'function') window.__hideWordPopup();
+      const merged = { ...nav, ...nextNav };
+      if (push) {
+        try { history.pushState(merged, '', ''); } catch (e) {}
+      }
+      applyNav(merged);
+    }
+
+    window.addEventListener('popstate', ev => {
+      if (typeof window.__hideWordPopup === 'function') window.__hideWordPopup();
+      searchInput.value = '';
+      if (ev.state && ev.state.view) {
+        applyNav(ev.state);
+      } else {
+        applyNav({ view: 'library' });
+      }
+    });
+
+    window.addEventListener('pageshow', () => {
+      searchInput.value = '';
+      btnSearchClear.classList.remove('visible');
+      if (nav.view === 'study') renderStudy();
+      else if (nav.view === 'dramaHome') renderDramaHome();
+    });
+
+    // ==================== 이벤트 바인딩 ====================
+    $('btnLibResetSelect').addEventListener('click', clearSelection);
+    libraryView.addEventListener('click', e => {
+      if (!e.target.closest('.drama-book') && !e.target.closest('.title-placard') && !e.target.closest('.lib-backup-btn')) {
+        clearSelection();
+      }
+    });
+
+    titlePlacard.addEventListener('click', e => {
+      e.stopPropagation();
+      if (selectedBookId) openDramaHome(selectedBookId);
+    });
+
+    // 백업 모달
+    $('btnOpenBackup').addEventListener('click', () => backupModal.classList.remove('is-hidden'));
+    $('btnCloseBackup').addEventListener('click', () => backupModal.classList.add('is-hidden'));
+    backupModal.addEventListener('click', e => {
+      if (e.target === backupModal) backupModal.classList.add('is-hidden');
+    });
+
+    $('btnExportBackup').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(globalState, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'library-thai-backup.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+
+    $('btnImportBackup').addEventListener('click', () => backupFileInput.click());
+    backupFileInput.addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || ''));
+          if (!parsed || typeof parsed !== 'object' || !parsed.dramas || typeof parsed.dramas !== 'object' || Array.isArray(parsed.dramas)) {
+            throw new Error('Invalid format');
+          }
+          const dramaEntries = Object.values(parsed.dramas);
+          for (const d of dramaEntries) {
+            if (!d || typeof d !== 'object' || !Array.isArray(d.learned) || !Array.isArray(d.bookmarks)) {
+              throw new Error('Invalid format');
+            }
+          }
+          const countRecords = dramasObj => {
+            let learned = 0;
+            let bookmarks = 0;
+            Object.values(dramasObj || {}).forEach(d => {
+              if (d && typeof d === 'object') {
+                if (Array.isArray(d.learned)) learned += d.learned.length;
+                if (Array.isArray(d.bookmarks)) bookmarks += d.bookmarks.length;
+              }
+            });
+            return { learned, bookmarks };
+          };
+          const curCount = countRecords(globalState.dramas);
+          const newCount = countRecords(parsed.dramas);
+          const ok = confirm(
+            '현재 학습 기록을 백업 파일로 덮어쓸까요?\n\n' +
+            '현재 기록: 익힘 ' + curCount.learned + '개 · 북마크 ' + curCount.bookmarks + '개\n' +
+            '백업 파일: 익힘 ' + newCount.learned + '개 · 북마크 ' + newCount.bookmarks + '개'
+          );
+          if (!ok) return;
+          globalState = {
+            prefs: { ...defaultGlobalState.prefs, ...(parsed.prefs || {}) },
+            dramas: parsed.dramas
+          };
+          saveGlobalState();
+          backupModal.classList.add('is-hidden');
+          alert('전체 학습 기록을 복원했습니다.');
+          if (nav.view === 'dramaHome') renderDramaHome();
+          else if (nav.view === 'study') renderStudy();
+        } catch (err) {
+          alert('올바른 백업 파일이 아닙니다.');
+        } finally {
+          backupFileInput.value = '';
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    // 드라마 홈 버튼
+    $('btnDramaToLibrary').addEventListener('click', () => navigateTo({ view: 'library' }, true));
+
+    $('btnAllPatterns').addEventListener('click', () => {
+      if (!currentDrama) return;
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
+    });
+
+    $('btnContinue').addEventListener('click', () => {
+      if (!currentDrama) return;
+      const dst = getDramaState(currentDrama.id);
+      const target = (dst.lastSceneId && SCENE_MAP[dst.lastSceneId]) || currentDrama.scenes[0];
+      if (!target) return;
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'patterns', patternId: target.p, pairId: 'ALL', workId: 'ALL' }, true);
+      const lbl = 'EP.' + target.ep + ' (' + target.part + '/' + getPartCountForEp(target.ep) + ') · ' + fmtTime(target.sec) + ' · ' + target.spk;
+      playVideoAt(target.vid, target.sec, target.id, lbl);
+      setTimeout(() => ensureSceneRenderedAndScroll(target.id), 120);
+    });
+
+    $('btnHomeReview').addEventListener('click', () => {
+      if (!currentDrama) return;
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'review', reviewMode: 'unlearned' }, true);
+    });
+
+    $('btnHomeVideos').addEventListener('click', () => {
+      if (!currentDrama) return;
+      navigateTo({ view: 'study', dramaId: currentDrama.id, tab: 'videos' }, true);
+    });
+
+    // 학습 화면 상단 버튼 (Library / ◂ 홈 즉시 이동)
+    $('btnStudyToLibrary').addEventListener('click', () => navigateTo({ view: 'library' }, true));
+    $('btnGoDramaHome').addEventListener('click', () => {
+      if (!currentDrama) { navigateTo({ view: 'library' }, true); return; }
+      navigateTo({ view: 'dramaHome', dramaId: currentDrama.id }, true);
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!currentDrama) return;
+        searchInput.value = '';
+        navigateTo({ view: 'study', dramaId: currentDrama.id, tab: btn.dataset.tab }, true);
+      });
+    });
+
+    $('btnPairDrawerToggle').addEventListener('click', () => {
+      pairDrawerOpen = !pairDrawerOpen;
+      renderPairDrawer();
+    });
+    $('btnDrawerToggle').addEventListener('click', () => {
+      drawerOpen = !drawerOpen;
+      renderPatternDrawer();
+    });
+
+    let searchDebounceTimer = null;
+    searchInput.addEventListener('input', () => {
+      btnSearchClear.classList.toggle('visible', searchInput.value.length > 0);
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        renderStudy();
+      }, 200);
+    });
+    btnSearchClear.addEventListener('click', () => {
+      clearTimeout(searchDebounceTimer);
+      searchInput.value = '';
+      searchInput.focus();
+      renderStudy();
+    });
+
+    btnToggleRoman.addEventListener('click', () => {
+      globalState.prefs.hideRoman = !globalState.prefs.hideRoman;
+      saveGlobalState();
+      renderStudy();
+    });
+
+    btnToggleKo.addEventListener('click', () => {
+      globalState.prefs.hideKo = !globalState.prefs.hideKo;
+      saveGlobalState();
+      renderStudy();
+    });
+
+        function stepScene(delta) {
+      if (!currentDrama) return;
+      const list = pendingRenderItems.filter(it => it.type === 'scene').map(it => it.scene);
+      const pool = list.length ? list : (currentDrama.scenes || []);
+      if (!pool.length) return;
+      let idx = currentPlaying.sceneId ? pool.findIndex(s => s.id === currentPlaying.sceneId) : -1;
+      if (idx < 0) idx = delta > 0 ? 0 : pool.length - 1;
+      else idx = Math.max(0, Math.min(pool.length - 1, idx + delta));
+      const target = pool[idx];
+      if (!target) return;
+      const lbl = 'EP.' + target.ep + ' (' + target.part + '/' + getPartCountForEp(target.ep) + ') · ' + fmtTime(target.sec) + ' · ' + target.spk;
+      playVideoAt(target.vid, target.sec, target.id, lbl);
+      ensureSceneRenderedAndScroll(target.id);
+    }
+    $('btnPrevScene').addEventListener('click', () => stepScene(-1));
+    $('btnNextScene').addEventListener('click', () => stepScene(1));
+
+    $('ctrlLineTime').addEventListener('click', () => {
+      if (!currentPlaying.vid) return;
+      try {
+        if (ytPlayer && ytPlayer.seekTo) {
+          ytPlayer.seekTo(currentPlaying.sec, true);
+          ytPlayer.playVideo();
+        }
+      } catch (e) {}
+    });
+
+    $('ctrlBack3').addEventListener('click', () => {
+      try { if (ytPlayer && ytPlayer.getCurrentTime) ytPlayer.seekTo(Math.max(0, ytPlayer.getCurrentTime() - 3), true); } catch (e) {}
+    });
+
+    $('ctrlFwd3').addEventListener('click', () => {
+      try { if (ytPlayer && ytPlayer.getCurrentTime) ytPlayer.seekTo(ytPlayer.getCurrentTime() + 3, true); } catch (e) {}
+    });
+
+    ctrlPlayToggle.addEventListener('click', () => {
+      if (!ytPlayer || !ytPlayer.getPlayerState) return;
+      try {
+        const st = ytPlayer.getPlayerState();
+        if (st === YT.PlayerState.PLAYING) ytPlayer.pauseVideo();
+        else ytPlayer.playVideo();
+      } catch (e) {}
+    });
+
+    document.querySelectorAll('.speed-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const rate = Number(btn.dataset.rate);
+        globalState.prefs.playbackRate = rate;
+        saveGlobalState();
+        syncPlayerUI();
+        try { if (ytPlayer && ytPlayer.setPlaybackRate) ytPlayer.setPlaybackRate(rate); } catch (e) {}
+      });
+    });
+
+    ctrlSizeToggle.addEventListener('click', () => {
+      globalState.prefs.videoSmall = !globalState.prefs.videoSmall;
+      saveGlobalState();
+      syncPlayerUI();
+    });
+
+    $('btnResetProgress').addEventListener('click', () => {
+      if (!currentDrama) return;
+      if (!confirm(currentDrama.titleEn + '의 익힘 체크, 북마크, 최근 재생 기록을 초기화할까요?')) return;
+      globalState.dramas[currentDrama.id] = { learned: [], bookmarks: [], lastSceneId: null };
+      saveGlobalState();
+      renderStudy();
+    });
+
+    // 초기화
+    searchInput.value = '';
+    buildBookcase();
+    preloadAllCovers();
+    try { history.replaceState({ view: 'library' }, '', ''); } catch (e) {}
+
+    // Service Worker 등록 (홈 화면 재실행 시 자동 갱신 및 캐시 우회 점검)
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(reg => {
+          document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') {
+              reg.update().catch(() => {});
+            }
+          });
+        }).catch(() => {});
+      });
+    }
+  
+    // ==================== 책장 통합검색 (전 작품 지연 로딩 + 타임스탬프 바로 이동) ====================
+    (function initGlobalSearch() {
+      const btn = document.getElementById('btnToggleGlobalSearch');
+      const panel = document.getElementById('globalSearchPanel');
+      const input = document.getElementById('globalSearchInput');
+      const clearBtn = document.getElementById('globalSearchClear');
+      const metaEl = document.getElementById('globalSearchMeta');
+      const resEl = document.getElementById('globalSearchResults');
+      if (!btn || !panel || !input) return;
+
+      let allIndex = null;
+      let loadingAll = false;
+
+      function stripTone(str) {
+        return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+      function fmtTime(sec) {
+        const s = Math.max(0, Math.floor(sec || 0));
+        return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+      }
+      function hl(text, q) {
+        const safe = escHtml(text);
+        if (!q) return safe;
+        try {
+          const re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+          return safe.replace(re, '<span class="gs-hl">$1</span>');
+        } catch (e) { return safe; }
+      }
+
+      async function ensureAllLoaded() {
+        if (allIndex) return allIndex;
+        if (loadingAll) return null;
+        loadingAll = true;
+        metaEl.textContent = '전 작품 데이터를 불러오는 중...';
+        await Promise.allSettled(CATALOG.map(c => loadDramaData(c.id)));
+        const list = [];
+        CATALOG.forEach(c => {
+          const d = window.DRAMA_DATA && window.DRAMA_DATA[c.id];
+          if (!d || !Array.isArray(d.scenes)) return;
+          d.scenes.forEach(s => {
+            const vocabFlat = (s.vocab || []).map(v => Array.isArray(v) ? v.join(' ') : '').join(' ');
+            list.push({
+              dramaId: c.id,
+              dramaEn: c.titleEn,
+              spineColor: c.spineColor || '#272522',
+              scene: s,
+              hay: (s.th + ' ' + stripTone(s.roman) + ' ' + s.ko + ' ' + stripTone(vocabFlat) + ' ' + c.titleEn).toLowerCase()
+            });
+          });
+        });
+        allIndex = list;
+        loadingAll = false;
+        return allIndex;
+      }
+
+      async function runGlobalSearch(rawQ) {
+        const q = (rawQ || '').trim();
+        clearBtn.classList.toggle('visible', q.length > 0);
+        const idx = await ensureAllLoaded();
+        if (!idx) return;
+        if (!q) {
+          metaEl.textContent = '총 ' + CATALOG.length + '개 작품 · ' + idx.length + '개 장면 통합검색 가능';
+          resEl.innerHTML = '';
+          return;
+        }
+        const qLow = q.toLowerCase();
+        const qNorm = stripTone(q);
+        const hits = idx.filter(item => item.hay.includes(qLow) || item.hay.includes(qNorm));
+        const dramasHit = new Set(hits.map(h => h.dramaId)).size;
+        metaEl.textContent = hits.length > 0
+          ? '총 ' + hits.length + '개 장면 (' + dramasHit + '개 작품)' + (hits.length > 60 ? ' · 상위 60개 표시' : '')
+          : '일치하는 대사가 없습니다.';
+
+        resEl.innerHTML = hits.slice(0, 60).map(h => {
+          const s = h.scene;
+          return '<button type="button" class="gs-card" style="--card-accent:' + escHtml(h.spineColor) + ';" data-did="' + escHtml(h.dramaId) + '" data-sid="' + escHtml(s.id) + '">' +
+            '<div class="gs-card-top">' +
+              '<span class="gs-drama-badge"><span class="gs-dot" style="background:' + escHtml(h.spineColor) + ';"></span>' + escHtml(h.dramaEn) + '</span>' +
+              '<span>EP.' + escHtml(s.ep) + ' · ' + fmtTime(s.sec) + ' · ' + escHtml(s.spk) + ' →</span>' +
+            '</div>' +
+            '<div class="gs-th">' + hl(s.th, q) + '</div>' +
+            '<div class="gs-roman">' + hl(s.roman, q) + '</div>' +
+            '<div class="gs-ko">' + hl(s.ko, q) + '</div>' +
+          '</button>';
+        }).join('');
+
+        resEl.querySelectorAll('.gs-card').forEach(card => {
+          card.addEventListener('click', async () => {
+            const did = card.dataset.did;
+            const sid = card.dataset.sid;
+            try {
+              const drama = await loadDramaData(did);
+              setActiveDrama(drama);
+              const sc = (drama.scenes || []).find(x => x.id === sid);
+              panel.classList.add('is-hidden');
+              btn.classList.remove('is-open');
+              btn.setAttribute('aria-expanded', 'false');
+              input.value = '';
+              resEl.innerHTML = '';
+              clearBtn.classList.remove('visible');
+              navigateTo({ view: 'study', dramaId: drama.id, tab: 'episodes', ep: sc ? sc.ep : 1, patternId: 'ALL', pairId: 'ALL', workId: (sc && sc.work) ? sc.work : 'ALL' }, true);
+              if (sc) {
+                setTimeout(() => {
+                  playVideoAt(sc.vid, sc.sec, sc.id, 'EP.' + sc.ep + (sc.part ? ' [' + sc.part + ']' : '') + ' · ' + sc.spk);
+                  ensureSceneRenderedAndScroll(sc.id);
+                }, 220);
+              }
+            } catch (e) {}
+          });
+        });
+      }
+
+      btn.addEventListener('click', () => {
+        const isHidden = panel.classList.toggle('is-hidden');
+        btn.classList.toggle('is-open', !isHidden);
+        btn.setAttribute('aria-expanded', String(!isHidden));
+        if (!isHidden) {
+          input.focus();
+          runGlobalSearch(input.value);
+        } else {
+          input.value = '';
+          resEl.innerHTML = '';
+          clearBtn.classList.remove('visible');
+        }
+      });
+
+      input.addEventListener('input', e => runGlobalSearch(e.target.value));
+      clearBtn.addEventListener('click', () => { input.value = ''; runGlobalSearch(''); input.focus(); });
+    })();
+
+    // ==================== 서재 홈 패턴만 모아보기 ====================
+    (function initPatternHub() {
+      const btn = $('btnTogglePatternHub');
+      const panel = $('patternHubPanel');
+      const input = $('patternHubInput');
+      const clearBtn = $('patternHubClear');
+      const dramasEl = $('patternHubDramas');
+      const metaEl = $('patternHubMeta');
+      const resEl = $('patternHubResults');
+      if (!btn || !panel) return;
+
+      let allPatterns = null;
+      let loading = false;
+      let selectedDramaId = 'ALL';
+
+      function stripTone(s) {
+        return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      }
+
+      async function ensurePatternsLoaded() {
+        if (allPatterns) return allPatterns;
+        if (loading) return null;
+        loading = true;
+        metaEl.textContent = '전 작품 패턴 불러오는 중...';
+        const results = await Promise.allSettled(CATALOG.map(c => loadDramaData(c.id)));
+        const list = [];
+        results.forEach((r, idx) => {
+          if (r.status !== 'fulfilled' || !r.value) return;
+          const d = r.value;
+          const c = CATALOG[idx];
+          const countMap = {};
+          (d.scenes || []).forEach(s => {
+            countMap[s.p] = (countMap[s.p] || 0) + 1;
+          });
+          (d.patterns || []).forEach(p => {
+            list.push({
+              dramaId: c.id,
+              dramaTitle: c.titleEn,
+              pattern: p,
+              sceneCount: countMap[p.id] || 0,
+              hay: (p.th + ' ' + stripTone(p.roman) + ' ' + p.ko + ' ' + c.titleEn).toLowerCase()
+            });
+          });
+        });
+        list.sort((a, b) => {
+          const ta = (a.pattern.th.match(/[\u0E00-\u0E7F]+/g) || []).join('');
+          const tb = (b.pattern.th.match(/[\u0E00-\u0E7F]+/g) || []).join('');
+          return ta.localeCompare(tb, 'th') || a.dramaTitle.localeCompare(b.dramaTitle);
+        });
+        allPatterns = list;
+        loading = false;
+        return allPatterns;
+      }
+
+      function renderDramaChips() {
+        const chips = [{ id: 'ALL', label: '전체 (' + CATALOG.length + ')' }].concat(
+          CATALOG.map(c => ({ id: c.id, label: c.titleEn }))
+        );
+        dramasEl.innerHTML = chips.map(ch =>
+          '<button type="button" class="ph-chip' + (selectedDramaId === ch.id ? ' active' : '') + '" data-did="' + escHtml(ch.id) + '">' + escHtml(ch.label) + '</button>'
+        ).join('');
+        dramasEl.querySelectorAll('.ph-chip').forEach(b => {
+          b.addEventListener('click', () => {
+            selectedDramaId = b.dataset.did;
+            renderDramaChips();
+            renderPatternHub(input.value);
+          });
+        });
+      }
+
+      async function renderPatternHub(rawQ) {
+        const q = (rawQ || '').trim();
+        clearBtn.classList.toggle('visible', q.length > 0);
+        const list = await ensurePatternsLoaded();
+        if (!list) return;
+        const qLow = q.toLowerCase();
+        const qNorm = stripTone(q);
+        const hits = list.filter(item => {
+          if (selectedDramaId !== 'ALL' && item.dramaId !== selectedDramaId) return false;
+          if (!q) return true;
+          return item.hay.includes(qLow) || item.hay.includes(qNorm);
+        });
+        // 동일 패턴(표준화된 th 기준) 묶기
+        const normPatKey = (s) => String(s || '').replace(/\s+/g, ' ').replace(/มั้ย/g, 'ไหม').trim();
+        const groupedMap = new Map();
+        hits.forEach(item => {
+          const key = normPatKey(item.pattern.th);
+          if (!groupedMap.has(key)) {
+            groupedMap.set(key, {
+              th: item.pattern.th,
+              roman: item.pattern.roman,
+              ko: item.pattern.ko,
+              totalScenes: 0,
+              entries: []
+            });
+          }
+          const g = groupedMap.get(key);
+          g.totalScenes += item.sceneCount;
+          g.entries.push(item);
+        });
+        const groups = Array.from(groupedMap.values());
+        metaEl.textContent = '총 ' + groups.length + '개 패턴 (' + hits.length + '개 작품별 항목)';
+        if (!groups.length) {
+          resEl.innerHTML = '<div class="empty-state">조건에 맞는 패턴이 없습니다.</div>';
+          return;
+        }
+        async function jumpToDramaPattern(dramaId, patternId) {
+          try {
+            const drama = await loadDramaData(dramaId);
+            setActiveDrama(drama);
+            panel.classList.add('is-hidden');
+            btn.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+            navigateTo({ view: 'study', dramaId: drama.id, tab: 'patterns', patternId: patternId, pairId: 'ALL', workId: 'ALL' }, true);
+          } catch (e) {}
+        }
+        const frag = document.createDocumentFragment();
+        groups.forEach(g => {
+          const wrap = document.createElement('div');
+          wrap.className = 'ph-group-card';
+          const isSingle = g.entries.length === 1;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'ph-item';
+          b.innerHTML =
+            '<div class="ph-item-top">' +
+              (isSingle
+                ? '<span class="ph-drama-tag">' + escHtml(g.entries[0].dramaTitle) + '</span><span class="ph-num">' + escHtml(g.entries[0].pattern.id) + '</span>'
+                : '<span class="ph-drama-tag">' + g.entries.length + '개 작품</span>') +
+              '<span class="ph-th">' + escHtml(g.th) + '</span>' +
+              '<span class="ph-roman">' + escHtml(g.roman) + '</span>' +
+            '</div>' +
+            '<div class="ph-ko">' +
+              '<span>' + escHtml(g.ko) + '</span>' +
+              '<span class="ph-cnt">' + g.totalScenes + '개 장면' + (isSingle ? '' : ' ▾') + '</span>' +
+            '</div>';
+          wrap.appendChild(b);
+
+          if (isSingle) {
+            b.addEventListener('click', () => jumpToDramaPattern(g.entries[0].dramaId, g.entries[0].pattern.id));
+          } else {
+            const chips = document.createElement('div');
+            chips.className = 'ph-group-chips is-hidden';
+            g.entries.forEach(ent => {
+              const cb = document.createElement('button');
+              cb.type = 'button';
+              cb.className = 'ph-drama-jump';
+              cb.textContent = ent.dramaTitle + ' (' + ent.sceneCount + ')';
+              cb.addEventListener('click', () => jumpToDramaPattern(ent.dramaId, ent.pattern.id));
+              chips.appendChild(cb);
+            });
+            wrap.appendChild(chips);
+            b.addEventListener('click', () => {
+              chips.classList.toggle('is-hidden');
+            });
+          }
+          frag.appendChild(wrap);
+        });
+        resEl.innerHTML = '';
+        resEl.appendChild(frag);
+      }
+
+      btn.addEventListener('click', () => {
+        const gsPanel = $('globalSearchPanel');
+        const gsBtn = $('btnToggleGlobalSearch');
+        if (gsPanel && !gsPanel.classList.contains('is-hidden')) {
+          gsPanel.classList.add('is-hidden');
+          if (gsBtn) {
+            gsBtn.classList.remove('is-open');
+            gsBtn.setAttribute('aria-expanded', 'false');
+          }
+        }
+        const isHidden = panel.classList.toggle('is-hidden');
+        btn.classList.toggle('is-open', !isHidden);
+        btn.setAttribute('aria-expanded', String(!isHidden));
+        if (!isHidden) {
+          renderDramaChips();
+          renderPatternHub(input.value);
+          input.focus();
+        } else {
+          input.value = '';
+          resEl.innerHTML = '';
+          clearBtn.classList.remove('visible');
+        }
+      });
+
+      let phDebounce = null;
+      input.addEventListener('input', e => {
+        clearBtn.classList.toggle('visible', e.target.value.length > 0);
+        clearTimeout(phDebounce);
+        phDebounce = setTimeout(() => renderPatternHub(e.target.value), 180);
+      });
+      clearBtn.addEventListener('click', () => {
+        clearTimeout(phDebounce);
+        input.value = '';
+        renderPatternHub('');
+        input.focus();
+      });
+    })();
+  </script>
+</body>
+</html>
