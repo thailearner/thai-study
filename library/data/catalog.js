@@ -176,5 +176,22 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/clairebell.js",
     "totalScenes": 200,
     "totalPatterns": 51
+  },
+  {
+    "id": "23point5",
+    "titleEn": "23.5",
+    "spineTitle": "23.5",
+    "titleTh": "23.5 องศาที่โลกเอียง",
+    "shelf": 2,
+    "slot": 7,
+    "spineColor": "#EDD8DC",
+    "spineBg": "linear-gradient(90deg, #DFC6CB 0%, #F5E6E9 36%, #EAE1E3 70%, #DCE6DC 100%)",
+    "spineTextColor": "#4A3338",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/23point5.jpg",
+    "dataFile": "./data/23point5.js",
+    "totalScenes": 227,
+    "totalPatterns": 59
   }
 ];
