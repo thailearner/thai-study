@@ -4103,12 +4103,12 @@
       'พี่หยา', 'ชาช่า', 'กรกมล', 'เกริก', 'จันทรา', 'นุ่มนิ่ม', 'เมธาวี',
       'ม่านมุก', 'แมวน้ำ', 'กอหญ้า', 'แบมบี้', 'สายธาร', 'มิเชล', 'ลลิน',
       'ลัลล์', 'อนิล', 'ไวน์', 'ม่อน', 'เมย์', 'วาฬ', 'แพม', 'พิม',
-      'กวี', 'ติ๊ต่าง', 'ภีม', 'เอก', 'ช่า', 'ปลิม', 'มิน', 'แพรว', 'แอร์รี่',
-      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'เจนนี่', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์',
-      'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'นพ', 'ยูกิ',
+      'กวี', 'ติ๊ต่าง', 'ภีม', 'ปลิม', 'มิน', 'แพรว', 'แอร์รี่',
+      'แป้ง', 'ไออุ่น', 'อุ้ม', 'ปริม', 'พราว', 'แจน', 'ไอซ์', 'คิม', 'ลิซ่า', 'เพียว', 'ลอฟต์', 'แลมป์',
+      'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'ยูกิ',
       'ปริก', 'ตำหนักบัว', 'ตำหนักสน', 'แครอน', 'ดาวพลูโต', 'พลูโต',
       'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท',
-      'แคลร์', 'ป้าพร', 'ดีดี้', 'เบล',
+      'แคลร์', 'ป้าพร', 'ดีดี้',
       'ซัน', 'เอลิน', 'ลูน่า', 'แอลฟ่า', 'เอิร์ธ', 'ลาเต้', 'เอสตรา'
     ].sort((a, b) => b.length - a.length);
 
@@ -4135,11 +4135,17 @@
 
         // 1) Protected character/proper names: keep intact without inner word chips
         const DRAMA_EXTRA_NAMES = {
-          'gap': ['สาม'],
+          'gap': ['สาม', 'นพ'],
           'rollercoaster': ['แอร์'],
           'pluto': ['ไอ'],
           'kapook-ciize': ['พิมพ์', 'แตงกวา', 'ซี'],
-          '23point5': ['องศา']
+          'clairebell': ['เบล'],
+          'girl-rules': ['ช่า'],
+          'us': ['เอก'],
+          '23point5': ['องศา'],
+          'affair': ['วันวิวาห์', 'เสียงเพลง', 'พี่แฟรงค์', 'คุณเพลง', 'แฟรงค์', 'เพลง', 'วัน', 'เอก'],
+          'my-safe-zone': ['ลิน', 'เจน', 'เกด', 'ทิม', 'พาย'],
+          'khom-khlang': ['แม่ครูบุหลัน', 'กริชภิรัตน์', 'ฤาชากุล', 'บุหลัน', 'จันวรา', 'ภิชชา']
         };
         const extraNm = (typeof currentDrama !== 'undefined' && currentDrama && DRAMA_EXTRA_NAMES[currentDrama.id]) || null;
         const activeNames = extraNm ? PROTECTED_NAMES.concat(extraNm) : PROTECTED_NAMES;
@@ -4148,13 +4154,30 @@
           if (text.startsWith(nm, i)) {
             const j = i + nm.length;
             if (!isGoodThaiBoundary(text, i, j)) continue;
-            // Context-aware check for common-noun character names (e.g., องศา = degree/temperature unit)
+            // Context-aware check for common-noun character names (protect only when used as a character name)
+            const prevTrim = text.slice(0, i).trimEnd();
+            const nextRaw = text.slice(j);
+            const nextTrim = nextRaw.trimStart();
             if (nm === 'องศา') {
-              const prevTrim = text.slice(0, i).trimEnd();
-              const nextTrim = text.slice(j).trimStart();
               const isUnit = /(?:[0-9๐-๙]|กี่|หลาย|สัก|ประมาณ|เกิน|ถึง|กว่า|ติดลบ|ลบ|ศูนย์|หนึ่ง|สอง|สาม|สี่|ห้า|หก|เจ็ด|แปด|เก้า|สิบ|ร้อย)$/.test(prevTrim) ||
                              /^(?:เซลเซียส|ฟาเรนไฮต์)/.test(nextTrim);
               if (isUnit) continue;
+            } else if (nm === 'วัน') {
+              const isCommonDay = /(?:ตะ|สัก|ซัก|ทุก|ทั้ง|แต่ละ|หลาย|กี่|บาง|ข้าม|กลาง|เมื่อ|เมื่อวาน|ตลอด|คืน|ร้อย|พัน|[0-9๐-๙]|หนึ่ง|สอง|สาม|สี่|ห้า|หก|เจ็ด|แปด|เก้า|สิบ)$/.test(prevTrim) ||
+                                  /^(?:นี้|นั้น|โน้น|ไหน|เกิด|พรุ่งนี้|มะรืน|ก่อน|หลัง|หน้า|ข้างหน้า|แรก|สุดท้าย|หยุด|ทำงาน|ธรรมดา|สำคัญ|พิเศษ|หนึ่ง|นึง|เดียว|ละ|ต่อวัน|จันทร์|อังคาร|พุธ|พฤหัส|ศุกร์|เสาร์|อาทิตย์|ใด|เวลา)/.test(nextRaw);
+              if (isCommonDay) continue;
+            } else if (nm === 'เพลง') {
+              const isCommonSong = /(?:แต่ง|ร้อง|ฟัง|เปิด|ปิด|ฮัม|เล่น|อัด|ทำ|เขียน|มี|หา|เลือก|ชอบ|บท|เนื้อ|ทำนอง|เสียง|นักแต่ง|นักร้อง|ชื่อ|ท่อน|สัก|ซัก|หลาย|กี่|หนึ่ง|สอง|สาม)$/.test(prevTrim) ||
+                                   /^(?:นี้|นั้น|ไหน|รัก|เศร้า|ช้า|เร็ว|ใหม่|เก่า|เพราะ|ไทย|สากล|ประกอบ|กล่อม|ชาติ|หนึ่ง|นึง|เดียว|โปรด)/.test(nextRaw);
+              if (isCommonSong) continue;
+            } else if (nm === 'พาย') {
+              const isFoodOrPaddle = /(?:กิน|ทาน|ทำ|อบ|ซื้อ|ขาย|ขนม|แป้ง|ไส้|เรือ)$/.test(prevTrim) ||
+                                     /^(?:เรือ|กรอบ|แอปเปิ้ล|สับปะรด|ข้าวโพด|ไก่|เนื้อ)/.test(nextRaw);
+              if (isFoodOrPaddle) continue;
+            } else if (nm === 'บุหลัน') {
+              const isMoon = /(?:แสง|ดวง|ชม|มอง|ดู|ใต้|คืน|ฟ้า)$/.test(prevTrim) ||
+                             /^(?:ลอย|ส่อง|เพ็ญ|ดับ|ตก)/.test(nextRaw);
+              if (isMoon) continue;
             }
             const sc = nm.length * 3 + 4 + dpScore[j];
             if (sc > bestScore) {
