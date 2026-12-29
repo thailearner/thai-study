@@ -193,5 +193,20 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/23point5.js",
     "totalScenes": 227,
     "totalPatterns": 59
+  },
+  {
+    "id": "khom-khlang",
+    "titleEn": "Khom Khlang",
+    "titleTh": "ข่มขลัง",
+    "shelf": 1,
+    "slot": 1,
+    "spineColor": "#8F1D2C",
+    "spineBg": "linear-gradient(90deg, #5B101B 0%, #9E2334 28%, #8F1D2C 86%, #4A0C15 100%)",
+    "spineW": 20,
+    "spineH": 98,
+    "cover": "./covers/khom-khlang.jpg",
+    "dataFile": "./data/khom-khlang.js",
+    "totalScenes": 113,
+    "totalPatterns": 51
   }
 ];
