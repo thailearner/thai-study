@@ -208,5 +208,39 @@ window.LIBRARY_CATALOG = [
     "dataFile": "./data/khom-khlang.js",
     "totalScenes": 59,
     "totalPatterns": 12
+  },
+  {
+    "id": "affair",
+    "titleEn": "Affair The Series",
+    "spineTitle": "Affair",
+    "titleTh": "รักเล่นกล",
+    "shelf": 0,
+    "slot": 5,
+    "spineColor": "#CC7A5C",
+    "spineBg": "linear-gradient(90deg, #A3553B 0%, #DF9173 28%, #CC7A5C 84%, #8E4730 100%)",
+    "spineW": 20,
+    "spineH": 97,
+    "cover": "./covers/affair.jpg",
+    "dataFile": "./data/affair.js",
+    "totalScenes": 165,
+    "totalPatterns": 46
+  }
+];
+
+window.LIBRARY_RESTRICTED_CATALOG = [
+  {
+    "id": "my-safe-zone",
+    "restricted": true,
+    "folioNo": "No. 01",
+    "titleEn": "My Safe Zone",
+    "titleTh": "รักสุดท้าย",
+    "subtitle": "Lin & Jane · 6h 05m",
+    "epBadge": "8 EP · Full",
+    "spineColor": "#95999E",
+    "cover": "./covers/my-safe-zone.jpg",
+    "coverPos": "50% 24%",
+    "dataFile": "./data/my-safe-zone.js",
+    "totalScenes": 205,
+    "totalPatterns": 46
   }
 ];
