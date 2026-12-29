@@ -200,13 +200,13 @@ window.LIBRARY_CATALOG = [
     "titleTh": "ข่มขลัง",
     "shelf": 1,
     "slot": 1,
-    "spineColor": "#8F1D2C",
-    "spineBg": "linear-gradient(90deg, #5B101B 0%, #9E2334 28%, #8F1D2C 86%, #4A0C15 100%)",
+    "spineColor": "#6B4249",
+    "spineBg": "linear-gradient(90deg, #4A2C32 0%, #764B52 28%, #5E383F 86%, #3C2227 100%)",
     "spineW": 20,
     "spineH": 98,
     "cover": "./covers/khom-khlang.jpg",
     "dataFile": "./data/khom-khlang.js",
-    "totalScenes": 41,
+    "totalScenes": 59,
     "totalPatterns": 12
   }
 ];

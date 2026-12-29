@@ -592,6 +592,66 @@ window.DRAMA_DATA["khom-khlang"] = {
     },
     {
       "id": "KK_014",
+      "p": "12",
+      "ep": 3,
+      "part": 1,
+      "vid": "local-ep3",
+      "sec": 2736,
+      "spk": "불란 → 핌",
+      "th": "ฉันยังต้องทำพิธีกับผู้หมวดอีกนาน ผู้หมวดไม่ชอบพิธีพวกนี้ ฉันก็ไม่เคยคิดทำให้อึดอัดใจ เพราะคนอย่างฉัน ถ้าอยากทำให้ใครหลงใหล แค่ความงามฉันก็พอ...",
+      "roman": "chǎn yang tông tham phí-thii kàp phûu-mùat ìik naan, phûu-mùat mâi chôop phí-thii phûak níi, chǎn kô mâi khoei khít tham hâi ùet-àt jai, phró khon yàang chǎn thâa yàak tham hâi khrai lǒng-lǎi, khâe khwaam-ngaam chǎn kô phoo...",
+      "ko": "저는 경위님과 아직 의식을 오래 치러야 해요. 경위님이 이런 의식을 싫어하시니 불편하게 해 드릴 생각은 없어요. 저 같은 사람은 누군가를 홀리고 싶다면, 제 아름다움만으로도 충분하니까요...",
+      "vocab": [
+        [
+          "อึดอัดใจ",
+          "ùet-àt jai",
+          "마음이 불편하다, 답답하다"
+        ],
+        [
+          "หลงใหล",
+          "lǒng-lǎi",
+          "홀리다, 푹 빠지다"
+        ],
+        [
+          "ความงาม",
+          "khwaam-ngaam",
+          "아름다움"
+        ]
+      ],
+      "note": "[EP.3 유혹과 진심의 밤]"
+    },
+    {
+      "id": "KK_015",
+      "p": "02",
+      "ep": 3,
+      "part": 1,
+      "vid": "local-ep3",
+      "sec": 2826,
+      "spk": "불란 ↔ 핌",
+      "th": "ฉันคิดถึงพ่อทุกคืนวัน เมื่อคืนถึงได้ทรมานนัก พ่อไม่คิดแบบฉันบ้างหรือไง\nงั้นก็นอนห้องเดียวกันไปเลยสิ ให้ฉันเป็นคนทำให้คุณมีความสุข จนกว่าความทรมานที่คุณมีจะหายไป",
+      "roman": "chǎn khít-thǔeng phôo thúk khuen wan, mûea khuen thǔeng dâi thoo-rá-maan nák, phôo mâi khít bàep chǎn bâang rǔe ngai\nngán kô noon hôong diao kan pai loei sì, hâi chǎn pen khon tham hâi khun mii khwaam-sùk, jon-kwàa khwaam thoo-rá-maan thîi khun mii jà hǎai pai",
+      "ko": "불란 : 저는 밤낮으로 당신을 그리워했어요. 그래서 어젯밤도 그토록 괴로웠던 거예요. 당신은 저와 같은 마음이 아니신가요?\n핌 : 그럼 아예 같은 방에서 자요. 당신이 겪는 그 괴로움이 사라질 때까지, 제가 당신을 행복하게 해 드릴게요.",
+      "vocab": [
+        [
+          "ทุกคืนวัน",
+          "thúk khuen wan",
+          "밤낮으로 매일"
+        ],
+        [
+          "ทรมาน",
+          "thoo-rá-maan",
+          "괴롭다, 고통스럽다"
+        ],
+        [
+          "จนกว่าจะ",
+          "jon-kwàa jà",
+          "~할 때까지"
+        ]
+      ],
+      "note": "[EP.3 유혹과 진심의 밤]"
+    },
+    {
+      "id": "KK_016",
       "p": "04",
       "ep": 3,
       "part": 1,
@@ -621,7 +681,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.3 목걸이 선물과 축복]"
     },
     {
-      "id": "KK_015",
+      "id": "KK_017",
       "p": "11",
       "ep": 3,
       "part": 1,
@@ -646,7 +706,127 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.3 목걸이 선물과 축복]"
     },
     {
-      "id": "KK_016",
+      "id": "KK_018",
+      "p": "08",
+      "ep": 4,
+      "part": 1,
+      "vid": "local-ep4",
+      "sec": 2327,
+      "spk": "핌 ↔ 불란",
+      "th": "ฉันขอถามอะไรหน่อยสิ ทำไม... คุณถึงมาเป็นแม่ครู\nพ่อของฉันเป็นพ่อครูที่ชาวบ้านนับถือ ท่านสืบวิชามาจากปู่ของฉันอีกทอดหนึ่ง พอฉันโตขึ้น รู้ความ ก็เลยไม่ค่อยชอบสิ่งที่เป็นอยู่สักเท่าไร",
+      "roman": "chǎn khǒo thǎam à-rai nòi sì, tham-mai... khun thǔeng maa pen mâe-khruu\nphôo khǒong chǎn pen phôo-khruu thîi chaao-bâan náp-thǔe, thân sùep wí-chaa maa jàak pùu khǒong chǎn ìik thôot nùeng, phoo chǎn too khûen rúu-khwaam, kô loei mâi khôi chôop sìng thîi pen yùu sàk thâo-rai",
+      "ko": "핌 : 저 뭐 하나만 여쭤봐도 될까요? 왜... 매크루가 되신 거예요?\n불란 : 제 아버지는 마을 사람들이 존경하는 주술 스승(퍼크루)이셨어요. 할아버지에게서 법술을 물려받으셨죠. 제가 자라 철이 들면서는 그런 삶이 영 마음에 들지 않았어요.",
+      "vocab": [
+        [
+          "พ่อครู",
+          "phôo-khruu",
+          "퍼크루(남성 주술 스승)"
+        ],
+        [
+          "สืบวิชา",
+          "sùep wí-chaa",
+          "법술·비법을 이어받다"
+        ],
+        [
+          "รู้ความ",
+          "rúu-khwaam",
+          "철이 들다"
+        ]
+      ],
+      "note": "[EP.4 매크루가 된 사연과 '쿠분'을 기다린 이유]"
+    },
+    {
+      "id": "KK_019",
+      "p": "01",
+      "ep": 4,
+      "part": 1,
+      "vid": "local-ep4",
+      "sec": 2384,
+      "spk": "불란 → 핌",
+      "th": "จนกระทั่งฉันอายุสิบสามสิบสี่ ฉันป่วยเจียนตาย รักษายังไงก็ไม่หายขาด พ่อฉันเลยพาไปบนบานศาลกล่าว ขอให้พ่อปู่ฤๅษีช่วย แล้วหลังจากนั้นฉันก็ดีวันดีคืน ราวกับมีปาฏิหาริย์",
+      "roman": "jon-krà-thâng chǎn aa-yú sìp-sǎam sìp-sìi, chǎn pùai jian taai, rák-sǎa yang-ngai kô mâi hǎai khàat, phôo chǎn loei phaa pai bon-baan sǎan-klàao khǒo hâi phôo-pùu rue-sǐi chûai, láeo lǎng jàak nán chǎn kô dii wan dii khuen raao kàp mii paa-tì-hǎan",
+      "ko": "그러다 열서너 살 무렵 죽을 만큼 크게 아팠고, 어떻게 치료해도 완치되지 않았어요. 결국 아버지가 저를 데리고 선인(ฤๅษี)께 기도를 올리셨고, 그 뒤로 기적처럼 하루가 다르게 회복되었죠.",
+      "vocab": [
+        [
+          "ป่วยเจียนตาย",
+          "pùai jian taai",
+          "죽을 만큼 앓다"
+        ],
+        [
+          "บนบานศาลกล่าว",
+          "bon-baan sǎan-klàao",
+          "신령께 서원하고 빌다"
+        ],
+        [
+          "ฤๅษี",
+          "rue-sǐi",
+          "선인, 수행자"
+        ],
+        [
+          "ปาฏิหาริย์",
+          "paa-tì-hǎan",
+          "기적"
+        ]
+      ],
+      "note": "[EP.4 매크루가 된 사연과 '쿠분'을 기다린 이유]"
+    },
+    {
+      "id": "KK_020",
+      "p": "01",
+      "ep": 4,
+      "part": 1,
+      "vid": "local-ep4",
+      "sec": 2437,
+      "spk": "불란 → 핌",
+      "th": "เพียงแค่เหล้าอึกเดียว ฉันก็ล้มป่วยอีกครั้ง คราวนี้ฉันดื้อไม่ได้แล้ว เพราะทุกอย่างมันอยู่ในสายเลือดฉัน อยู่ในร่างกายฉัน หากฉันคิดหนีอีก สิ่งเดียวที่รอฉันอยู่ก็คือความตาย ฉันจึงตัดสินใจรับขันธ์ของพ่อครู",
+      "roman": "phiang khâe lâo ùek diao, chǎn kô lóm pùai ìik khráng, khraao níi chǎn dûe mâi dâi láeo, phró thúk yàang man yùu nai sǎai-lûeat chǎn, yùu nai râang-kaai chǎn, hàak chǎn khít nǐi ìik, sìng diao thîi roo chǎn yùu kô khue khwaam-taai, chǎn jueng tàt-sǐn-jai ráp khǎn khǒong phôo-khruu",
+      "ko": "술을 단 한 모금 마신 것만으로 다시 쓰러져 아팠어요. 이번엔 더 이상 고집을 부릴 수 없었죠. 모든 게 제 핏속에, 제 몸 안에 깃들어 있으니까요. 다시 도망치려 한다면 저를 기다리는 건 오직 죽음뿐이었어요. 그래서 아버지의 법맥(รับขันธ์)을 이어받기로 결심한 거예요.",
+      "vocab": [
+        [
+          "สายเลือด",
+          "sǎai-lûeat",
+          "혈통, 핏줄"
+        ],
+        [
+          "รับขันธ์",
+          "ráp khǎn",
+          "스승의 법맥·신령을 정식으로 이어받다"
+        ]
+      ],
+      "note": "[EP.4 매크루가 된 사연과 '쿠분'을 기다린 이유]"
+    },
+    {
+      "id": "KK_021",
+      "p": "12",
+      "ep": 4,
+      "part": 1,
+      "vid": "local-ep4",
+      "sec": 2531,
+      "spk": "불란 → 핌",
+      "th": "พ่อรู้ไหม ฉันเคยอยากตายให้รู้แล้วรู้รอด แต่พ่อครูบอกให้ฉันมีชีวิตอยู่ หมั่นทำบุญ ถือศีล เพราะคู่บุญของฉัน เขาอุตส่าห์ตามมาเกิดแล้ว ให้รออยู่ที่นี่ อย่าได้หนีไปไหน วันหนึ่งที่เขามา จะได้ไม่แคล้วกัน",
+      "roman": "phôo rúu mǎi, chǎn khoei yàak taai hâi rúu láeo rúu rôot, tàe phôo-khruu bòok hâi chǎn mii chii-wít yùu, màn tham-bun thǔe sǐin, phró khûu-bun khǒong chǎn khǎo ùt-sàa taam maa kòet láeo, hâi roo yùu thîi-nîi yàa dâi nǐi pai nǎi, wan nùeng thîi khǎo maa jà dâi mâi khláeo kan",
+      "ko": "당신, 아세요? 저는 차라리 죽어 버리고 싶었던 적이 있어요. 하지만 아버지께서 살아남아 공덕을 쌓고 계율을 지키라고 하셨어요. 제 인연(쿠분)이 저를 찾아 다시 태어났으니, 어디로도 도망치지 말고 이곳에서 기다리라고요. 언젠가 그 사람이 찾아왔을 때 서로 어긋나지 않도록요.",
+      "vocab": [
+        [
+          "ถือศีล",
+          "thǔe sǐin",
+          "계율을 지키다"
+        ],
+        [
+          "ตามมาเกิด",
+          "taam maa kòet",
+          "찾아와 다시 태어나다"
+        ],
+        [
+          "แคล้วกัน",
+          "khláeo kan",
+          "서로 어긋나다"
+        ]
+      ],
+      "note": "[EP.4 매크루가 된 사연과 '쿠분'을 기다린 이유]"
+    },
+    {
+      "id": "KK_022",
       "p": "01",
       "ep": 4,
       "part": 1,
@@ -671,7 +851,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.4 불안한 고백과 영원한 사랑의 맹세]"
     },
     {
-      "id": "KK_017",
+      "id": "KK_023",
       "p": "05",
       "ep": 4,
       "part": 1,
@@ -701,7 +881,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.4 불안한 고백과 영원한 사랑의 맹세]"
     },
     {
-      "id": "KK_018",
+      "id": "KK_024",
       "p": "06",
       "ep": 4,
       "part": 1,
@@ -726,7 +906,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.4 불안한 고백과 영원한 사랑의 맹세]"
     },
     {
-      "id": "KK_019",
+      "id": "KK_025",
       "p": "05",
       "ep": 4,
       "part": 1,
@@ -751,7 +931,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.4 불안한 고백과 영원한 사랑의 맹세]"
     },
     {
-      "id": "KK_020",
+      "id": "KK_026",
       "p": "01",
       "ep": 4,
       "part": 1,
@@ -776,7 +956,92 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.4 불안한 고백과 영원한 사랑의 맹세]"
     },
     {
-      "id": "KK_021",
+      "id": "KK_027",
+      "p": "03",
+      "ep": 5,
+      "part": 1,
+      "vid": "local-ep5",
+      "sec": 50,
+      "spk": "핌 ↔ 불란",
+      "th": "ฉันไม่ได้ห่วงว่ากระสุนมันจะได้ผลไหม ฉันเป็นห่วงตัวแม่ครูมากกว่า ขอโทษนะคะ ที่แม่ครูต้องมานั่งเจ็บตัวแบบนี้ ก็เพราะว่าช่วยฉัน\nพ่อไม่ต้องห่วงฉัน ไม่ว่าจะบาปหนัก หรือบุญใหญ่ ฉันก็สุขใจที่ได้ร่วมทำไปกับพ่อ",
+      "roman": "chǎn mâi dâi hùang wâa krà-sǔn man jà dâi phǒn mǎi, chǎn pen hùang tua mâe-khruu mâak kwàa, khǒo-thôot ná khá, thîi mâe-khruu tông maa nâng jèp tua bàep níi kô phró wâa chûai chǎn\nphôo mâi tông hùang chǎn, mâi wâa jà bàap nàk rǔe bun yài, chǎn kô sùk-jai thîi dâi rûam tham pai kàp phôo",
+      "ko": "핌 : 저는 탄환이 효과가 있을지 걱정되는 게 아니라 매크루 몸이 더 걱정이에요. 저를 도와주시려다 이렇게 다치게 만들어서 죄송해요.\n불란 : 저 걱정은 마세요. 무거운 죄업이든 큰 공덕이든, 당신과 함께할 수 있다면 저는 그걸로 기뻐요.",
+      "vocab": [
+        [
+          "บาปหนัก",
+          "bàap nàk",
+          "무거운 죄업"
+        ],
+        [
+          "บุญใหญ่",
+          "bun yài",
+          "큰 공덕"
+        ],
+        [
+          "สุขใจ",
+          "sùk-jai",
+          "마음이 기쁘고 평안하다"
+        ]
+      ],
+      "note": "[EP.5 탄환 제작 이후의 걱정과 쿠분 대화]"
+    },
+    {
+      "id": "KK_028",
+      "p": "06",
+      "ep": 5,
+      "part": 1,
+      "vid": "local-ep5",
+      "sec": 104,
+      "spk": "불란 → 핌",
+      "th": "ร้อยอาคมถมทับดับตบะ ไม่อาจชนะหนึ่งหยดธารแห่งความดี พ่อไม่ได้มาที่นี่เพื่อพึ่งกระสุน กระสุนต่างหาก ที่ต้องพึ่งพาคุณธรรมในใจพ่อ",
+      "roman": "róoi aa-khom thǒm tháp dàp tà-bà, mâi àat chá-ná nùeng yòt thaan hàeng khwaam-dii, phôo mâi dâi maa thîi-nîi phûea phûeng krà-sǔn, krà-sǔn tàang-hàak thîi tông phûeng-phaa khun-ná-tham nai jai phôo",
+      "ko": "백 가지 주술이 수행의 힘을 덮어 누른다 해도, 한 방울의 선한 마음은 이길 수 없어요. 당신이 탄환에 의지하려 여기 온 게 아니라, 이 탄환이 당신 마음속 정의로움에 의지해야 하는 거예요.",
+      "vocab": [
+        [
+          "ตบะ",
+          "tà-bà",
+          "수행의 힘, 도력"
+        ],
+        [
+          "พึ่งพา",
+          "phûeng-phaa",
+          "의지하다"
+        ],
+        [
+          "คุณธรรม",
+          "khun-ná-tham",
+          "도덕, 정의로움"
+        ]
+      ],
+      "note": "[EP.5 탄환 제작 이후의 걱정과 쿠분 대화]"
+    },
+    {
+      "id": "KK_029",
+      "p": "03",
+      "ep": 5,
+      "part": 1,
+      "vid": "local-ep5",
+      "sec": 178,
+      "spk": "불란 → 핌",
+      "th": "ฉันไม่คิดรั้งพ่อไว้อยู่กับฉันหรอก ฉันรู้ว่าพ่อยังมีเรื่องต้องพะวง มีคนที่รออยู่ข้างหลัง แค่ฉันได้พบคู่บุญ แล้วเห็นเขามีความสุขดี ฉันก็มีความสุขตาม ไม่ว่าพ่อจะไปอยู่ที่ไหน",
+      "roman": "chǎn mâi khít ráng phôo wái yùu kàp chǎn ròok, chǎn rúu wâa phôo yang mii rûeang tông phá-wong, mii khon thîi roo yùu khâang-lǎng, khâe chǎn dâi phóp khûu-bun láeo hěn khǎo mii khwaam-sùk dii, chǎn kô mii khwaam-sùk taam, mâi wâa phôo jà pai yùu thîi nǎi",
+      "ko": "당신을 제 곁에 붙잡아 둘 생각은 없어요. 아직 신경 쓰셔야 할 일도, 뒤에서 기다리는 사람들도 있다는 걸 알아요. 그저 제 인연(쿠분)을 만나 행복하게 지내는 모습을 볼 수만 있다면, 당신이 어디에 계시든 저도 함께 행복해요.",
+      "vocab": [
+        [
+          "พะวง",
+          "phá-wong",
+          "마음이 쓰이다, 염려하다"
+        ],
+        [
+          "คู่บุญ",
+          "khûu-bun",
+          "쿠분(천생연분)"
+        ]
+      ],
+      "note": "[EP.5 탄환 제작 이후의 걱정과 쿠분 대화]"
+    },
+    {
+      "id": "KK_030",
       "p": "01",
       "ep": 5,
       "part": 1,
@@ -806,7 +1071,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.5 오계(ศีลห้า)와 욕망 사이, 아슬아슬한 텐션]"
     },
     {
-      "id": "KK_022",
+      "id": "KK_031",
       "p": "06",
       "ep": 5,
       "part": 1,
@@ -841,7 +1106,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.5 오계(ศีลห้า)와 욕망 사이, 아슬아슬한 텐션]"
     },
     {
-      "id": "KK_023",
+      "id": "KK_032",
       "p": "03",
       "ep": 5,
       "part": 1,
@@ -866,7 +1131,82 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.5 오계(ศีลห้า)와 욕망 사이, 아슬아슬한 텐션]"
     },
     {
-      "id": "KK_024",
+      "id": "KK_033",
+      "p": "12",
+      "ep": 5,
+      "part": 1,
+      "vid": "local-ep5",
+      "sec": 2671,
+      "spk": "핌 ↔ 불란",
+      "th": "ฉันไม่เคยถามคุณเลยว่า ยันต์พวกนี้ช่วยเรื่องอะไรบ้าง\nสร้อยสังวาล พุทธคุณด้านเมตตาบารมี กำแพงแก้ว พุทธคุณด้านแคล้วคลาดปลอดภัย เช่นเดียวกับยันต์แปดทิศกลางหลังฉัน",
+      "roman": "chǎn mâi khoei thǎam khun loei wâa, yan phûak níi chûai rûeang à-rai bâang\nsôi sǎng-waan, phút-thá-khun dâan mêet-taa baa-rá-mii. kam-phaeng kâeo, phút-thá-khun dâan khláeo-khlâat plòot-phai, chên diao kàp yan pàet thít klaang lǎng chǎn",
+      "ko": "핌 : 한 번도 여쭤본 적이 없는데, 이 부적 문신들은 각각 어떤 효험이 있는 거예요?\n불란 : 쏘이쌍완(보배 사슬 문양)은 자비와 위엄의 기운을, 깜팽깨오(보석의 성벽)는 재난을 피하고 안전을 지키는 기운을 지녀요. 제 등 한가운데 있는 얀뻿팃(팔방 부적)과 같죠.",
+      "vocab": [
+        [
+          "สร้อยสังวาล",
+          "sôi sǎng-waan",
+          "보배 사슬 문양 부적(자비·위엄)"
+        ],
+        [
+          "กำแพงแก้ว",
+          "kam-phaeng kâeo",
+          "보석의 성벽 부적(호신·안전)"
+        ],
+        [
+          "ยันต์แปดทิศ",
+          "yan pàet thít",
+          "팔방 부적"
+        ],
+        [
+          "พุทธคุณ",
+          "phút-thá-khun",
+          "불력, 부적의 신성한 효험"
+        ],
+        [
+          "แคล้วคลาด",
+          "khláeo-khlâat",
+          "액운·재난을 무사히 피하다"
+        ]
+      ],
+      "note": "[EP.5 불란 몸 위 문신(ยันต์)의 의미]"
+    },
+    {
+      "id": "KK_034",
+      "p": "05",
+      "ep": 5,
+      "part": 1,
+      "vid": "local-ep5",
+      "sec": 2702,
+      "spk": "불란 ↔ 핌",
+      "th": "สาริกาคู่บัว ทำให้น่าใคร่เจรจาด้วย บัวสวรรค์... ยอดยันต์มหาเสน่ห์ ผู้คนรัก ผู้คนหลง แล้วบัวสวรรค์ของฉัน งามถูกตาต้องใจพ่อบ้างหรือไม่\nฉันอยากเห็นชัด ๆ อีกสักครั้ง",
+      "roman": "sǎa-rí-kaa khûu bua, tham hâi nâa khrâi jee-rá-jaa dûai. bua sà-wǎn... yôot yan má-hǎa sà-nèe, phûu-khon rák, phûu-khon lǒng, láeo bua sà-wǎn khǒong chǎn ngaam thùuk-taa tông-jai phôo bâang rǔe mâi\nchǎn yàak hěn chát-chát ìik sàk khráng",
+      "ko": "불란 : 싸리카 쿠부아(연꽃과 한 쌍의 구관조)는 말에 매력을 실어 주고, 부아싸완(천상의 연꽃)은 모든 이가 사랑하고 빠져들게 만드는 최고의 매혹 부적이에요. 제 천상의 연꽃은 당신의 눈과 마음에도 아름답게 드나요?\n핌 : 한 번만 더 가까이서 똑똑히 보고 싶어요.",
+      "vocab": [
+        [
+          "สาริกาคู่บัว",
+          "sǎa-rí-kaa khûu bua",
+          "연꽃과 한 쌍의 구관조 부적(언변·호감)"
+        ],
+        [
+          "บัวสวรรค์",
+          "bua sà-wǎn",
+          "천상의 연꽃 부적(최고의 매혹 부적)"
+        ],
+        [
+          "ยอดยันต์มหาเสน่ห์",
+          "yôot yan má-hǎa sà-nèe",
+          "최고의 매혹 부적"
+        ],
+        [
+          "ถูกตาต้องใจ",
+          "thùuk-taa tông-jai",
+          "눈과 마음에 쏙 들다"
+        ]
+      ],
+      "note": "[EP.5 불란 몸 위 문신(ยันต์)의 의미]"
+    },
+    {
+      "id": "KK_035",
       "p": "05",
       "ep": 5,
       "part": 1,
@@ -896,42 +1236,182 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.5 핌을 향한 불란의 독백]"
     },
     {
-      "id": "KK_025",
+      "id": "KK_036",
+      "p": "05",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 113,
+      "spk": "불란 ↔ 핌",
+      "th": "เช้านี้ ฉันจะได้อยู่กับพ่อต่ออีกสักหน่อย ก่อนพ่อจะไปทำงาน\nคุณนี่ก็น่ารัก มีมุมขี้อ้อนเหมือนกันนะคะเนี่ย ฉันอยากให้คุณมีประจำเดือนบ่อย ๆ แล้วสิ ถ้าจะน่ารักแล้วก็ขี้อ้อนขนาดนี้",
+      "roman": "cháo níi, chǎn jà dâi yùu kàp phôo tòo ìik sàk nòi, kòon phôo jà pai tham-ngaan\nkhun nîi kô nâa-rák, mii mum khîi-ôon mǔean-kan ná khá nîa, chǎn yàak hâi khun mii prà-jam-duean bòi-bòi láeo sì, thâa jà nâa-rák láeo kô khîi-ôon khà-nàat níi",
+      "ko": "불란 : 오늘 아침, 당신이 일하러 가시기 전에 조금이라도 더 같이 있고 싶어서요.\n핌 : 당신도 참 귀여우시네요, 이렇게 어리광 부리는 면도 있으시고요. 이렇게 귀엽고 애교가 넘치신다면 생리를 자주 하셨으면 좋겠는걸요.",
+      "vocab": [
+        [
+          "ขี้อ้อน",
+          "khîi-ôon",
+          "어리광을 잘 부리다, 애교가 많다"
+        ],
+        [
+          "ประจำเดือน",
+          "prà-jam-duean",
+          "생리, 월경"
+        ]
+      ],
+      "note": "[EP.6 침대 위 아침 대화]"
+    },
+    {
+      "id": "KK_037",
+      "p": "01",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 150,
+      "spk": "불란 → 핌",
+      "th": "ฉันยังมีอีกหลายมุมให้พ่อพิสูจน์ หากพ่ออยู่กับฉันถึงวันนั้น พ่อจะได้เห็นทุกสิ่งที่เป็นฉัน",
+      "roman": "chǎn yang mii ìik lǎai mum hâi phôo phí-sùut, hàak phôo yùu kàp chǎn thǔeng wan nán, phôo jà dâi hěn thúk sìng thîi pen chǎn",
+      "ko": "당신께 보여 드릴 제 모습이 아직 많이 남아 있어요. 그때까지 제 곁에 있어 주신다면, 제 모든 모습을 다 보실 수 있을 거예요.",
+      "vocab": [
+        [
+          "หลายมุม",
+          "lǎai mum",
+          "여러 모습, 다양한 면모"
+        ],
+        [
+          "พิสูจน์",
+          "phí-sùut",
+          "증명하다, 확인하다"
+        ]
+      ],
+      "note": "[EP.6 침대 위 아침 대화]"
+    },
+    {
+      "id": "KK_038",
+      "p": "09",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 196,
+      "spk": "핌 ↔ 불란",
+      "th": "ฉันจะอยู่ที่นี่กับคุณไปนาน ๆ\nสัญญาแล้วนะ",
+      "roman": "chǎn jà yùu thîi-nîi kàp khun pai naan-naan\nsǎn-yaa láeo ná",
+      "ko": "핌 : 오래오래 여기서 당신과 함께 있을게요.\n불란 : 약속하신 거예요.",
+      "vocab": [
+        [
+          "ไปนาน ๆ",
+          "pai naan-naan",
+          "오래오래"
+        ],
+        [
+          "สัญญาแล้วนะ",
+          "sǎn-yaa láeo ná",
+          "약속하신 거예요"
+        ]
+      ],
+      "note": "[EP.6 침대 위 아침 대화]"
+    },
+    {
+      "id": "KK_039",
+      "p": "12",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 208,
+      "spk": "핌 ↔ 불란",
+      "th": "ไหน ๆ ก็ไหน ๆ แล้ว ผ้าปูเปื้อนขนาดนี้แล้ว... เราก็... ต่ออีกสักหน่อยดีไหมคะ\nฉันก็ไม่เคยขัดพ่ออยู่แล้ว",
+      "roman": "nǎi-nǎi kô nǎi-nǎi láeo, phâa-puu pûean khà-nàat níi láeo... rao kô... tòo ìik sàk nòi dii mǎi khá\nchǎn kô mâi khoei khàt phôo yùu láeo",
+      "ko": "핌 : 이왕 이렇게 된 거, 시트도 이만큼 버렸는데... 우리... 조금만 더 이어 갈까요?\n불란 : 저는 원래 당신 뜻이라면 한 번도 거역한 적 없잖아요.",
+      "vocab": [
+        [
+          "ไหน ๆ ก็ไหน ๆ แล้ว",
+          "nǎi-nǎi kô nǎi-nǎi láeo",
+          "이왕 이렇게 된 김에"
+        ],
+        [
+          "ผ้าปู",
+          "phâa-puu",
+          "침대 시트"
+        ],
+        [
+          "ขัด",
+          "khàt",
+          "거역하다, 거절하다"
+        ]
+      ],
+      "note": "[EP.6 침대 위 아침 대화]"
+    },
+    {
+      "id": "KK_040",
+      "p": "07",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 3042,
+      "spk": "불란 → 핌",
+      "th": "ฉันขอพรให้พระท่าน คุ้มครองพ่อ ให้แคล้วคลาดปลอดภัย",
+      "roman": "chǎn khǒo phoon hâi phrá thân khúm-khroong phôo, hâi khláeo-khlâat plòot-phai",
+      "ko": "부처님께 당신을 지켜 주시고, 모든 액운을 피해 안전하게 해 달라고 빌었어요.",
+      "vocab": [
+        [
+          "ขอพร",
+          "khǒo phoon",
+          "기도하다, 축복을 빌다"
+        ],
+        [
+          "คุ้มครอง",
+          "khúm-khroong",
+          "보호하다, 지켜 주다"
+        ]
+      ],
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
+    },
+    {
+      "id": "KK_041",
+      "p": "01",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 3092,
+      "spk": "불란 → 핌",
+      "th": "\"คู่บุญ\" คือคู่ที่ร่วมก่อกรรมดีร่วมกันมา ส่งเสริมกันเป็นบุญบารมี แต่หากจะอยู่ร่วมกันได้ ต้องมีจิตที่รักกัน สำหรับฉัน พ่อทำให้ฉันรู้สึก ถึงแรงปรารถนา ความโหยหา ความห่วงใย และความรู้สึกกลัว กลัวว่าจะสูญเสียพ่อไป",
+      "roman": "\"khûu-bun\" khue khûu thîi rûam kòo kam dii rûam kan maa, sòng-sǒem kan pen bun baa-rá-mii, tàe hàak jà yùu rûam kan dâi, tông mii jìt thîi rák kan. sǎm-ràp chǎn, phôo tham hâi chǎn rúu-sùek thǔeng raeng pràat-thà-nǎa, khwaam hǒoi-hǎa, khwaam hùang-yai, láe khwaam rúu-sùek klua, klua wâa jà sǔun-sǐa phôo pai",
+      "ko": "'쿠분(คู่บุญ)'이란 함께 선업을 쌓아 오며 서로의 복덕을 북돋아 주는 인연이에요. 하지만 함께 살아가려면 서로를 사랑하는 마음이 있어야 하죠. 제게 당신은 갈망과 그리움, 애틋한 걱정, 그리고 당신을 잃을까 봐 느끼는 두려움까지 알게 해 주셨어요.",
+      "vocab": [
+        [
+          "ก่อกรรมดี",
+          "kòo kam dii",
+          "선업을 쌓다"
+        ],
+        [
+          "บุญบารมี",
+          "bun baa-rá-mii",
+          "복덕과 위엄"
+        ],
+        [
+          "ความห่วงใย",
+          "khwaam hùang-yai",
+          "애틋한 걱정"
+        ]
+      ],
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
+    },
+    {
+      "id": "KK_042",
       "p": "02",
       "ep": 6,
       "part": 1,
       "vid": "local-ep6",
       "sec": 3144,
-      "spk": "핌 → 불란",
-      "th": "ฉันกลายเป็นจุดอ่อนของคุณแล้วใช่ไหมคะ",
-      "roman": "chǎn klaai pen jùt-òon khǒong khun láeo châi mǎi khá",
-      "ko": "제가 이제 당신의 약점이 되어 버린 거죠?",
+      "spk": "핌 ↔ 불란",
+      "th": "ฉันกลายเป็นจุดอ่อนของคุณแล้วใช่ไหมคะ\nกว่าจะได้ครองรักกัน ก็ยังต้องฝ่าฟันอุปสรรคอีกมาก ผู้หมวดอาจจะมีอันตรายถึงชีวิต ถ้าผู้หมวดเลือกที่จะไม่อยู่ ฉันจะไม่รั้ง",
+      "roman": "chǎn klaai pen jùt-òon khǒong khun láeo châi mǎi khá\nkwàa jà dâi khroong rák kan, kô yang tông fàa-fan ùp-pà-sàk ìik mâak, phûu-mùat àat jà mii an-tà-raai thǔeng chii-wít, thâa phûu-mùat lûeak thîi jà mâi yùu, chǎn jà mâi ráng",
+      "ko": "핌 : 제가 이제 당신의 약점이 되어 버린 거죠?\n불란 : 우리가 사랑을 이루기까지는 아직 헤쳐 나가야 할 역경이 많아요. 경위님 목숨이 위태로워질 수도 있고요. 만약 경위님이 떠나기로 선택하신다면, 저는 붙잡지 않을게요.",
       "vocab": [
-        [
-          "กลายเป็น",
-          "klaai pen",
-          "~이 되어 버리다"
-        ],
         [
           "จุดอ่อน",
           "jùt-òon",
           "약점"
-        ]
-      ],
-      "note": "[EP.6 약점이 되어 버린 사랑과 쿠분의 기도]"
-    },
-    {
-      "id": "KK_026",
-      "p": "02",
-      "ep": 6,
-      "part": 1,
-      "vid": "local-ep6",
-      "sec": 3150,
-      "spk": "불란 → 핌",
-      "th": "กว่าจะได้ครองรักกัน ก็ยังต้องฝ่าฟันอุปสรรคอีกมาก ผู้หมวดอาจจะมีอันตรายถึงชีวิต ถ้าผู้หมวดเลือกที่จะไม่อยู่ ฉันจะไม่รั้ง",
-      "roman": "kwàa jà dâi khroong rák kan, kô yang tông fàa-fan ùp-pà-sàk ìik mâak, phûu-mùat àat jà mii an-tà-raai thǔeng chii-wít, thâa phûu-mùat lûeak thîi jà mâi yùu, chǎn jà mâi ráng",
-      "ko": "우리가 사랑을 이루기까지는 아직 헤쳐 나가야 할 역경이 많아요. 경위님 목숨이 위태로워질 수도 있고요. 만약 경위님이 떠나기로 선택하신다면, 저는 붙잡지 않을게요.",
-      "vocab": [
+        ],
         [
           "ครองรัก",
           "khroong rák",
@@ -943,20 +1423,15 @@ window.DRAMA_DATA["khom-khlang"] = {
           "헤쳐 나가다"
         ],
         [
-          "อุปสรรค",
-          "ùp-pà-sàk",
-          "역경, 장애물"
-        ],
-        [
           "รั้ง",
           "ráng",
           "붙잡다"
         ]
       ],
-      "note": "[EP.6 약점이 되어 버린 사랑과 쿠분의 기도]"
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
     },
     {
-      "id": "KK_027",
+      "id": "KK_043",
       "p": "03",
       "ep": 6,
       "part": 1,
@@ -968,20 +1443,80 @@ window.DRAMA_DATA["khom-khlang"] = {
       "ko": "저는 이렇게 빌었어요. 저와 매크루 불란이 언제까지나 이렇게 서로의 곁을 지키게 해 달라고요. 어떤 위험이 닥치더라도 우리 두 사람이 갈라지지 않게 해 달라고요. 매크루 불란을 사랑해요... 그 누구보다도요.",
       "vocab": [
         [
-          "ขอพร",
-          "khǒo phoon",
-          "기도하다, 축복을 빌다"
-        ],
-        [
           "พรากออกจากกัน",
           "phrâak òok jàak kan",
           "서로 갈라지다"
+        ],
+        [
+          "มากกว่าใคร",
+          "mâak kwàa khrai",
+          "그 누구보다도"
         ]
       ],
-      "note": "[EP.6 약점이 되어 버린 사랑과 쿠분의 기도]"
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
     },
     {
-      "id": "KK_028",
+      "id": "KK_044",
+      "p": "03",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 3248,
+      "spk": "불란 → 핌",
+      "th": "ฉัน นางสาวจันวรา กริชภิรัตน์ ขอตั้งสัจวาจา ต่อพระพุทธองค์ และสิ่งศักดิ์สิทธิ์ในสากลโลก ว่าจะขอผูกจิตผูกใจ กับพ่อเพียงคนเดียว ไม่ว่าจะมีอุปสรรคอะไรกั้นขวาง ก็จะฝ่าไปด้วยกัน จนกว่าจะสิ้นลมหายใจ",
+      "roman": "chǎn naang-sǎao jan-wá-raa krìt-phí-rát, khǒo tâng sàt-waa-jaa tòo phrá phút-thá-ong láe sìng sàk-sìt nai sǎa-kon-lôok, wâa jà khǒo phùuk jìt phùuk jai kàp phôo phiang khon diao, mâi wâa jà mii ùp-pà-sàk à-rai kân-khwǎang, kô jà fàa pai dûai kan jon-kwàa jà sîn lom-hǎai-jai",
+      "ko": "저 잔와라 끄릿피랏은 부처님과 온 세상의 신령님 앞에서 진실된 서약을 올립니다. 오직 당신 한 사람과만 마음과 영혼을 맺고, 어떤 장애물이 가로막더라도 숨이 멎는 그날까지 함께 헤쳐 나가겠습니다.",
+      "vocab": [
+        [
+          "ตั้งสัจวาจา",
+          "tâng sàt-waa-jaa",
+          "진실된 서약을 세우다"
+        ],
+        [
+          "ผูกจิตผูกใจ",
+          "phùuk jìt phùuk jai",
+          "마음과 영혼을 하나로 맺다"
+        ],
+        [
+          "สากลโลก",
+          "sǎa-kon-lôok",
+          "온 세상"
+        ]
+      ],
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
+    },
+    {
+      "id": "KK_045",
+      "p": "09",
+      "ep": 6,
+      "part": 1,
+      "vid": "local-ep6",
+      "sec": 3287,
+      "spk": "핌 → 불란",
+      "th": "ข้าพเจ้า นางสาวภิชชา ฤาชากุล ขอสาบานต่อสิ่งศักดิ์สิทธิ์ทั้งหลายทั้งปวงว่า ข้าพเจ้าจะอยู่เคียงข้างกับแม่ครูบุหลันตลอดไป ขอให้อุปสรรค หรือว่าอันตรายอะไรก็ตาม อย่าทำให้เราสองคนต้องพรากออกจากกัน",
+      "roman": "khâa-phá-jâo naang-sǎao phít-chaa rue-chaa-kun, khǒo sǎa-baan tòo sìng sàk-sìt tháng-lǎai tháng-puang wâa, khâa-phá-jâo jà yùu khiang-khâang kàp mâe-khruu bù-lǎn tà-lòot pai, khǒo hâi ùp-pà-sàk rǔe wâa an-tà-raai à-rai kô taam, yàa tham hâi rao sǒong khon tông phrâak òok jàak kan",
+      "ko": "저 피차 르아차꾼은 온 세상의 모든 신령님께 맹세합니다. 저는 영원히 매크루 불란의 곁을 지키겠습니다. 어떤 역경이나 위험이 닥치더라도, 부디 우리 두 사람이 갈라지지 않게 해 주소서.",
+      "vocab": [
+        [
+          "ข้าพเจ้า",
+          "khâa-phá-jâo",
+          "소인, 저(엄숙한 서약 시 1인칭)"
+        ],
+        [
+          "สาบาน",
+          "sǎa-baan",
+          "맹세하다"
+        ],
+        [
+          "ทั้งหลายทั้งปวง",
+          "tháng-lǎai tháng-puang",
+          "온갖 모든 것"
+        ]
+      ],
+      "note": "[EP.6 법당 안에서의 사랑 고백과 서약]"
+    },
+    {
+      "id": "KK_046",
       "p": "05",
       "ep": 7,
       "part": 1,
@@ -1011,7 +1546,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.7 흑주술 경고와 걱정]"
     },
     {
-      "id": "KK_029",
+      "id": "KK_047",
       "p": "10",
       "ep": 7,
       "part": 1,
@@ -1041,7 +1576,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.7 퇴마도(มีดหมอ)에 담긴 신뢰와 감사]"
     },
     {
-      "id": "KK_030",
+      "id": "KK_048",
       "p": "11",
       "ep": 7,
       "part": 1,
@@ -1066,7 +1601,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.7 퇴마도(มีดหมอ)에 담긴 신뢰와 감사]"
     },
     {
-      "id": "KK_031",
+      "id": "KK_049",
       "p": "09",
       "ep": 8,
       "part": 1,
@@ -1096,7 +1631,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.8 서약과 앞날에 대한 걱정]"
     },
     {
-      "id": "KK_032",
+      "id": "KK_050",
       "p": "05",
       "ep": 8,
       "part": 1,
@@ -1126,7 +1661,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.8 서약과 앞날에 대한 걱정]"
     },
     {
-      "id": "KK_033",
+      "id": "KK_051",
       "p": "03",
       "ep": 8,
       "part": 1,
@@ -1151,7 +1686,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.8 서약과 앞날에 대한 걱정]"
     },
     {
-      "id": "KK_034",
+      "id": "KK_052",
       "p": "04",
       "ep": 9,
       "part": 1,
@@ -1171,7 +1706,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.9 서약과 인연의 갈림길]"
     },
     {
-      "id": "KK_035",
+      "id": "KK_053",
       "p": "07",
       "ep": 9,
       "part": 1,
@@ -1196,7 +1731,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.9 서약과 인연의 갈림길]"
     },
     {
-      "id": "KK_036",
+      "id": "KK_054",
       "p": "10",
       "ep": 9,
       "part": 1,
@@ -1226,7 +1761,27 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.9 서약과 인연의 갈림길]"
     },
     {
-      "id": "KK_037",
+      "id": "KK_055",
+      "p": "07",
+      "ep": 10,
+      "part": 1,
+      "vid": "local-ep10",
+      "sec": 1302,
+      "spk": "불란 → 핌",
+      "th": "สิ่งนี้ พอจะเป็นคำตอบได้ไหม",
+      "roman": "sìng níi, phoo jà pen kham-tòop dâi mǎi",
+      "ko": "이것으로 대답이 될까요?",
+      "vocab": [
+        [
+          "คำตอบ",
+          "kham-tòop",
+          "대답"
+        ]
+      ],
+      "note": "[EP.10 법당에서의 재회와 해피엔딩]"
+    },
+    {
+      "id": "KK_056",
       "p": "07",
       "ep": 10,
       "part": 1,
@@ -1251,7 +1806,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.10 진심의 사과와 허락]"
     },
     {
-      "id": "KK_038",
+      "id": "KK_057",
       "p": "04",
       "ep": 10,
       "part": 1,
@@ -1276,7 +1831,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.10 법당에서의 재회와 해피엔딩]"
     },
     {
-      "id": "KK_039",
+      "id": "KK_058",
       "p": "08",
       "ep": 10,
       "part": 1,
@@ -1296,27 +1851,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "note": "[EP.10 법당에서의 재회와 해피엔딩]"
     },
     {
-      "id": "KK_040",
-      "p": "07",
-      "ep": 10,
-      "part": 1,
-      "vid": "local-ep10",
-      "sec": 1302,
-      "spk": "불란 → 핌",
-      "th": "สิ่งนี้ พอจะเป็นคำตอบได้ไหม",
-      "roman": "sìng níi, phoo jà pen kham-tòop dâi mǎi",
-      "ko": "이것으로 대답이 될까요?",
-      "vocab": [
-        [
-          "คำตอบ",
-          "kham-tòop",
-          "대답"
-        ]
-      ],
-      "note": "[EP.10 법당에서의 재회와 해피엔딩]"
-    },
-    {
-      "id": "KK_041",
+      "id": "KK_059",
       "p": "08",
       "ep": 10,
       "part": 1,
