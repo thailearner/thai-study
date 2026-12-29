@@ -2366,6 +2366,498 @@
       min-height: 15px;
     }
     .dict-pop-status.is-hidden { display: none; }
+
+    /* ==================== RESTRICTED SECTION (Aged Kinfolk Editorial) ==================== */
+    .drama-book.restricted-spine {
+      background: linear-gradient(90deg, #2E2A25 0%, #443F38 28%, #38332D 84%, #25221E 100%) !important;
+      color: #E7DFD2;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 4px;
+      padding-top: 10px;
+      margin-left: auto;
+      box-shadow:
+        inset 1.5px 0 1px rgba(255, 248, 236, 0.14),
+        inset -1.5px 0 2.5px rgba(10, 8, 6, 0.45),
+        -1px 0 5px rgba(24, 20, 16, 0.24);
+    }
+    .drama-book.restricted-spine::before {
+      top: 6px;
+      background: rgba(231, 223, 210, 0.32);
+    }
+    .drama-book.restricted-spine::after {
+      bottom: 6px;
+      background: rgba(231, 223, 210, 0.20);
+    }
+    .drama-book.restricted-spine .rs-lock-ico {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #E7DFD2;
+      opacity: 0.84;
+      flex-shrink: 0;
+    }
+    .drama-book.restricted-spine .spine-title {
+      color: #EAE2D4;
+      font-style: italic;
+      font-size: 8.4px;
+      letter-spacing: 0.08em;
+      text-shadow: none;
+    }
+
+    /* Restricted Section View (Aged Kinfolk Archive) */
+    #restrictedView {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 250, 240, 0.45) 0%, transparent 62%),
+        radial-gradient(ellipse at 100% 100%, rgba(120, 102, 78, 0.11) 0%, transparent 52%),
+        linear-gradient(180deg, #EFEAE0 0%, #E7E0D3 100%);
+      color: #2A2520;
+      padding-bottom: max(18px, env(safe-area-inset-bottom));
+    }
+    #restrictedView::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.24;
+      background-image:
+        radial-gradient(rgba(74, 68, 60, 0.16) 0.55px, transparent 0.55px),
+        radial-gradient(rgba(255, 255, 255, 0.42) 0.55px, transparent 0.55px);
+      background-size: 16px 16px;
+      background-position: 0 0, 8px 8px;
+      z-index: 0;
+    }
+    #restrictedView::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.20;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.38'/%3E%3C/svg%3E");
+      z-index: 0;
+    }
+    #restrictedView > * {
+      position: relative;
+      z-index: 2;
+    }
+    .rs-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid rgba(45, 39, 32, 0.24);
+    }
+    .rs-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #2A2520;
+      text-align: left;
+    }
+    .rs-brand-en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(20px, 4.8vw, 25px);
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .rs-brand-sep {
+      width: 1px;
+      height: 13px;
+      background: rgba(45, 39, 32, 0.28);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .rs-brand-ko {
+      font-size: 10px;
+      font-weight: 400;
+      color: #6C6358;
+      letter-spacing: 0.16em;
+      white-space: nowrap;
+    }
+    .rs-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .rs-btn {
+      border: 1px solid rgba(45, 39, 32, 0.28);
+      background: rgba(244, 239, 229, 0.56);
+      color: #6C6358;
+      border-radius: 2px;
+      padding: 5px 10px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .rs-btn:hover {
+      background: rgba(250, 246, 238, 0.94);
+      color: #2A2520;
+    }
+    .rs-strip {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 11px 20px;
+      border-bottom: 1px dashed rgba(45, 39, 32, 0.26);
+    }
+    .rs-rule {
+      font-family: 'Noto Sans KR', -apple-system, sans-serif;
+      font-size: 11.5px;
+      letter-spacing: 0.03em;
+      color: #2A2520;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .rs-rule-tag {
+      font-size: 9.5px;
+      letter-spacing: 0.1em;
+      color: #6C6358;
+      border: 1px solid rgba(45, 39, 32, 0.28);
+      padding: 1px 6px;
+      border-radius: 1px;
+    }
+    .rs-strip-right {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: #948B7F;
+    }
+    .rs-stage {
+      flex: 1;
+      padding: 24px 20px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .rs-stage-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .rs-sub-kicker {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 13px;
+      color: #948B7F;
+      letter-spacing: 0.08em;
+    }
+    .rs-count {
+      font-size: 11px;
+      color: #6C6358;
+      letter-spacing: 0.05em;
+    }
+    .rs-stand {
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(45, 38, 30, 0.055) 0%, rgba(45, 38, 30, 0.00) 20%),
+        #DFD8CA;
+      border: 1px solid rgba(45, 39, 32, 0.28);
+      padding: 24px 18px 26px;
+      box-shadow:
+        inset 0 12px 24px rgba(56, 46, 34, 0.06),
+        inset 0 0 0 5px rgba(242, 236, 225, 0.34),
+        0 6px 20px rgba(45, 38, 30, 0.05);
+    }
+    .rs-stand::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        repeating-linear-gradient(90deg, rgba(58, 48, 36, 0.035) 0 1px, transparent 1px 120px),
+        radial-gradient(ellipse at 85% 15%, rgba(130, 108, 78, 0.08), transparent 45%),
+        radial-gradient(ellipse at 12% 88%, rgba(115, 96, 72, 0.07), transparent 40%);
+    }
+    .rs-stand-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+      gap: 20px 16px;
+      align-items: end;
+      padding: 0 4px;
+    }
+    .rs-folio {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      background: #F4EFE5;
+      border: 1px solid rgba(45, 39, 32, 0.22);
+      box-shadow:
+        inset 4px 0 0 rgba(45, 39, 32, 0.06),
+        inset 5px 0 0 rgba(255, 255, 255, 0.45),
+        inset 0 0 26px rgba(130, 108, 76, 0.09),
+        -2px 6px 14px rgba(45, 38, 30, 0.12);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 12px 11px 20px;
+      cursor: pointer;
+      text-align: left;
+      color: #2A2520;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+      overflow: hidden;
+    }
+    .rs-folio:hover {
+      transform: translateY(-7px);
+      box-shadow:
+        inset 4px 0 0 rgba(45, 39, 32, 0.06),
+        inset 5px 0 0 rgba(255, 255, 255, 0.45),
+        inset 0 0 26px rgba(130, 108, 76, 0.09),
+        -3px 12px 22px rgba(45, 38, 30, 0.18);
+    }
+    .rs-folio-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6C6358;
+      padding-bottom: 5px;
+      border-bottom: 1px solid rgba(45, 39, 32, 0.14);
+    }
+    .rs-folio-photo {
+      position: relative;
+      flex: 1;
+      margin: 7px 0 8px;
+      overflow: hidden;
+      border: 1px solid rgba(45, 39, 32, 0.18);
+      background: #D5D6D7;
+    }
+    .rs-folio-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.92) contrast(0.98);
+    }
+    .rs-folio-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(28, 30, 32, 0.68) 100%);
+      pointer-events: none;
+    }
+    .rs-folio-title {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: 7px;
+      z-index: 2;
+      color: #F7F7F6;
+    }
+    .rs-folio-title h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 1.06;
+    }
+    .rs-folio-title .th {
+      font-family: 'Sarabun', sans-serif;
+      font-size: 11px;
+      opacity: 0.86;
+      margin-top: 2px;
+    }
+    .rs-folio-meta {
+      font-size: 10px;
+      color: #6C6358;
+      line-height: 1.42;
+      letter-spacing: 0.02em;
+    }
+    .rs-folio.empty {
+      background: rgba(244, 239, 229, 0.34);
+      border: 1px dashed rgba(68, 58, 46, 0.25);
+      box-shadow: inset 0 2px 8px rgba(45, 38, 30, 0.04);
+      cursor: default;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 12px;
+    }
+    .rs-folio.empty:hover {
+      transform: none;
+      box-shadow: inset 0 2px 8px rgba(45, 38, 30, 0.04);
+    }
+    .rs-folio.empty .no {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 14.5px;
+      letter-spacing: 0.1em;
+      color: #948B7F;
+      margin-bottom: 4px;
+    }
+    .rs-folio.empty span {
+      font-size: 10.5px;
+      color: #948B7F;
+      line-height: 1.45;
+    }
+    .rs-stand-wire {
+      position: relative;
+      z-index: 4;
+      height: 1.5px;
+      margin: -18px 2px 16px;
+      background: linear-gradient(90deg, transparent 0%, rgba(110, 97, 81, 0.48) 6%, rgba(110, 97, 81, 0.48) 94%, transparent 100%);
+      box-shadow: 0 1px 2px rgba(45, 38, 30, 0.14);
+      pointer-events: none;
+    }
+    .rs-stand-ledge {
+      position: relative;
+      z-index: 3;
+      height: 10px;
+      margin: -1px -8px 0;
+      background: linear-gradient(180deg, #F4EFE5 0%, #DFD7C8 70%, #C7BCAE 100%);
+      border-top: 1px solid rgba(255, 255, 255, 0.65);
+      border-bottom: 1px solid rgba(45, 39, 32, 0.22);
+      box-shadow: 0 6px 12px rgba(45, 38, 30, 0.11);
+    }
+    .rs-footer {
+      margin-top: auto;
+      padding: 14px 20px 6px;
+      text-align: center;
+      font-size: 10px;
+      color: #948B7F;
+      letter-spacing: 0.12em;
+    }
+
+    /* PIN Modal (Aged Kinfolk Paper + Shake) */
+    .rs-pin-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(33, 30, 26, 0.48);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .rs-pin-modal {
+      width: 100%;
+      max-width: 316px;
+      background: #F4EFE5;
+      border: 1px solid rgba(45, 39, 32, 0.28);
+      padding: 26px 22px 22px;
+      text-align: center;
+      box-shadow: 0 22px 54px rgba(33, 29, 24, 0.26), inset 0 0 26px rgba(130, 108, 76, 0.08);
+      position: relative;
+      color: #2A2520;
+    }
+    .rs-pin-modal::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(45, 39, 32, 0.09);
+      pointer-events: none;
+    }
+    .rs-pin-modal.shake {
+      animation: rsShake 0.42s cubic-bezier(.36,.07,.19,.97) both;
+    }
+    @keyframes rsShake {
+      10%, 90% { transform: translateX(-3px); }
+      20%, 80% { transform: translateX(5px); }
+      30%, 50%, 70% { transform: translateX(-7px); }
+      40%, 60% { transform: translateX(7px); }
+    }
+    .rs-pin-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #6C6358;
+      margin-bottom: 10px;
+    }
+    .rs-pin-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 23px;
+      font-weight: 500;
+      font-style: italic;
+      letter-spacing: 0.06em;
+      color: #2A2520;
+    }
+    .rs-pin-sub {
+      font-size: 11px;
+      color: #6C6358;
+      margin-top: 5px;
+      letter-spacing: 0.04em;
+    }
+    .rs-pin-dots {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin: 20px 0 8px;
+    }
+    .rs-pin-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid #2A2520;
+      background: transparent;
+      transition: all 0.14s ease;
+    }
+    .rs-pin-dot.filled { background: #2A2520; }
+    .rs-pin-dot.err { border-color: #8C4A42; background: #8C4A42; }
+    .rs-pin-msg {
+      height: 18px;
+      font-size: 11px;
+      color: #8C4A42;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+    .rs-keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      position: relative;
+      z-index: 2;
+    }
+    .rs-key {
+      height: 44px;
+      border-radius: 2px;
+      background: rgba(255, 253, 248, 0.56);
+      border: 1px solid rgba(45, 39, 32, 0.28);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 19px;
+      font-weight: 500;
+      color: #2A2520;
+      cursor: pointer;
+      transition: background 0.12s, border-color 0.12s;
+    }
+    .rs-key:hover { background: rgba(255, 253, 248, 0.96); border-color: rgba(45, 39, 32, 0.45); }
+    .rs-key:active { background: #E4DCD0; }
+    .rs-key.sub {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      color: #6C6358;
+      letter-spacing: 0.05em;
+    }
+    @media (max-width: 480px) {
+      .rs-stand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+      .rs-topbar { padding: 14px 16px 12px; }
+      .rs-strip { padding: 10px 16px; }
+      .rs-stage { padding: 18px 14px 32px; }
+      .rs-stand { padding: 18px 12px 20px; }
+    }
   </style>
 </head>
 <body>
@@ -2448,6 +2940,41 @@
       </div>
 
       <footer class="lib-footer">Library 시청각자료실 | ㅇㅣㄹ ㅇㅕ</footer>
+    </section>
+
+    <!-- ==================== 1B. RESTRICTED SECTION (금서 보관함 · Aged Kinfolk) ==================== -->
+    <section id="restrictedView" class="is-hidden" aria-label="Restricted Section 금서 보관함">
+      <header class="rs-topbar">
+        <button type="button" id="btnRsBrand" class="rs-brand" aria-label="Restricted Section">
+          <span class="rs-brand-en">Restricted Section</span>
+          <span class="rs-brand-sep" aria-hidden="true"></span>
+          <span class="rs-brand-ko">금서 보관함</span>
+        </button>
+        <div class="rs-actions">
+          <button type="button" id="btnRsToLibrary" class="rs-btn">서재로</button>
+          <button type="button" id="btnRsLock" class="rs-btn">잠그기</button>
+        </div>
+      </header>
+
+      <div class="rs-strip">
+        <span class="rs-rule"><span class="rs-rule-tag">이용수칙</span>이 곳에서 본 것을 발설하지 말 것.</span>
+        <span class="rs-strip-right" id="rsArchivalCount">Archival Shelf · 01 — 04</span>
+      </div>
+
+      <div class="rs-stage">
+        <div class="rs-stage-head">
+          <div class="rs-sub-kicker">Quiet Shelf · Unlisted Collection</div>
+          <div class="rs-count" id="rsStatusNote">1 Archived · 3 Vacant</div>
+        </div>
+
+        <div class="rs-stand" aria-label="Restricted Section Display Stand">
+          <div id="rsStandGrid" class="rs-stand-grid"></div>
+          <div class="rs-stand-wire" aria-hidden="true"></div>
+          <div class="rs-stand-ledge" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <footer class="rs-footer">Restricted Section · 금서 보관함 | ㅇㅣㄹ ㅇㅕ</footer>
     </section>
 
     <!-- ==================== 2. 드라마 홈 화면 ==================== -->
@@ -2615,6 +3142,41 @@
     </div>
   </div>
 
+  <!-- Restricted Section 암호 모달 -->
+  <div id="rsPinBackdrop" class="rs-pin-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="rsPinTitle">
+    <div id="rsPinModal" class="rs-pin-modal">
+      <div class="rs-pin-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="11" width="16" height="10" rx="1.5"></rect>
+          <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+        </svg>
+      </div>
+      <div id="rsPinTitle" class="rs-pin-title">Restricted Section</div>
+      <div class="rs-pin-sub">출입 암호 4자리를 입력하세요</div>
+      <div id="rsPinDots" class="rs-pin-dots" aria-hidden="true">
+        <span class="rs-pin-dot"></span>
+        <span class="rs-pin-dot"></span>
+        <span class="rs-pin-dot"></span>
+        <span class="rs-pin-dot"></span>
+      </div>
+      <div id="rsPinMsg" class="rs-pin-msg"></div>
+      <div class="rs-keypad">
+        <button type="button" class="rs-key" data-rsk="1">1</button>
+        <button type="button" class="rs-key" data-rsk="2">2</button>
+        <button type="button" class="rs-key" data-rsk="3">3</button>
+        <button type="button" class="rs-key" data-rsk="4">4</button>
+        <button type="button" class="rs-key" data-rsk="5">5</button>
+        <button type="button" class="rs-key" data-rsk="6">6</button>
+        <button type="button" class="rs-key" data-rsk="7">7</button>
+        <button type="button" class="rs-key" data-rsk="8">8</button>
+        <button type="button" class="rs-key" data-rsk="9">9</button>
+        <button type="button" class="rs-key sub" id="rsKeyClose">닫기</button>
+        <button type="button" class="rs-key" data-rsk="0">0</button>
+        <button type="button" class="rs-key sub" id="rsKeyBack">삭제</button>
+      </div>
+    </div>
+  </div>
+
   <!-- 드라마 카탈로그 (새 드라마 추가 시 이 파일만 수정) -->
   <script src="../data-words.js"></script>
   <script src="./data/catalog.js"></script>
@@ -2622,6 +3184,9 @@
     window.DRAMA_DATA = window.DRAMA_DATA || {};
     const CATALOG = Array.isArray(window.LIBRARY_CATALOG) ? window.LIBRARY_CATALOG : [];
     const CATALOG_MAP = Object.fromEntries(CATALOG.map(d => [d.id, d]));
+    const RESTRICTED_CATALOG = Array.isArray(window.LIBRARY_RESTRICTED_CATALOG) ? window.LIBRARY_RESTRICTED_CATALOG : [];
+    const RESTRICTED_MAP = Object.fromEntries(RESTRICTED_CATALOG.map(d => [d.id, d]));
+    const ALL_CATALOG_MAP = { ...CATALOG_MAP, ...RESTRICTED_MAP };
 
     const STORAGE_KEY = 'thai_library_unified_state_v1';
     const defaultGlobalState = {
@@ -2668,7 +3233,7 @@
     function loadDramaData(dramaId) {
       if (window.DRAMA_DATA[dramaId]) return Promise.resolve(window.DRAMA_DATA[dramaId]);
       if (loadingPromises[dramaId]) return loadingPromises[dramaId];
-      const meta = CATALOG_MAP[dramaId];
+      const meta = ALL_CATALOG_MAP[dramaId];
       if (!meta || !meta.dataFile) return Promise.reject(new Error('Unknown drama: ' + dramaId));
       loadingPromises[dramaId] = new Promise((resolve, reject) => {
         const s = document.createElement('script');
@@ -2774,8 +3339,10 @@
 
     function fmtTime(sec) {
       const s = Math.max(0, Math.floor(sec || 0));
-      const m = Math.floor(s / 60);
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
       const r = s % 60;
+      if (h > 0) return h + ':' + String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
       return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
     }
 
@@ -2879,6 +3446,7 @@
         const shelfDramas = byShelf[sIdx].slice().sort((a, b) => (a.slot || 0) - (b.slot || 0));
         let fixedW = spec.stack ? (spec.stackW + GAP) : 0;
         shelfDramas.forEach(d => { fixedW += (d.spineW || 20) + GAP; });
+        if (sIdx === 3 && RESTRICTED_CATALOG.length > 0) fixedW += 26 + GAP;
 
         // 남은 가로 폭을 얇은 책(5~10px) 권수로 촘촘하게 끝까지 채우기
         const fillers = [];
@@ -2952,6 +3520,31 @@
             bay.appendChild(div);
           }
         });
+
+        if (sIdx === 3 && RESTRICTED_CATALOG.length > 0) {
+          const rsBtn = document.createElement('button');
+          rsBtn.type = 'button';
+          rsBtn.className = 'drama-book restricted-spine';
+          rsBtn.dataset.restrictedGate = '1';
+          rsBtn.style.width = '24px';
+          rsBtn.style.height = '98%';
+          rsBtn.setAttribute('aria-label', 'Restricted Section 금서 보관함 열기');
+          rsBtn.title = 'Restricted Section';
+          rsBtn.innerHTML =
+            '<span class="rs-lock-ico" aria-hidden="true">' +
+              '<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">' +
+                '<rect x="4" y="11" width="16" height="10" rx="1.5"></rect>' +
+                '<path d="M8 11V7a4 4 0 0 1 8 0v4"></path>' +
+              '</svg>' +
+            '</span>' +
+            '<span class="spine-title">Restricted Section</span>';
+          rsBtn.addEventListener('click', e => {
+            e.stopPropagation();
+            clearSelection();
+            openRestrictedGate();
+          });
+          bay.appendChild(rsBtn);
+        }
 
         bookcaseFrame.appendChild(bay);
       });
@@ -3067,7 +3660,7 @@
       }
 
       tryRestoreSavedSrt();
-      if (typeof currentBookData !== 'undefined' && currentBookData && currentBookData.localOnly && !localMp4State.url) {
+      if (currentDrama && currentDrama.localOnly && !localMp4State.url) {
         const ph = $('playerPlaceholder');
         if (ph) {
           ph.style.display = 'flex';
@@ -4338,12 +4931,12 @@
           const box = document.createElement('div');
           box.className = 'ep-video-group';
           const partsHtml = epObj.parts.map(p =>
-            '<div class="part-row' + (currentPlaying.vid === p.vid && !currentPlaying.sceneId ? ' active' : '') + '" data-vid="' + p.vid + '">' +
-              '<button type="button" class="part-play-btn" data-vid="' + p.vid + '" data-ep="' + epObj.ep + '" data-part="' + p.part + '" data-total="' + totalParts + '">' +
-                '<span>파트 ' + p.part + '/' + totalParts + '</span>' +
+            '<div class="part-row' + (currentPlaying.vid === p.vid && !currentPlaying.sceneId && (typeof p.startSec !== 'number' || currentPlaying.sec === p.startSec) ? ' active' : '') + '" data-vid="' + p.vid + '">' +
+              '<button type="button" class="part-play-btn" data-vid="' + p.vid + '" data-ep="' + epObj.ep + '" data-part="' + p.part + '" data-total="' + totalParts + '" data-start="' + (typeof p.startSec === 'number' ? p.startSec : 0) + '">' +
+                '<span>' + (typeof p.startSec === 'number' ? ('EP.' + epObj.ep + ' 본편 (' + fmtTime(p.startSec) + '~)') : ('파트 ' + p.part + '/' + totalParts)) + '</span>' +
                 (p.dur ? '<span class="dur">' + p.dur + '</span>' : '') +
               '</button>' +
-              '<a class="part-ext-link" href="https://www.youtube.com/watch?v=' + p.vid + '" target="_blank" rel="noopener noreferrer">↗</a>' +
+              '<a class="part-ext-link" href="https://www.youtube.com/watch?v=' + p.vid + (typeof p.startSec === 'number' && p.startSec > 0 ? ('&t=' + p.startSec + 's') : '') + '" target="_blank" rel="noopener noreferrer">↗</a>' +
             '</div>'
           ).join('');
           box.innerHTML =
@@ -4355,8 +4948,9 @@
 
           box.querySelectorAll('.part-play-btn').forEach(btn => {
             btn.addEventListener('click', () => {
-              const lbl = (epObj.label || ('EP.' + btn.dataset.ep)) + ' (' + btn.dataset.part + '/' + btn.dataset.total + ') 전체 재생';
-              playVideoAt(btn.dataset.vid, 0, null, lbl);
+              const startAt = Number(btn.dataset.start || 0);
+              const lbl = (epObj.label || ('EP.' + btn.dataset.ep)) + (startAt > 0 ? (' · ' + fmtTime(startAt) + ' 챕터 재생') : (' (' + btn.dataset.part + '/' + btn.dataset.total + ') 전체 재생'));
+              playVideoAt(btn.dataset.vid, startAt, null, lbl);
             });
           });
           frag.appendChild(box);
@@ -4401,20 +4995,41 @@
       drawerOpen = false;
       nav = { ...nav, ...nextNav };
 
-      if (nav.view === 'library') {
+      if (nav.view === 'restricted') {
+        if (!restrictedUnlocked) {
+          applyNav({ view: 'library' });
+          return;
+        }
+        if (wasStudy) { stopVideo(); stopTTS(); }
+        searchInput.value = '';
+        clearHeroCover();
+        applyDramaTheme(null);
+        metaThemeColor.setAttribute('content', '#EFEAE0');
+        document.title = 'Restricted Section · 금서 보관함';
+        libraryView.classList.add('is-hidden');
+        dramaHomeView.classList.add('is-hidden');
+        studyView.classList.add('is-hidden');
+        restrictedView.classList.remove('is-hidden');
+        renderRestrictedStand();
+      } else if (nav.view === 'library') {
         if (wasStudy) { stopVideo(); stopTTS(); }
         searchInput.value = '';
         clearHeroCover();
         applyDramaTheme(null);
         document.title = 'Library · 시청각자료실';
+        restrictedView.classList.add('is-hidden');
         dramaHomeView.classList.add('is-hidden');
         studyView.classList.add('is-hidden');
         libraryView.classList.remove('is-hidden');
         buildBookcase();
         clearSelection();
       } else {
+        if (nav.dramaId && isRestrictedDrama(nav.dramaId) && !restrictedUnlocked) {
+          applyNav({ view: 'library' });
+          return;
+        }
         if (!currentDrama || currentDrama.id !== nav.dramaId) {
-          if (nav.dramaId && CATALOG_MAP[nav.dramaId]) {
+          if (nav.dramaId && ALL_CATALOG_MAP[nav.dramaId]) {
             const loaded = await loadDramaData(nav.dramaId);
             setActiveDrama(loaded);
           } else {
@@ -4422,16 +5037,21 @@
             return;
           }
         }
+        const isRs = isRestrictedDrama(currentDrama.id);
+        $('btnDramaToLibrary').textContent = isRs ? '◂ Restricted' : '◂ Library';
+        $('btnStudyToLibrary').textContent = isRs ? 'Restricted' : 'Library';
         document.title = currentDrama.titleEn + ' ' + currentDrama.titleTh;
         if (nav.view === 'dramaHome') {
           if (wasStudy) { stopVideo(); stopTTS(); }
           searchInput.value = '';
           renderDramaHome();
           libraryView.classList.add('is-hidden');
+          restrictedView.classList.add('is-hidden');
           studyView.classList.add('is-hidden');
           dramaHomeView.classList.remove('is-hidden');
         } else {
           libraryView.classList.add('is-hidden');
+          restrictedView.classList.add('is-hidden');
           dramaHomeView.classList.add('is-hidden');
           studyView.classList.remove('is-hidden');
           renderStudy();
@@ -4551,7 +5171,7 @@
     });
 
     // 드라마 홈 버튼
-    $('btnDramaToLibrary').addEventListener('click', () => navigateTo({ view: 'library' }, true));
+    $('btnDramaToLibrary').addEventListener('click', () => navigateTo({ view: (currentDrama && isRestrictedDrama(currentDrama.id) && restrictedUnlocked) ? 'restricted' : 'library' }, true));
 
     $('btnAllPatterns').addEventListener('click', () => {
       if (!currentDrama) return;
@@ -4580,7 +5200,7 @@
     });
 
     // 학습 화면 상단 버튼 (Library / ◂ 홈 즉시 이동)
-    $('btnStudyToLibrary').addEventListener('click', () => navigateTo({ view: 'library' }, true));
+    $('btnStudyToLibrary').addEventListener('click', () => navigateTo({ view: (currentDrama && isRestrictedDrama(currentDrama.id) && restrictedUnlocked) ? 'restricted' : 'library' }, true));
     $('btnGoDramaHome').addEventListener('click', () => {
       if (!currentDrama) { navigateTo({ view: 'library' }, true); return; }
       navigateTo({ view: 'dramaHome', dramaId: currentDrama.id }, true);
@@ -4649,7 +5269,7 @@
 
     const localMp4State = { active: false, url: null, offsets: {} };
     function getLocalOffsetKey() {
-      return (typeof currentBookId !== 'undefined' && currentBookId ? currentBookId : 'lib') + ':' + (currentPlaying.vid || '0');
+      return (currentDrama && currentDrama.id ? currentDrama.id : 'lib') + ':' + (currentPlaying.vid || '0');
     }
     function getLocalOffset() {
       return Number(localMp4State.offsets[getLocalOffsetKey()] || 0);
@@ -4716,8 +5336,8 @@
         }
       }
       // 2. Fallback to app scene dialogues for current episode
-      if (typeof currentBookData !== 'undefined' && currentBookData && Array.isArray(currentBookData.scenes)) {
-        const epScenes = currentBookData.scenes.filter(s => s.vid === currentPlaying.vid);
+      if (currentDrama && Array.isArray(currentDrama.scenes)) {
+        const epScenes = currentDrama.scenes.filter(s => s.vid === currentPlaying.vid);
         let activeSc = null;
         for (let i = 0; i < epScenes.length; i++) {
           const sc = epScenes[i];
@@ -4789,7 +5409,7 @@
           if (!localMp4State.active) localVideoEl.pause();
         }
         if (currentPlaying.vid) {
-          playVideo(currentPlaying.vid, currentPlaying.sec, currentPlaying.sceneId, nowPlayingText.textContent);
+          playVideoAt(currentPlaying.vid, currentPlaying.sec, currentPlaying.sceneId, nowPlayingText.textContent);
         }
       });
       const chgBtn = $('btnLocalMp4Change');
@@ -4810,7 +5430,7 @@
         if (ph) ph.style.display = 'none';
         updateLocalOffsetUI();
         if (currentPlaying.vid) {
-          playVideo(currentPlaying.vid, currentPlaying.sec, currentPlaying.sceneId, nowPlayingText.textContent);
+          playVideoAt(currentPlaying.vid, currentPlaying.sec, currentPlaying.sceneId, nowPlayingText.textContent);
         }
       });
     }
@@ -4896,6 +5516,147 @@
       globalState.dramas[currentDrama.id] = { learned: [], bookmarks: [], lastSceneId: null };
       saveGlobalState();
       renderStudy();
+    });
+
+
+    // ==================== RESTRICTED SECTION (금서 보관함 · 암호 0206) ====================
+    const RESTRICTED_PASSCODE = '0206';
+    let restrictedUnlocked = false;
+    let rsPinInput = '';
+
+    const restrictedView = $('restrictedView');
+    const rsStandGrid = $('rsStandGrid');
+    const rsStatusNote = $('rsStatusNote');
+    const rsPinBackdrop = $('rsPinBackdrop');
+    const rsPinModal = $('rsPinModal');
+    const rsPinDots = Array.from(document.querySelectorAll('#rsPinDots .rs-pin-dot'));
+    const rsPinMsg = $('rsPinMsg');
+
+    function isRestrictedDrama(dramaId) {
+      return Boolean(dramaId && RESTRICTED_MAP[dramaId]);
+    }
+
+    function renderRestrictedStand() {
+      if (!rsStandGrid) return;
+      const totalSlots = Math.max(4, RESTRICTED_CATALOG.length);
+      const vacant = Math.max(0, totalSlots - RESTRICTED_CATALOG.length);
+      if (rsStatusNote) {
+        rsStatusNote.textContent = RESTRICTED_CATALOG.length + ' Archived · ' + vacant + ' Vacant';
+      }
+      const frag = document.createDocumentFragment();
+      RESTRICTED_CATALOG.forEach((item, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'rs-folio';
+        btn.setAttribute('aria-label', item.titleEn + ' 열기');
+        const noLabel = item.folioNo || ('No. ' + String(idx + 1).padStart(2, '0'));
+        const epBadge = item.epBadge || '';
+        const coverPos = item.coverPos || '50% 25%';
+        const subLine = item.subtitle ? (escHtml(item.subtitle) + '<br/>') : '';
+        btn.innerHTML =
+          '<div class="rs-folio-top"><span>' + escHtml(noLabel) + '</span><span>' + escHtml(epBadge) + '</span></div>' +
+          '<div class="rs-folio-photo">' +
+            '<img src="' + escHtml(item.cover) + '" alt="' + escHtml(item.titleEn) + '" style="object-position:' + escHtml(coverPos) + ';" />' +
+            '<div class="rs-folio-title"><h3>' + escHtml(item.titleEn) + '</h3><div class="th">' + escHtml(item.titleTh) + '</div></div>' +
+          '</div>' +
+          '<div class="rs-folio-meta">' + subLine + (item.totalPatterns || 0) + ' Patterns · ' + (item.totalScenes || 0) + ' Scenes</div>';
+        btn.addEventListener('click', () => openDramaHome(item.id));
+        frag.appendChild(btn);
+      });
+      for (let i = RESTRICTED_CATALOG.length; i < totalSlots; i++) {
+        const empty = document.createElement('div');
+        empty.className = 'rs-folio empty';
+        empty.setAttribute('aria-hidden', 'true');
+        empty.innerHTML =
+          '<div class="no">No. ' + String(i + 1).padStart(2, '0') + '</div>' +
+          '<span>비어 있는 거치대</span>';
+        frag.appendChild(empty);
+      }
+      rsStandGrid.innerHTML = '';
+      rsStandGrid.appendChild(frag);
+    }
+
+    function renderRsDots(isErr) {
+      rsPinDots.forEach((d, i) => {
+        d.classList.toggle('filled', i < rsPinInput.length);
+        d.classList.toggle('err', Boolean(isErr));
+      });
+    }
+
+    function openRestrictedGate() {
+      if (restrictedUnlocked) {
+        navigateTo({ view: 'restricted' }, true);
+        return;
+      }
+      rsPinInput = '';
+      if (rsPinMsg) rsPinMsg.textContent = '';
+      renderRsDots(false);
+      if (rsPinBackdrop) rsPinBackdrop.classList.remove('is-hidden');
+    }
+
+    function closeRestrictedGate() {
+      if (rsPinBackdrop) rsPinBackdrop.classList.add('is-hidden');
+      rsPinInput = '';
+      renderRsDots(false);
+    }
+
+    function pushRsDigit(d) {
+      if (rsPinInput.length >= 4) return;
+      rsPinInput += d;
+      if (rsPinMsg) rsPinMsg.textContent = '';
+      renderRsDots(false);
+      if (rsPinInput.length === 4) {
+        if (rsPinInput === RESTRICTED_PASSCODE) {
+          restrictedUnlocked = true;
+          setTimeout(() => {
+            closeRestrictedGate();
+            navigateTo({ view: 'restricted' }, true);
+          }, 120);
+        } else {
+          renderRsDots(true);
+          if (rsPinMsg) rsPinMsg.textContent = '암호가 일치하지 않습니다.';
+          if (rsPinModal) {
+            rsPinModal.classList.remove('shake');
+            void rsPinModal.offsetWidth;
+            rsPinModal.classList.add('shake');
+          }
+          setTimeout(() => {
+            rsPinInput = '';
+            renderRsDots(false);
+          }, 460);
+        }
+      }
+    }
+
+    document.querySelectorAll('.rs-key[data-rsk]').forEach(btn => {
+      btn.addEventListener('click', () => pushRsDigit(btn.dataset.rsk));
+    });
+    if ($('rsKeyClose')) $('rsKeyClose').addEventListener('click', closeRestrictedGate);
+    if ($('rsKeyBack')) $('rsKeyBack').addEventListener('click', () => {
+      rsPinInput = rsPinInput.slice(0, -1);
+      if (rsPinMsg) rsPinMsg.textContent = '';
+      renderRsDots(false);
+    });
+    if (rsPinBackdrop) {
+      rsPinBackdrop.addEventListener('click', e => {
+        if (e.target === rsPinBackdrop) closeRestrictedGate();
+      });
+    }
+    if ($('btnRsToLibrary')) $('btnRsToLibrary').addEventListener('click', () => navigateTo({ view: 'library' }, true));
+    if ($('btnRsLock')) $('btnRsLock').addEventListener('click', () => {
+      restrictedUnlocked = false;
+      navigateTo({ view: 'library' }, true);
+    });
+    window.addEventListener('keydown', e => {
+      if (!rsPinBackdrop || rsPinBackdrop.classList.contains('is-hidden')) return;
+      if (e.key >= '0' && e.key <= '9') pushRsDigit(e.key);
+      else if (e.key === 'Backspace') {
+        rsPinInput = rsPinInput.slice(0, -1);
+        if (rsPinMsg) rsPinMsg.textContent = '';
+        renderRsDots(false);
+      } else if (e.key === 'Escape') {
+        closeRestrictedGate();
+      }
     });
 
     // 초기화
