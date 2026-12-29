@@ -6683,6 +6683,18 @@ const extraRows=`
 ขี้อวด|키우엇|khîi-ùat|자랑하기 좋아하는, 뽐내는|성격
 เสวยสุข|싸워이쑥|sà-wǒei-sùk|호사를 누리다, 편히 즐기다|표현
 หมาบ้า|마바|mǎa-bâa|미친개|동물
+ดาราศาสตร์|다라쌋|daa-raa-sàat|천문학|학문
+อาถรรพ์|아탄|aa-thǎn|저주, 신비한 힘|표현
+วงโคจร|웡코쩐|wong-khoo-joon|궤도|자연
+เอเลี่ยน|엘리안|ee-lîan|외계인|표현
+สมพงษ์|쏨퐁|sǒm-phong|궁합이 맞다|관계
+ถูกชะตา|툭차따|thùuk chá-taa|첫눈에 호감이 가다, 잘 맞다|감정
+แกนโลก|깬록|kaen lôok|지구 자전축|자연
+ตะกุกตะกัก|따꾹따깍|tà-kùk-tà-kàk|어설프다, 버벅거리다|표현
+เกินต้าน|껀딴|koen tâan|감당 안 되게, 미치도록|구어
+ปีแสง|삐쌩|pii-sǎeng|광년|자연
+ซ้อนท้าย|썬타이|sóon-tháai|(오토바이/자전거) 뒷자리에 타다|교통
+องศา|옹싸|ong-sǎa|도(각도·온도 단위)|자연
 `;
 function parseRows(s){return s.trim().split('\n').filter(Boolean).map(l=>{let [thai,pron,roman,meaning,cat]=l.split('|');return{thai,pron,roman,meaning,cat}})}
 const words=[...parseRows(wordRows),...parseRows(extraRows)].filter((w,i,a)=>a.findIndex(x=>x.thai===w.thai)===i);
