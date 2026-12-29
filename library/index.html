@@ -2365,7 +2365,7 @@
 
       <div class="lib-editorial-strip">
         <span class="strip-left"><a href="../" class="lib-back-study" aria-label="Thai Study로 돌아가기">← Thai Study</a><span class="strip-dot" aria-hidden="true">·</span>Thai Pattern Archive</span>
-        <span class="strip-right" id="libVolumeCount">11 Volumes</span>
+        <span class="strip-right" id="libVolumeCount">12 Volumes</span>
       </div>
 
       <div class="studio-stage" id="studioStage">
@@ -3410,7 +3410,8 @@
       'ดอกรัก', 'ใบปอ', 'คริส', 'วุ้นเส้น', 'หม่อมย่า', 'หม่อมบอส', 'จิม', 'นพ', 'ยูกิ',
       'ปริก', 'ตำหนักบัว', 'ตำหนักสน', 'แครอน', 'ดาวพลูโต', 'พลูโต',
       'พี่กร', 'อลิสา', 'เจ๊เฟิร์น', 'พี่กุ้ง', 'พี่ปิ่น', 'เม้าส์มาร์ท',
-      'แคลร์', 'ป้าพร', 'ดีดี้', 'เบล'
+      'แคลร์', 'ป้าพร', 'ดีดี้', 'เบล',
+      'ซัน', 'เอลิน', 'ลูน่า', 'แอลฟ่า', 'เอิร์ธ', 'ลาเต้', 'เอสตรา'
     ].sort((a, b) => b.length - a.length);
 
     const LEADING_VOWELS = new Set(['เ', 'แ', 'โ', 'ใ', 'ไ']);
@@ -3439,7 +3440,8 @@
           'gap': ['สาม'],
           'rollercoaster': ['แอร์'],
           'pluto': ['ไอ'],
-          'kapook-ciize': ['พิมพ์', 'แตงกวา', 'ซี']
+          'kapook-ciize': ['พิมพ์', 'แตงกวา', 'ซี'],
+          '23point5': ['องศา']
         };
         const extraNm = (typeof currentDrama !== 'undefined' && currentDrama && DRAMA_EXTRA_NAMES[currentDrama.id]) || null;
         const activeNames = extraNm ? PROTECTED_NAMES.concat(extraNm) : PROTECTED_NAMES;
@@ -3448,6 +3450,14 @@
           if (text.startsWith(nm, i)) {
             const j = i + nm.length;
             if (!isGoodThaiBoundary(text, i, j)) continue;
+            // Context-aware check for common-noun character names (e.g., องศา = degree/temperature unit)
+            if (nm === 'องศา') {
+              const prevTrim = text.slice(0, i).trimEnd();
+              const nextTrim = text.slice(j).trimStart();
+              const isUnit = /(?:[0-9๐-๙]|กี่|หลาย|สัก|ประมาณ|เกิน|ถึง|กว่า|ติดลบ|ลบ|ศูนย์|หนึ่ง|สอง|สาม|สี่|ห้า|หก|เจ็ด|แปด|เก้า|สิบ|ร้อย)$/.test(prevTrim) ||
+                             /^(?:เซลเซียส|ฟาเรนไฮต์)/.test(nextTrim);
+              if (isUnit) continue;
+            }
             const sc = nm.length * 3 + 4 + dpScore[j];
             if (sc > bestScore) {
               bestScore = sc;
