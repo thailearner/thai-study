@@ -206,7 +206,7 @@ window.LIBRARY_CATALOG = [
     "spineH": 98,
     "cover": "./covers/khom-khlang.jpg",
     "dataFile": "./data/khom-khlang.js",
-    "totalScenes": 113,
-    "totalPatterns": 51
+    "totalScenes": 41,
+    "totalPatterns": 12
   }
 ];
