@@ -1,20 +1,69 @@
-const CACHE_NAME = 'thai-play-v3-10';
-const CORE_ASSETS = [
+const CACHE_NAME = 'thai-play-v3-11';
+const REQUIRED_ASSETS = [
   './',
   './index.html',
   '../data-words.js',
-  '../data-sentences.js',
+  '../data-sentences.js'
+];
+const OPTIONAL_ASSETS = [
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png'
+  '../icons/favicon-32.png',
+  '../icons/icon-192.png',
+  '../icons/icon-512.png',
+  '../icons/apple-touch-icon.png'
 ];
 
+async function networkFirstWithTimeout(req, fallbackUrl, timeoutMs = 4000) {
+  const netPromise = fetch(req).then((res) => {
+    if (res && res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
+    }
+    return res;
+  });
+
+  const cached = await caches.match(req);
+  if (!cached) {
+    try {
+      return await netPromise;
+    } catch (e) {
+      if (req.mode === 'navigate') {
+        const navFallback = await caches.match(fallbackUrl);
+        if (navFallback) return navFallback;
+      }
+      return Response.error();
+    }
+  }
+
+  let timer;
+  const timeoutPromise = new Promise((resolve) => {
+    timer = setTimeout(() => resolve(null), timeoutMs);
+  });
+
+  try {
+    const winner = await Promise.race([
+      netPromise.catch(() => null),
+      timeoutPromise
+    ]);
+    clearTimeout(timer);
+    if (winner) return winner;
+    netPromise.catch(() => {});
+    return cached;
+  } catch (e) {
+    clearTimeout(timer);
+    return cached;
+  }
+}
+
 self.addEventListener('install', (event) => {
-  self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS)).catch(() => {})
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await cache.addAll(REQUIRED_ASSETS);
+      await Promise.allSettled(
+        OPTIONAL_ASSETS.map((asset) => cache.add(asset).catch(() => {}))
+      );
+      await self.skipWaiting();
+    })
   );
 });
 
@@ -31,27 +80,10 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Never intercept online TTS audio streams
   if (url.hostname.includes('translate.google')) return;
 
   if (url.origin === self.location.origin) {
-    event.respondWith(
-      fetch(req)
-        .then((res) => {
-          if (res && res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
-          }
-          return res;
-        })
-        .catch(() =>
-          caches.match(req).then((cached) => {
-            if (cached) return cached;
-            if (req.mode === 'navigate') return caches.match('./index.html');
-            return Response.error();
-          })
-        )
-    );
+    event.respondWith(networkFirstWithTimeout(req, './index.html', 4000));
     return;
   }
 
