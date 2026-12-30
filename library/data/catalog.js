@@ -12,8 +12,8 @@ window.LIBRARY_CATALOG = [
     "spineH": 96,
     "cover": "./covers/us.jpg",
     "dataFile": "./data/us.js",
-    "totalScenes": 221,
-    "totalPatterns": 40
+    "totalScenes": 275,
+    "totalPatterns": 50
   },
   {
     "id": "girl-rules",
@@ -43,8 +43,8 @@ window.LIBRARY_CATALOG = [
     "spineH": 97,
     "cover": "./covers/whale-store.jpg",
     "dataFile": "./data/whale-store.js",
-    "totalScenes": 287,
-    "totalPatterns": 40
+    "totalScenes": 327,
+    "totalPatterns": 50
   },
   {
     "id": "pluto",
@@ -58,8 +58,8 @@ window.LIBRARY_CATALOG = [
     "spineH": 99,
     "cover": "./covers/pluto.jpg",
     "dataFile": "./data/pluto.js",
-    "totalScenes": 120,
-    "totalPatterns": 40
+    "totalScenes": 204,
+    "totalPatterns": 50
   },
   {
     "id": "kapook-ciize",
