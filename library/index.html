@@ -2882,6 +2882,56 @@
       opacity: 1;
       transform: translateX(-50%) translateY(0);
     }
+  
+    /* === Multi-Speaker Turn Formatting (th / roman / ko synced) === */
+    .dlg-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+    .dlg-line + .dlg-line {
+      margin-top: 5px;
+    }
+    .sent-roman .dlg-line + .dlg-line,
+    .sent-ko .dlg-line + .dlg-line {
+      margin-top: 4px;
+    }
+    .dlg-spk {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: var(--accent-deep);
+      background: var(--accent-tint);
+      border: 1px solid var(--border);
+      border-radius: 3px;
+      padding: 1px 6px;
+      flex-shrink: 0;
+      margin-top: 3px;
+      letter-spacing: -0.01em;
+    }
+    .sent-roman .dlg-spk,
+    .sent-ko .dlg-spk {
+      font-size: 10px;
+      padding: 0 5px;
+      margin-top: 2px;
+    }
+    .dlg-txt {
+      flex: 1;
+      min-width: 0;
+    }
+    .is-dark-theme .dlg-spk {
+      color: var(--accent-light);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--border-strong);
+    }
+    .is-dark-theme .pat-chip.active .num {
+      color: var(--accent-pale);
+    }
+    .is-dark-theme .tts-btn.speaking {
+      color: #FDF9F0;
+    }
+
   </style>
 </head>
 <body>
@@ -3861,7 +3911,8 @@
       stopVideo();
       stopTTS();
 
-      const utter = new SpeechSynthesisUtterance(text);
+      const cleanTts = String(text || '').replace(/\s*\/\s*/g, ', ').replace(/\n+/g, ', ');
+      const utter = new SpeechSynthesisUtterance(cleanTts);
       utter.lang = 'th-TH';
       utter.rate = 0.9;
       utter.pitch = 1.0;
@@ -4300,6 +4351,57 @@
       return out;
     }
 
+
+    function parseDialogueTurns(scene) {
+      const thRaw = String(scene.th || '');
+      const romRaw = String(scene.roman || '');
+      const koRaw = String(scene.ko || '');
+      const spkRaw = String(scene.spk || '');
+
+      // Case 1: Newline-delimited multi-line dialogue (e.g. Khom Khlang, Affair, My Safe Zone)
+      if (thRaw.includes('\n') && koRaw.includes('\n')) {
+        const thL = thRaw.split('\n').map(x => x.trim()).filter(Boolean);
+        const romL = romRaw.split('\n').map(x => x.trim()).filter(Boolean);
+        const koL = koRaw.split('\n').map(x => x.trim()).filter(Boolean);
+        if (thL.length >= 2 && thL.length === koL.length) {
+          const spkPair = spkRaw.split(/\s*[↔→]\s*/).map(x => x.trim()).filter(Boolean);
+          return thL.map((t, i) => {
+            const m = koL[i].match(/^([^:]{1,14})\s*:\s*(.*)$/);
+            const spk = m ? m[1].trim() : (spkPair.length >= 2 ? spkPair[i % 2] : '');
+            const koTxt = m ? m[2].trim() : koL[i];
+            return { spk, th: t, roman: romL[i] || '', ko: koTxt };
+          });
+        }
+      }
+
+      // Case 2: Slash-delimited multi-speaker dialogue (" / ")
+      if (thRaw.includes(' / ') && koRaw.includes(' / ')) {
+        const thL = thRaw.split(' / ').map(x => x.trim()).filter(Boolean);
+        const romL = romRaw.split(' / ').map(x => x.trim()).filter(Boolean);
+        const koL = koRaw.split(' / ').map(x => x.trim()).filter(Boolean);
+        if (thL.length >= 2 && thL.length === koL.length) {
+          const spkPair = spkRaw.split(/\s*[↔→]\s*/).map(x => x.trim()).filter(Boolean);
+          return thL.map((t, i) => {
+            const m = koL[i].match(/^([^:]{1,14})\s*:\s*(.*)$/);
+            const spk = m ? m[1].trim() : (spkPair.length >= 2 ? spkPair[i % 2] : '');
+            const koTxt = m ? m[2].trim() : koL[i];
+            return { spk, th: t, roman: romL[i] || '', ko: koTxt };
+          });
+        }
+      }
+      return null;
+    }
+
+    function renderDialogueField(turns, field, patTh) {
+      return turns.map(t => {
+        const badge = t.spk ? '<span class="dlg-spk">' + escHtml(t.spk) + '</span>' : '';
+        const body = field === 'th'
+          ? highlightPatternInThai(t.th, patTh)
+          : escHtml(t[field]);
+        return '<div class="dlg-line">' + badge + '<span class="dlg-txt">' + body + '</span></div>';
+      }).join('');
+    }
+
     function highlightPatternInThai(sentenceTh, patternTh) {
       const cleanPat = String(patternTh || '').replace(/\([^)]*\)/g, '');
       const rawPatTokens = cleanPat.match(/[\u0E00-\u0E7F]{2,}/g) || [];
@@ -4534,9 +4636,15 @@
           '</div>' +
         '</div>' +
         '<button type="button" class="sentence-box" aria-label="이 장면 재생">' +
-          '<div class="sent-th">' + highlightPatternInThai(s.th, pat ? pat.th : '') + '</div>' +
-          '<div class="sent-roman' + (pr.hideRoman ? ' masked-text' : '') + '">' + escHtml(s.roman) + '</div>' +
-          '<div class="sent-ko' + (pr.hideKo ? ' masked-text' : '') + '">' + escHtml(s.ko) + '</div>' +
+          (function(){ const _t = parseDialogueTurns(s); const _p = pat ? pat.th : ''; return _t ? (
+            '<div class="sent-th">' + renderDialogueField(_t, 'th', _p) + '</div>' +
+            '<div class="sent-roman' + (pr.hideRoman ? ' masked-text' : '') + '">' + renderDialogueField(_t, 'roman', _p) + '</div>' +
+            '<div class="sent-ko' + (pr.hideKo ? ' masked-text' : '') + '">' + renderDialogueField(_t, 'ko', _p) + '</div>'
+          ) : (
+            '<div class="sent-th">' + highlightPatternInThai(s.th, _p) + '</div>' +
+            '<div class="sent-roman' + (pr.hideRoman ? ' masked-text' : '') + '">' + escHtml(s.roman) + '</div>' +
+            '<div class="sent-ko' + (pr.hideKo ? ' masked-text' : '') + '">' + escHtml(s.ko) + '</div>'
+          ); })() +
         '</button>' +
         '<div class="card-footer">' +
           '<button type="button" class="tts-btn' + (isSpeaking ? ' speaking' : '') + '" data-scene-id="' + s.id + '">' +
