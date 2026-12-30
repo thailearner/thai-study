@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thai-play-v3-9';
+const CACHE_NAME = 'thai-play-v3-10';
 const CORE_ASSETS = [
   './',
   './index.html',

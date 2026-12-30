@@ -1261,7 +1261,10 @@ function updateTtsBtn(){
 function toggleTtsMode(){
   _ttsMode = _ttsMode === 'online' ? 'device' : 'online';
   localStorage.setItem('thaiPlayTtsMode', _ttsMode);
-  
+  updateTtsBtn();
+  showToast(_ttsMode === 'online' ? '온라인 태국어 음성 우선 모드로 바꿨어요.' : '기기 내장 TTS 모드로 바꿨어요.');
+}
+
 // ===== DARK MODE AUTO-SYNC (shared with Thai Study) =====
 function applyPlayTheme(){
   const dark = localStorage.getItem('thaiStudyTheme') === 'dark';
@@ -1343,11 +1346,6 @@ function syncDynamicUi(){
   }
 }
 applyPlayTheme();
-syncDynamicUi();
-
-updateTtsBtn();
-  showToast(_ttsMode === 'online' ? '온라인 태국어 음성 우선 모드로 바꿨어요.' : '기기 내장 TTS 모드로 바꿨어요.');
-}
 function _loadThVoice(){
   if (!('speechSynthesis' in window)) return null;
   let vs = [];
@@ -2635,6 +2633,7 @@ window.addEventListener('popstate', e => {
   } finally { _navLock = false; }
 });
 
+syncDynamicUi();
 updateTtsBtn();
 updateSfxBtn();
 _syncInstallUi();
