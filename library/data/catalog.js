@@ -92,7 +92,7 @@ window.LIBRARY_CATALOG = [
     "cover": "./covers/enemies-with-benefits.jpg",
     "dataFile": "./data/enemies-with-benefits.js",
     "totalScenes": 117,
-    "totalPatterns": 40
+    "totalPatterns": 39
   },
   {
     "id": "loyal-pin",
