@@ -9,8 +9,8 @@
   <meta name="apple-mobile-web-app-title" content="Library" />
   <title>Library · 시청각자료실</title>
   <link rel="manifest" href="./manifest.webmanifest" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -2858,6 +2858,30 @@
       .rs-stage { padding: 18px 14px 32px; }
       .rs-stand { padding: 18px 12px 20px; }
     }
+  
+    .lib-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(16px);
+      background: #272522;
+      color: #FAF8F4;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.24);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 9999;
+      max-width: 88vw;
+      text-align: center;
+    }
+    .lib-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
   </style>
 </head>
 <body>
@@ -3214,8 +3238,31 @@
     }
 
     let globalState = loadGlobalState();
+    let _libToastTimer = null;
+    function showLibToast(msg, ms = 3600) {
+      let el = document.getElementById('libToast');
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'libToast';
+        el.className = 'lib-toast';
+        document.body.appendChild(el);
+      }
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(_libToastTimer);
+      _libToastTimer = setTimeout(() => el.classList.remove('show'), ms);
+    }
+    function safeLibSet(key, val) {
+      try {
+        localStorage.setItem(key, val);
+        return true;
+      } catch (e) {
+        showLibToast('저장 공간이 부족해 기록을 저장하지 못했어요.');
+        return false;
+      }
+    }
     function saveGlobalState() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(globalState)); } catch (e) {}
+      safeLibSet(STORAGE_KEY, JSON.stringify(globalState));
     }
 
     function getDramaState(dramaId) {
@@ -3235,17 +3282,41 @@
       if (loadingPromises[dramaId]) return loadingPromises[dramaId];
       const meta = ALL_CATALOG_MAP[dramaId];
       if (!meta || !meta.dataFile) return Promise.reject(new Error('Unknown drama: ' + dramaId));
-      loadingPromises[dramaId] = new Promise((resolve, reject) => {
+      const p = new Promise((resolve, reject) => {
         const s = document.createElement('script');
+        let settled = false;
+        const timer = setTimeout(() => {
+          if (settled) return;
+          settled = true;
+          s.remove();
+          delete loadingPromises[dramaId];
+          reject(new Error('Timeout loading ' + meta.dataFile));
+        }, 15000);
         s.src = meta.dataFile;
         s.onload = () => {
-          if (window.DRAMA_DATA[dramaId]) resolve(window.DRAMA_DATA[dramaId]);
-          else reject(new Error('Drama data missing after load: ' + dramaId));
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          if (window.DRAMA_DATA[dramaId]) {
+            resolve(window.DRAMA_DATA[dramaId]);
+          } else {
+            s.remove();
+            delete loadingPromises[dramaId];
+            reject(new Error('Drama data missing after load: ' + dramaId));
+          }
         };
-        s.onerror = () => reject(new Error('Failed to load ' + meta.dataFile));
+        s.onerror = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          s.remove();
+          delete loadingPromises[dramaId];
+          reject(new Error('Failed to load ' + meta.dataFile));
+        };
         document.head.appendChild(s);
       });
-      return loadingPromises[dramaId];
+      loadingPromises[dramaId] = p;
+      return p;
     }
 
     // 현재 로드된 드라마 런타임 컨텍스트
@@ -4398,12 +4469,12 @@
           const exists = arr.some(x => x && x.thai === activeWord);
           if (exists) {
             arr = arr.filter(x => !(x && x.thai === activeWord));
-            try { localStorage.setItem(TS_MY_WORDS_KEY, JSON.stringify(arr)); } catch (e) {}
+            safeLibSet(TS_MY_WORDS_KEY, JSON.stringify(arr));
             syncSaveBtn();
             showPopStatus('Thai Study 내 단어장에서 제거했어요.');
           } else {
             arr.push({ thai: activeWord, pron: pron || '', roman: roman || '', meaning: meaning || '', cat: cat || '드라마·구어' });
-            try { localStorage.setItem(TS_MY_WORDS_KEY, JSON.stringify(arr)); } catch (e) {}
+            safeLibSet(TS_MY_WORDS_KEY, JSON.stringify(arr));
             syncSaveBtn();
             showPopStatus('Thai Study 내 단어장에 저장했어요.');
           }
@@ -5008,7 +5079,9 @@
         setActiveDrama(drama);
         navigateTo({ view: 'dramaHome', dramaId: drama.id, ep: 1, patternId: 'ALL', pairId: 'ALL', workId: 'ALL' }, true);
       } catch (e) {
-        alert('드라마 데이터를 불러오지 못했습니다. 네트워크를 확인해 주세요.');
+        if (confirm('드라마 데이터를 불러오지 못했습니다. 네트워크 상태를 확인한 뒤 다시 시도할까요?')) {
+          openDramaHome(dramaId);
+        }
       }
     }
 
@@ -5398,7 +5471,7 @@
         reader.onload = () => {
           const txt = String(reader.result || '');
           loadedSrtCues = parseSrtText(txt);
-          try { localStorage.setItem(getSrtStorageKey(), txt); } catch (err) {}
+          safeLibSet(getSrtStorageKey(), txt);
           srtBtn.textContent = '자막(' + loadedSrtCues.length + ')';
           renderLocalSubtitle();
         };
@@ -6030,6 +6103,8 @@
         input.focus();
       });
     })();
+
+    if (navigator.storage && navigator.storage.persist) { navigator.storage.persist().catch(() => {}); }
   </script>
 </body>
 </html>

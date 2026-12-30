@@ -1,9 +1,11 @@
-const CACHE_NAME = 'library-thai-pwa-v46';
-const PRECACHE_ASSETS = [
+const CACHE_NAME = 'library-thai-pwa-v47';
+const REQUIRED_ASSETS = [
   './index.html',
   './manifest.webmanifest',
   './data/catalog.js',
-  '../data-words.js',
+  '../data-words.js'
+];
+const OPTIONAL_ASSETS = [
   './data/loyal-pin.js',
   './data/whale-store.js',
   './data/pluto.js',
@@ -34,10 +36,10 @@ const PRECACHE_ASSETS = [
   './covers/khom-khlang.jpg',
   './covers/affair.jpg',
   './covers/my-safe-zone.jpg',
-  './icons/icon-512.png',
-  './icons/icon-192.png',
-  './icons/apple-touch-icon.png',
-  './icons/favicon-32.png'
+  '../icons/icon-512.png',
+  '../icons/icon-192.png',
+  '../icons/apple-touch-icon.png',
+  '../icons/favicon-32.png'
 ];
 
 // 리다이렉트 응답(res.redirected)으로 인한 모바일 PWA 접속 불가 방지
@@ -83,8 +85,19 @@ function offlineFallbackHtml() {
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
+    // 1) 필수 앱 셸: 하나라도 실패하면 설치를 중단하여 이전 정상 캐시를 보존
+    for (const url of REQUIRED_ASSETS) {
+      const res = await fetch(new Request(url, { cache: 'reload' }));
+      if (!res || !res.ok) {
+        await caches.delete(CACHE_NAME).catch(() => {});
+        throw new Error('Required asset failed: ' + url);
+      }
+      const safeRes = await cleanResponse(res);
+      await cache.put(url, safeRes);
+    }
+    // 2) 선택 자산(작품 데이터·표지·아이콘): 개별 캐싱(일부 실패해도 앱 셸 설치 유지)
     await Promise.allSettled(
-      PRECACHE_ASSETS.map(async url => {
+      OPTIONAL_ASSETS.map(async url => {
         const res = await fetch(new Request(url, { cache: 'reload' }));
         if (res && res.ok) {
           const safeRes = await cleanResponse(res);
@@ -142,7 +155,6 @@ self.addEventListener('fetch', event => {
   }
 
   // 2) 커버 이미지 & 드라마 데이터: 네트워크 우선(3.5초 타임아웃) -> 캐시 폴백
-  //    (같은 파일명으로 커버를 교체해도 예전 캐시에 묶이지 않고 바로 최신 이미지 반영)
   if (/\/(covers|data)\//.test(url.pathname) || url.pathname.endsWith('/data-words.js')) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);

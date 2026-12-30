@@ -2,7 +2,7 @@
   "id": "./index.html",
   "name": "Library · 시청각자료실",
   "short_name": "Library",
-  "description": "태국 드라마 10편 패턴 학습 통합 PWA 아카이브 (Thai Study 연동)",
+  "description": "태국 드라마 14편 패턴 학습 통합 PWA 아카이브 (Thai Study 연동)",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -11,13 +11,13 @@
   "theme_color": "#F2EFE9",
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "../icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "../icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
