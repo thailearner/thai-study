@@ -380,39 +380,41 @@
       margin-bottom: 0;
     }
 
-    /* 미세한 린넨·종이 무채색 책등 */
+    /* 미세한 린넨·종이 무채색 매트 책등 (Kinfolk Matte) */
     .spine {
       position: relative;
       flex-shrink: 0;
-      border-radius: 0.8px 0.8px 0 0;
-      box-shadow:
-        inset 1px 0 0 rgba(255, 255, 255, 0.42),
-        inset -1px 0 1.5px rgba(24, 21, 18, 0.16),
-        1px 0 1.5px rgba(24, 21, 18, 0.06);
+      border-radius: 0.6px 0.6px 0 0;
+      border-left: 0.5px solid rgba(33, 31, 28, 0.10);
+      border-right: 0.5px solid rgba(33, 31, 28, 0.14);
+      border-top: 0.5px solid rgba(255, 255, 255, 0.20);
+      box-shadow: none;
     }
 
     .spine::before {
       content: "";
       position: absolute;
-      left: 20%; right: 20%;
-      top: 13%;
-      height: 1px;
-      background: rgba(255, 255, 255, 0.28);
+      left: 16%; right: 16%;
+      top: 10px;
+      height: 2.5px;
+      border-top: 0.7px solid rgba(33, 31, 28, 0.15);
+      border-bottom: 0.7px solid rgba(33, 31, 28, 0.15);
     }
 
     .spine::after {
       content: "";
       position: absolute;
-      left: 22%; right: 22%;
-      bottom: 12%;
-      height: 1px;
-      background: rgba(33, 31, 28, 0.11);
+      left: 16%; right: 16%;
+      bottom: 9px;
+      height: 2.5px;
+      border-top: 0.7px solid rgba(33, 31, 28, 0.13);
+      border-bottom: 0.7px solid rgba(33, 31, 28, 0.13);
     }
 
     .spine.lean-r { transform: rotate(-3.2deg); transform-origin: bottom right; margin-left: 2px; }
     .spine.lean-l { transform: rotate(2.8deg); transform-origin: bottom left; margin-right: 2px; }
 
-    /* 미니멀 수평 도록 더미 */
+    /* 미니멀 수평 도록 더미 (매트 텍스처) */
     .book-stack {
       display: flex;
       flex-direction: column;
@@ -423,59 +425,74 @@
     }
 
     .stack-item {
-      border-radius: 0.6px;
-      box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.6),
-        inset 0 -1px 1px rgba(33, 31, 28, 0.14);
+      border-radius: 0.5px;
+      border: 0.5px solid rgba(33, 31, 28, 0.14);
+      box-shadow: none;
     }
 
-    /* 클릭 가능한 드라마 포인트 양장본 */
+    /* 클릭 가능한 드라마 포인트 양장본 (매트 클래식: 선·선·작은 점) */
     .drama-book {
       position: relative;
       flex-shrink: 0;
-      border: none;
+      border: 0.6px solid rgba(25, 22, 18, 0.22);
+      border-bottom: none;
       border-radius: 1px 1px 0 0;
       cursor: pointer;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
-      padding: 0;
+      justify-content: space-between;
+      padding: 5px 0;
       z-index: 4;
       box-shadow:
-        inset 2px 0 1.5px rgba(255, 255, 255, 0.28),
-        inset -1.5px 0 2.5px rgba(15, 12, 10, 0.34),
-        1px 0 4px rgba(20, 18, 15, 0.18);
-      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, filter 0.2s ease;
+        inset 1px 0 0 rgba(255, 255, 255, 0.10),
+        inset -1px 0 0 rgba(0, 0, 0, 0.14);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
     }
 
-    .drama-book::before {
-      content: "";
-      position: absolute;
-      top: 9px; left: 3px; right: 3px;
-      height: 0.8px;
-      background: rgba(253, 249, 241, 0.52);
-    }
-
+    .drama-book::before,
     .drama-book::after {
-      content: "";
-      position: absolute;
-      bottom: 9px; left: 3px; right: 3px;
-      height: 0.8px;
-      background: rgba(253, 249, 241, 0.52);
+      content: none;
+    }
+
+    .spine-orn {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.2px;
+      pointer-events: none;
+      flex-shrink: 0;
+    }
+
+    .spine-orn-lines {
+      width: 72%;
+      height: 3.5px;
+      border-top: 0.9px solid var(--spine-orn, rgba(250, 246, 238, 0.48));
+      border-bottom: 0.9px solid var(--spine-orn, rgba(250, 246, 238, 0.48));
+      display: block;
+    }
+
+    .spine-orn-dot {
+      width: 2.4px;
+      height: 2.4px;
+      border-radius: 50%;
+      background: var(--spine-orn, rgba(250, 246, 238, 0.56));
+      display: block;
     }
 
     .drama-book:hover {
       transform: translateY(-4px);
-      filter: brightness(1.04);
+      filter: brightness(1.03);
     }
 
     .drama-book.is-active {
-      transform: translateY(-9px) scale(1.05);
+      transform: translateY(-9px) scale(1.04);
       z-index: 12;
       box-shadow:
-        inset 2px 0 2px rgba(255, 255, 255, 0.42),
-        inset -2px 0 3px rgba(15, 12, 10, 0.32),
-        0 10px 20px rgba(25, 21, 16, 0.28);
+        inset 1px 0 0 rgba(255, 255, 255, 0.18),
+        inset -1px 0 0 rgba(0, 0, 0, 0.18),
+        0 8px 16px rgba(25, 21, 16, 0.22);
     }
 
     .spine-title {
@@ -485,12 +502,12 @@
       font-style: italic;
       font-weight: 600;
       font-size: 9px;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       color: rgba(253, 249, 241, 0.94);
       white-space: nowrap;
       overflow: hidden;
-      max-height: 74%;
-      text-shadow: 0 1px 1px rgba(0, 0, 0, 0.22);
+      max-height: 66%;
+      text-shadow: none;
       pointer-events: none;
     }
 
@@ -1842,25 +1859,28 @@
       min-width: 0;
     }
 
-    /* 다크 테마 전용 고대비 보정 (기존 밝은 4개 드라마에는 영향 없음) */
-    .is-dark-theme .hero-img {
+    /* 다크 테마 전용 고대비 보정 (작품별 CSS 변수 기반 — 밝은 드라마 영향 없음) */
+    .is-dark-theme[data-drama-id="girl-rules"] .hero-img {
       filter: sepia(0.28) hue-rotate(-24deg) saturate(1.35) contrast(1.04) brightness(0.86);
+    }
+    .is-dark-theme .hero-img {
+      filter: saturate(0.96) contrast(1.02) brightness(0.92);
     }
     .is-dark-theme .btn-lib-float,
     .is-dark-theme .progress-pill {
-      background: rgba(26, 12, 15, 0.80);
-      color: #FFF6F7;
-      border-color: rgba(244, 186, 195, 0.52);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      color: var(--ink);
+      border-color: var(--border-strong);
     }
     .is-dark-theme .progress-pill::before {
-      background: #E87A8B;
+      background: var(--accent-light);
     }
     .is-dark-theme .title-en {
-      color: #FFE4E8;
+      color: var(--accent-pale);
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
     }
     .is-dark-theme .title-th {
-      color: #F7CFD5;
+      color: var(--accent-light);
     }
     .is-dark-theme .btn-secondary,
     .is-dark-theme .btn-home,
@@ -1875,40 +1895,40 @@
     .is-dark-theme .ep-video-title,
     .is-dark-theme .exp-block-label,
     .is-dark-theme .pair-row-right {
-      color: #F7CFD5;
+      color: var(--accent-pale);
     }
     .is-dark-theme .sent-roman,
     .is-dark-theme .pattern-banner-roman,
     .is-dark-theme .vocab-chip .rm,
     .is-dark-theme .pat-chip .num,
     .is-dark-theme .pair-th-sub {
-      color: #E8A6B1;
+      color: var(--accent-light);
     }
     .is-dark-theme .tag-ep {
-      color: #FFE4E8;
-      background: rgba(185, 59, 77, 0.28);
-      border-color: rgba(244, 186, 195, 0.35);
+      color: var(--accent-pale);
+      background: var(--accent-tint);
+      border-color: var(--border-strong);
     }
     .is-dark-theme .tag-spk {
-      color: #F7CFD5;
+      color: var(--accent-pale);
       background: rgba(255, 255, 255, 0.08);
     }
     .is-dark-theme .tag-spk.alt {
-      color: #E3C8CD;
+      color: var(--ink-muted);
       background: rgba(255, 255, 255, 0.05);
     }
     .is-dark-theme .ctrl-btn.active {
-      color: #FFE4E8;
-      border-color: #F4BAC3;
-      background: rgba(185, 59, 77, 0.32);
+      color: var(--accent-pale);
+      border-color: var(--accent-light);
+      background: var(--accent-tint);
     }
     .is-dark-theme .scene-card.is-learned {
-      background: #222620;
-      border-color: rgba(156, 224, 178, 0.42);
+      background: color-mix(in srgb, var(--surface) 86%, var(--ok) 14%);
+      border-color: color-mix(in srgb, var(--ok) 45%, transparent);
     }
     .is-dark-theme .btn-reset {
-      color: #F7CFD5;
-      border-color: rgba(244, 186, 195, 0.45);
+      color: var(--accent-pale);
+      border-color: var(--border-strong);
     }
     .is-dark-theme .ep-dot {
       background: rgba(255, 255, 255, 0.24);
@@ -2369,17 +2389,18 @@
 
     /* ==================== RESTRICTED SECTION (Aged Kinfolk Editorial) ==================== */
     .drama-book.restricted-spine {
-      background: linear-gradient(90deg, #2E2A25 0%, #443F38 28%, #38332D 84%, #25221E 100%) !important;
+      background: #36312C !important;
       color: #E7DFD2;
       flex-direction: column;
       justify-content: flex-start;
       gap: 4px;
-      padding-top: 10px;
+      padding-top: 8px;
       margin-left: auto;
+      border: 0.6px solid rgba(15, 13, 11, 0.36);
+      border-bottom: none;
       box-shadow:
-        inset 1.5px 0 1px rgba(255, 248, 236, 0.14),
-        inset -1.5px 0 2.5px rgba(10, 8, 6, 0.45),
-        -1px 0 5px rgba(24, 20, 16, 0.24);
+        inset 1px 0 0 rgba(255, 248, 236, 0.08),
+        inset -1px 0 0 rgba(0, 0, 0, 0.20);
     }
     .drama-book.restricted-spine::before {
       top: 6px;
@@ -3484,6 +3505,7 @@
          '--btn-grad','--banner-grad','--ink','--ink-muted','--ink-soft',
          '--ok','--ok-soft','--star'].forEach(k => root.removeProperty(k));
         document.documentElement.classList.remove('is-dark-theme', 'is-light-accent');
+        delete document.documentElement.dataset.dramaId;
         metaThemeColor.setAttribute('content', '#F2EFE9');
         return;
       }
@@ -3508,6 +3530,7 @@
       root.setProperty('--star', t.star);
       document.documentElement.classList.toggle('is-dark-theme', Boolean(t.isDark));
       document.documentElement.classList.toggle('is-light-accent', Boolean(t.isLightAccent));
+      document.documentElement.dataset.dramaId = drama.id || '';
       metaThemeColor.setAttribute('content', t.bg);
     }
 
@@ -3612,9 +3635,9 @@
         } else if (spec.stack && spec.stackPos === 'mid-left') {
           const dIdxs = [];
           seq.forEach((it, idx) => { if (it.drama) dIdxs.push(idx); });
-          const insertAt = dIdxs.length >= 2
-            ? Math.floor((dIdxs[0] + dIdxs[1] + 1) / 2)
-            : Math.max(1, Math.round(seq.length * 0.30));
+          const insertAt = dIdxs.length >= 3
+            ? Math.floor((dIdxs[1] + dIdxs[2] + 1) / 2)
+            : (dIdxs.length >= 2 ? Math.floor((dIdxs[0] + dIdxs[1] + 1) / 2) : Math.max(1, Math.round(seq.length * 0.30)));
           seq.splice(insertAt, 0, { stack: spec.stack });
         } else if (spec.stack && spec.stackPos === 'end') {
           const insertAt = Math.max(0, seq.length - 3);
@@ -3630,10 +3653,17 @@
             btn.dataset.id = d.id;
             btn.style.width = (d.spineW || 20) + 'px';
             btn.style.height = (d.spineH || 95) + '%';
-            btn.style.background = d.spineBg || d.spineColor || '#8A7763';
+            btn.style.background = (d.id === '23point5')
+              ? 'linear-gradient(180deg, #EBCFD5 0%, #EBCFD5 48%, #CBDDCB 52%, #CBDDCB 100%)'
+              : (d.spineColor || '#8A7763');
+            const isLightSpine = Boolean(d.spineTextColor && !/^#[fFeEdDcC]/.test(d.spineTextColor.trim()));
+            btn.style.setProperty('--spine-orn', isLightSpine ? 'rgba(30, 28, 25, 0.34)' : 'rgba(250, 246, 238, 0.48)');
             btn.setAttribute('aria-label', d.titleEn + ' 책 선택');
             const titleStyle = d.spineTextColor ? ' style="color:' + escHtml(d.spineTextColor) + ';text-shadow:none;"' : '';
-            btn.innerHTML = '<span class="spine-title"' + titleStyle + '>' + escHtml(d.spineTitle || d.titleEn) + '</span>';
+            btn.innerHTML =
+              '<span class="spine-orn top" aria-hidden="true"><span class="spine-orn-lines"></span><span class="spine-orn-dot"></span></span>' +
+              '<span class="spine-title"' + titleStyle + '>' + escHtml(d.spineTitle || d.titleEn) + '</span>' +
+              '<span class="spine-orn bot" aria-hidden="true"><span class="spine-orn-dot"></span><span class="spine-orn-lines"></span></span>';
             btn.addEventListener('click', e => {
               e.stopPropagation();
               if (selectedBookId === d.id) {
@@ -4281,7 +4311,8 @@
           '23point5': ['องศา'],
           'affair': ['วันวิวาห์', 'เสียงเพลง', 'พี่แฟรงค์', 'คุณเพลง', 'แฟรงค์', 'เพลง', 'วัน', 'เอก'],
           'my-safe-zone': ['ลิน', 'เจน', 'เกด', 'ทิม', 'พาย'],
-          'khom-khlang': ['แม่ครูบุหลัน', 'กริชภิรัตน์', 'ฤาชากุล', 'บุหลัน', 'จันวรา', 'ภิชชา']
+          'khom-khlang': ['แม่ครูบุหลัน', 'กริชภิรัตน์', 'ฤาชากุล', 'บุหลัน', 'จันวรา', 'ภิชชา'],
+          'shades': ['ครูนลิน', 'นลิน', 'ณิชารี', 'อรนิชา', 'สุชดา', 'จิรัชญา', 'ศศิกมล', 'เจน', 'นาโน', 'เบล', 'เอิญ', 'โซฟี', 'เอมมี่', 'ข้าวปั้น', 'ชิชา', 'หมิง', 'ไออุ่น', 'ส้ม', 'ทิพย์']
         };
         const extraNm = (typeof currentDrama !== 'undefined' && currentDrama && DRAMA_EXTRA_NAMES[currentDrama.id]) || null;
         const activeNames = extraNm ? PROTECTED_NAMES.concat(extraNm) : PROTECTED_NAMES;
