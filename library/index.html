@@ -1524,6 +1524,20 @@
     }
 
     .tag-pat .th { font-family: 'Sarabun', sans-serif; font-weight: 600; }
+    .tag-ext-only {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      text-decoration: none;
+      padding: 1px 2px;
+      opacity: 0.92;
+    }
+    .tag-ext-only:hover {
+      text-decoration: underline;
+      color: var(--accent-light);
+    }
 
     .card-actions-top {
       display: inline-flex;
@@ -3282,6 +3296,7 @@
     const RESTRICTED_CATALOG = Array.isArray(window.LIBRARY_RESTRICTED_CATALOG) ? window.LIBRARY_RESTRICTED_CATALOG : [];
     const RESTRICTED_MAP = Object.fromEntries(RESTRICTED_CATALOG.map(d => [d.id, d]));
     const ALL_CATALOG_MAP = { ...CATALOG_MAP, ...RESTRICTED_MAP };
+    const AGE_RESTRICTED_VIDS = new Set(['I57LYooYcJs', 'b-rBR3P07Cg']);
 
     const STORAGE_KEY = 'thai_library_unified_state_v1';
     const defaultGlobalState = {
@@ -4674,6 +4689,7 @@
             '<span class="tag-ep">' + (s.workLabel ? escHtml(s.workLabel) + ' · ' : '') + escHtml(getEpLabel(s.ep)) + ' · ' + fmtTime(s.sec) + '</span>' +
             '<span class="tag-spk' + spkCls + '">' + escHtml(s.spk) + '</span>' +
             '<span class="tag-pat"><b>' + escHtml(pat.id) + '</b> <span class="th">' + escHtml(pat.th) + '</span></span>' +
+            ((s.ageRestricted || AGE_RESTRICTED_VIDS.has(s.vid)) ? '<a class="tag-ext-only" href="https://www.youtube.com/watch?v=' + encodeURIComponent(s.vid) + '&t=' + Math.max(0, Math.floor(s.sec || 0)) + 's" target="_blank" rel="noopener noreferrer">바로가기 재생만 가능</a>' : '') +
           '</div>' +
           '<div class="card-actions-top">' +
             '<button type="button" class="icon-action btn-bm' + (isBm ? ' bookmarked' : '') + '" aria-label="북마크">' + (isBm ? '★' : '☆') + '</button>' +
