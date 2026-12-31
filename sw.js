@@ -1,10 +1,11 @@
-const CACHE_NAME = 'thai-study-v64-0';
+const CACHE_NAME = 'thai-study-v65-0';
 const REQUIRED_ASSETS = [
   './',
   './index.html',
   './data-words.js',
   './data-sentences.js',
-  './data-grammar.js'
+  './data-grammar.js',
+  './data-daily.js'
 ];
 const OPTIONAL_ASSETS = [
   './manifest.json',

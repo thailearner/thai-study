@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Prompt:wght@400;600&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@400;500;600;700&family=Prompt:wght@400;600&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
@@ -734,6 +734,298 @@ footer{padding:13px 16px 16px;margin-top:12px}
 .weak-tag{font-size:10px;font-weight:600;color:var(--accent-warm);background:var(--surface);border:1px solid var(--border);border-radius:2px;padding:2px 6px;flex-shrink:0}
 .weak-desc{font-size:11.5px;color:var(--text);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .weak-btn{padding:5px 9px;font-size:11px;min-height:0;border-radius:3px;flex-shrink:0}
+
+/* === 하루 한 줄 태국어 (홈 슬림 일력 카드 & 명언해설 상세) === */
+.daily-home-card{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  width:100%;
+  text-align:left;
+  background:var(--surface);
+  border:1px solid var(--border-strong);
+  border-radius:4px;
+  padding:11px 14px;
+  margin:0 0 14px;
+  cursor:pointer;
+  color:var(--text);
+  box-shadow:var(--shadow);
+  transition:border-color .15s ease,background-color .15s ease;
+}
+.daily-home-card:hover{border-color:var(--accent-warm);background:color-mix(in srgb,var(--surface) 88%,var(--paper-warm))}
+.daily-home-date{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-width:44px;
+  padding-right:12px;
+  border-right:1px solid var(--border);
+  flex-shrink:0;
+}
+.daily-home-mmdd{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-size:17px;
+  font-weight:600;
+  line-height:1.1;
+  letter-spacing:.02em;
+  color:var(--text);
+}
+.daily-home-dow{
+  font-size:10px;
+  color:var(--text-muted);
+  margin-top:2px;
+}
+.daily-home-body{flex:1;min-width:0}
+.daily-home-kicker{
+  font-size:10.5px;
+  color:var(--text-muted);
+  letter-spacing:.03em;
+  margin-bottom:3px;
+}
+.daily-home-th{
+  font-family:'Noto Serif Thai','Sarabun',serif;
+  font-size:16.5px;
+  font-weight:500;
+  line-height:1.5;
+  color:var(--text);
+  word-break:keep-all;
+}
+
+/* 상세 화면 (#daily) — 한글 명언·해설에 한정 '나눔 명조' 적용 */
+.daily-nav-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:14px;
+}
+.daily-day-switch{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.daily-day-btn{
+  padding:6px 11px;
+  font-size:11.5px;
+  font-weight:500;
+  border-radius:3px;
+  border:1px solid var(--border-strong);
+  background:var(--surface);
+  color:var(--text-sub);
+  cursor:pointer;
+}
+.daily-day-btn.active{
+  background:var(--accent);
+  color:var(--accent-text);
+  border-color:var(--accent);
+  font-weight:600;
+}
+.daily-sheet{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:4px;
+  padding:22px 18px 20px;
+  box-shadow:var(--shadow);
+}
+.daily-meta-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding-bottom:12px;
+  margin-bottom:20px;
+  border-bottom:1px solid var(--border);
+  font-size:11.5px;
+  color:var(--text-muted);
+}
+.daily-meta-date{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-size:13.5px;
+  color:var(--text-sub);
+  letter-spacing:.03em;
+}
+.daily-meta-theme{
+  font-size:10.5px;
+  padding:2px 8px;
+  border-radius:2px;
+  background:var(--surface-2);
+  color:var(--text-sub);
+  border:1px solid var(--border);
+}
+.daily-th-main{
+  font-family:'Noto Serif Thai','Sarabun',serif;
+  font-size:23px;
+  font-weight:500;
+  line-height:1.68;
+  text-align:center;
+  color:var(--text);
+  margin:0 0 14px;
+  word-break:keep-all;
+}
+.daily-th-line{display:block}
+.daily-roman-main{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-size:15.5px;
+  line-height:1.58;
+  text-align:center;
+  color:var(--accent-warm);
+  margin:0 0 18px;
+}
+.daily-roman-line{display:block}
+.daily-controls{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:0 0 18px;
+}
+.daily-pill-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  padding:8px 14px;
+  border-radius:999px;
+  border:1px solid var(--border-strong);
+  background:var(--bg);
+  color:var(--text);
+  font-size:12.5px;
+  font-weight:500;
+  cursor:pointer;
+  transition:background-color .15s ease,border-color .15s ease;
+}
+.daily-pill-btn:hover{border-color:var(--accent-warm);background:var(--surface-2)}
+.daily-pill-btn.toggle-on{
+  background:var(--accent);
+  color:var(--accent-text);
+  border-color:var(--accent);
+}
+.daily-pill-btn svg{
+  width:14px;
+  height:14px;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.daily-divider{
+  height:1px;
+  background:var(--border);
+  margin:4px 0 20px;
+}
+.daily-ko-main{
+  font-family:'Nanum Myeongjo',Georgia,serif;
+  font-size:16.5px;
+  font-weight:700;
+  line-height:1.72;
+  text-align:center;
+  color:var(--text);
+  margin:0 0 20px;
+  word-break:keep-all;
+}
+.daily-ko-line{display:block}
+.daily-context-box{
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-left:3px solid var(--accent-warm);
+  border-radius:3px;
+  padding:13px 15px;
+  margin:0 0 22px;
+}
+.daily-context-label{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--accent-warm);
+  margin-bottom:6px;
+  letter-spacing:.03em;
+}
+.daily-context-text{
+  font-family:'Noto Serif Thai','Nanum Myeongjo',Georgia,serif;
+  font-size:13.5px;
+  line-height:1.78;
+  color:var(--text);
+  word-break:keep-all;
+}
+.daily-wb-head{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:10px;
+}
+.daily-wb-title{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--text-sub);
+  letter-spacing:.03em;
+}
+.daily-wb-hint{
+  font-size:11px;
+  color:var(--text-muted);
+}
+.daily-wb-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8px;
+}
+.daily-wb-card{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  text-align:left;
+  padding:12px 13px;
+  border-radius:4px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  cursor:pointer;
+  transition:border-color .15s ease,transform .12s ease;
+}
+.daily-wb-card:hover{border-color:var(--accent-warm)}
+.daily-wb-card:active{transform:scale(0.985)}
+.daily-wb-card.span-full{grid-column:1 / -1}
+.daily-wb-th{
+  font-family:'Noto Serif Thai','Sarabun',serif;
+  font-size:17.5px;
+  font-weight:500;
+  line-height:1.45;
+  color:var(--text);
+}
+.daily-wb-rom{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;
+  font-size:13.5px;
+  color:var(--accent-warm);
+  margin:2px 0 4px;
+}
+.daily-wb-ko{
+  font-family:'Nanum Myeongjo',Georgia,serif;
+  font-size:12.5px;
+  line-height:1.5;
+  color:var(--text-sub);
+}
+.daily-hidden-note{
+  text-align:center;
+  font-family:'Nanum Myeongjo',Georgia,serif;
+  font-size:12.5px;
+  color:var(--text-muted);
+  padding:8px 0 4px;
+}
+@media(max-width:420px){
+  .daily-th-main{font-size:20.5px}
+  .daily-home-th{font-size:15.5px}
+  .daily-wb-grid{grid-template-columns:1fr}
+  .daily-wb-card.span-full{grid-column:auto}
+}
+
 </style></head><body>
 <header><div class="hdr-inner"><div class="hdr-left"><h1 onclick="show('home')" role="button" tabindex="0" title="메인으로 이동" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();show('home')}">Thai Study</h1><span class="hdr-sep" aria-hidden="true"></span><p>태국어 학습 아카이브</p></div><div class="hdr-right"><button id="themeToggleBtn" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="야간 모드 전환" title="야간 모드 전환"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></div></div></header><main>
 <section id="home">
@@ -742,6 +1034,16 @@ footer{padding:13px 16px 16px;margin-top:12px}
   <span class="editorial-strip-meta">STUDY · PLAY · LIBRARY</span>
 </div>
 <div id="homeDueBanner" class="due-banner hidden"><div><b id="homeDueTitle">오늘 복습할 단어</b><span>간격 복습(SRS)으로 기억을 굳혀 보세요</span></div><button onclick="startSrsFromHome()">지금 복습 →</button></div>
+<button type="button" id="homeDailyCard" class="daily-home-card" onclick="openDailyView(0)" aria-label="오늘의 한 줄 태국어 해설 보기">
+  <div class="daily-home-date">
+    <span class="daily-home-mmdd" id="homeDailyMmdd">--.--</span>
+    <span class="daily-home-dow" id="homeDailyDow">-</span>
+  </div>
+  <div class="daily-home-body">
+    <div class="daily-home-kicker">오늘의 한 줄</div>
+    <div class="daily-home-th" id="homeDailyTh"></div>
+  </div>
+</button>
 
 <div class="menu-group-label"><span class="menu-group-num">01</span>핵심 학습</div>
 <div class="menu">
@@ -1409,10 +1711,56 @@ footer{padding:13px 16px 16px;margin-top:12px}
 
 
 <div id="installModal" class="pwa-modal-bg hidden" onclick="if(event.target===this)closeInstallModal()"><div class="pwa-modal"><h3>홈 화면에 앱으로 추가하기</h3><ul><li><b>안드로이드 (크롬·삼성 인터넷):</b> 우측 상단 메뉴(⋮ 또는 ≡) → <b>앱 설치</b> 또는 <b>홈 화면에 추가</b></li><li><b>아이폰 (Safari):</b> 화면 하단 <b>공유 버튼(↑)</b> → <b>홈 화면에 추가</b> → <b>추가</b></li><li><b>PC (크롬·엣지):</b> 주소창 오른쪽 끝 <b>설치 아이콘</b> 클릭</li></ul><p class="small" style="margin:0 0 12px">설치하면 주소창 없이 앱처럼 열리고, 오프라인에서도 단어·문장·퀴즈를 그대로 공부할 수 있어요.</p><button style="width:100%" onclick="closeInstallModal()">확인</button></div></div>
+
+<section id="daily" class="hidden" aria-label="하루 한 줄 태국어">
+  <div class="daily-nav-bar">
+    <button type="button" class="back" style="margin:0" onclick="show('home')">← 홈으로</button>
+    <div class="daily-day-switch">
+      <button type="button" id="dailyBtnYesterday" class="daily-day-btn" onclick="openDailyView(-1)">← 어제</button>
+      <button type="button" id="dailyBtnToday" class="daily-day-btn active" onclick="openDailyView(0)">오늘</button>
+    </div>
+  </div>
+  <article class="daily-sheet">
+    <div class="daily-meta-row">
+      <span class="daily-meta-date" id="dailyMetaDate"></span>
+      <span class="daily-meta-theme" id="dailyMetaTheme"></span>
+    </div>
+    <div class="daily-th-main" id="dailyThMain"></div>
+    <div class="daily-roman-main" id="dailyRomanMain"></div>
+    <div class="daily-controls">
+      <button type="button" class="daily-pill-btn" onclick="speakDailyQuote(1)">
+        <svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <span>발음 듣기</span>
+      </button>
+      <button type="button" class="daily-pill-btn" onclick="speakDailyQuote(0.72)">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+        <span>천천히</span>
+      </button>
+      <button type="button" id="dailyToggleBtn" class="daily-pill-btn" onclick="toggleDailyReveal()">발음과 뜻 숨기기</button>
+    </div>
+    <div id="dailyRevealBody">
+      <div class="daily-divider"></div>
+      <div class="daily-ko-main" id="dailyKoMain"></div>
+      <div class="daily-context-box">
+        <div class="daily-context-label">Context &amp; Origin</div>
+        <div class="daily-context-text" id="dailyContextText"></div>
+      </div>
+      <div id="dailyWbSection">
+        <div class="daily-wb-head">
+          <span class="daily-wb-title">Word Breakdown</span>
+          <span class="daily-wb-hint">단어를 누르면 발음이 재생돼요</span>
+        </div>
+        <div class="daily-wb-grid" id="dailyWbGrid"></div>
+      </div>
+    </div>
+    <div id="dailyHiddenNote" class="daily-hidden-note hidden">태국어 문장만 먼저 소리 내어 읽어 본 뒤 [발음과 뜻 보기]를 눌러 확인해 보세요.</div>
+  </article>
+</section>
 </main><footer>Thai Study | ㅇㅣㄹ ㅇㅕ</footer>
 <script src="./data-words.js"></script>
 <script src="./data-sentences.js"></script>
 <script src="./data-grammar.js"></script>
+<script src="./data-daily.js"></script>
 <script>
 let _thVoice=null,_speakSeq=0,_toastTimer=null,_ttsAudio=null,_audioWatch=null;
 let _ttsMode=(localStorage.getItem('thaiStudyTtsMode')==='device')?'device':'online';
@@ -1436,7 +1784,7 @@ function speakCurrentWordSlow(){if(window.currentWord&&window.currentWord.thai)s
 function speakCurrentSentence(){if(_getVisibleSentenceIndices().length&&sentences[sentenceIndex])speakText(sentences[sentenceIndex].thai,1)}
 function speakCurrentSentenceSlow(){if(_getVisibleSentenceIndices().length&&sentences[sentenceIndex])speakText(sentences[sentenceIndex].thai,.72)}
 let currentIndex=0,sentenceIndex=0,visibleWordList=[],quizItems=[],quizIndex=0,quizScore=0,quizWrong=[],selectedAnswer=null;
-let _navLock=false;function _pushView(view){if(_navLock)return;try{let cur=history.state&&history.state.view;if(cur===view)return;let hash='#'+view.split(':')[0];history.pushState({view},'',hash)}catch(e){}}function show(id,fromPop=false){_stopAllSpeech();document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.body.classList.toggle('quiz-active',id==='toneQuiz');window.scrollTo(0,0);if(id==='words'){_openWordsDefault();}if(id==='wordQuiz')resetWordQuiz(true);if(id==='wrong')renderWrong();if(id==='mywords')renderMyWords();if(id==='sentences'){_openSentencesDefault();}if(id==='sentenceQuiz')resetSentenceQuiz(true);if(id==='grammarQuiz')resetGrammarQuiz(true);if(id==='fontCompare'){let b=document.querySelectorAll('#fcTabs .tab-btn');showFcTab('cons',b[0]||null);}applyPronVisibility();updateHome();if(!fromPop)_pushView(id)}
+let _navLock=false;function _pushView(view){if(_navLock)return;try{let cur=history.state&&history.state.view;if(cur===view)return;let hash='#'+view.split(':')[0];history.pushState({view},'',hash)}catch(e){}}function show(id,fromPop=false){_stopAllSpeech();document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.body.classList.toggle('quiz-active',id==='toneQuiz');window.scrollTo(0,0);if(id==='words'){_openWordsDefault();}if(id==='wordQuiz')resetWordQuiz(true);if(id==='wrong')renderWrong();if(id==='mywords')renderMyWords();if(id==='sentences'){_openSentencesDefault();}if(id==='sentenceQuiz')resetSentenceQuiz(true);if(id==='grammarQuiz')resetGrammarQuiz(true);if(id==='daily'){renderDailyView();}if(id==='fontCompare'){let b=document.querySelectorAll('#fcTabs .tab-btn');showFcTab('cons',b[0]||null);}applyPronVisibility();updateHome();if(!fromPop)_pushView(id)}
 function getMyWords(){try{return JSON.parse(localStorage.getItem('thaiStudyMyWords')||'[]')}catch(e){return[]}}function getWrong(){try{return JSON.parse(localStorage.getItem('thaiStudyWrong')||'[]')}catch(e){return[]}}function saveWrong(a){safeSet('thaiStudyWrong',JSON.stringify(a))}function allWords(){let seen=new Set(words.map(w=>w.thai));return[...words,...getMyWords().filter(w=>w&&w.thai&&!seen.has(w.thai))]}
 function getSentenceWrong(){try{return JSON.parse(localStorage.getItem('thaiStudySentenceWrong')||'[]')}catch(e){return[]}}function saveSentenceWrong(s){let a=getSentenceWrong();if(!a.some(x=>x.thai===s.thai)){a.push(s);safeSet('thaiStudySentenceWrong',JSON.stringify(a))}}function removeSentenceWrong(s){safeSet('thaiStudySentenceWrong',JSON.stringify(getSentenceWrong().filter(x=>x.thai!==s.thai)))}
 function getGrammarWrong(){try{return JSON.parse(localStorage.getItem('thaiStudyGrammarWrong')||'[]')}catch(e){return[]}}function saveGrammarWrong(g){let a=getGrammarWrong();if(!a.some(x=>x.q===g.q)){a.push(g);safeSet('thaiStudyGrammarWrong',JSON.stringify(a))}}function removeGrammarWrong(q){safeSet('thaiStudyGrammarWrong',JSON.stringify(getGrammarWrong().filter(x=>x.q!==q)))}function getToneWrong(){try{return JSON.parse(localStorage.getItem('thaiStudyToneWrong')||'[]')}catch(e){return[]}}function saveToneWrong(t){let a=getToneWrong();if(!a.some(x=>x.w===t.w)){a.push(t);safeSet('thaiStudyToneWrong',JSON.stringify(a))}}function removeToneWrong(w){safeSet('thaiStudyToneWrong',JSON.stringify(getToneWrong().filter(x=>x.w!==w)))}let hidePron=localStorage.getItem('thaiStudyHidePron')==='1';let autoPlay=localStorage.getItem('thaiStudyAutoPlay')==='1';function _syncAutoPlayBtns(){document.querySelectorAll('.autoplay-toggle-btn').forEach(b=>{let lbl=b.querySelector('.ap-lbl');if(lbl)lbl.textContent=autoPlay?'자동: 켬':'자동: 끔';else b.textContent=autoPlay?'자동: 켬':'자동: 끔';b.classList.toggle('on',autoPlay)})}function toggleAutoPlay(){autoPlay=!autoPlay;safeSet('thaiStudyAutoPlay',autoPlay?'1':'0');_syncAutoPlayBtns();_showToast(autoPlay?'카드를 넘길 때 태국어 발음을 자동 재생할게요.':'자동 발음 재생을 껐어요.',2200)}function togglePron(){hidePron=!hidePron;safeSet('thaiStudyHidePron',hidePron?'1':'0');applyPronVisibility()}function applyPronVisibility(){document.querySelectorAll('.pron-toggle-btn').forEach(b=>b.textContent=hidePron?'발음 보기':'발음 가리기');['wPron','wRoman','sPron','sRoman','wqPronWrap'].forEach(id=>{let el=document.getElementById(id);if(el)el.classList.toggle('pron-hidden',hidePron)});document.querySelectorAll('.dlg-pr,.g-pron-line').forEach(el=>el.classList.toggle('pron-hidden',hidePron))}
@@ -1493,7 +1841,7 @@ function renderFontCompare(tab='cons'){let el=document.getElementById('fcContent
 
 
 const _BACKUP_KEYS=['thaiStudyMyWords','thaiStudyWrong','thaiStudySentenceWrong','thaiStudyGrammarWrong','thaiStudyToneWrong','thaiStudySrs','thaiStudyMastered','thaiStudyHidePron','thaiStudyTtsMode','thaiStudyAutoPlay','thaiStudyLastWord','thaiStudyLastSent','thaiStudyTheme','thaiStudyStreak','thaiStudyHideMeaning','thaiStudySavedSents'];
-function exportStudyData(){let data={app:'ThaiStudy',version:'v64',exportedAt:new Date().toISOString(),storage:{}};let cnt=0;_BACKUP_KEYS.forEach(k=>{let v=localStorage.getItem(k);if(v!==null){data.storage[k]=v;cnt++}});let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');let d=new Date();let stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;a.href=URL.createObjectURL(blob);a.download=`thai-study-backup-${stamp}.json`;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(a.href),1000);alert(cnt?`학습 기록(${cnt}개 항목)을 JSON 파일로 백업했습니다!`:'저장된 기록이 아직 없어 빈 백업 파일을 생성했습니다.')}
+function exportStudyData(){let data={app:'ThaiStudy',version:'v65',exportedAt:new Date().toISOString(),storage:{}};let cnt=0;_BACKUP_KEYS.forEach(k=>{let v=localStorage.getItem(k);if(v!==null){data.storage[k]=v;cnt++}});let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');let d=new Date();let stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;a.href=URL.createObjectURL(blob);a.download=`thai-study-backup-${stamp}.json`;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(a.href),1000);alert(cnt?`학습 기록(${cnt}개 항목)을 JSON 파일로 백업했습니다!`:'저장된 기록이 아직 없어 빈 백업 파일을 생성했습니다.')}
 function importStudyData(input){let file=input&&input.files&&input.files[0];if(!file)return;let reader=new FileReader();reader.onload=()=>{try{let parsed=JSON.parse(reader.result);let st=parsed&&parsed.storage;if(!st||typeof st!=='object')throw new Error('invalid');if(!confirm('현재 브라우저의 학습 기록을 백업 파일 내용으로 덮어쓸까요?'))return;let restored=0;_BACKUP_KEYS.forEach(k=>{if(typeof st[k]==='string'){safeSet(k,st[k]);restored++}});_migrateOldSpellings();_ttsMode=(localStorage.getItem('thaiStudyTtsMode')==='device')?'device':'online';autoPlay=localStorage.getItem('thaiStudyAutoPlay')==='1';hidePron=localStorage.getItem('thaiStudyHidePron')==='1';hideMeaning=localStorage.getItem('thaiStudyHideMeaning')==='1';_applyTheme();_updateTtsBtn();_syncAutoPlayBtns();_syncHideMeaningBtn();applyPronVisibility();_updateResumeBtns();updateHome();refreshSrsBtn();alert(`학습 기록 ${restored}개 항목을 성공적으로 복원했습니다!`)}catch(e){alert('올바른 Thai Study 백업 JSON 파일이 아닙니다.')}finally{input.value=''}};reader.readAsText(file)}
 
 
@@ -1572,7 +1920,7 @@ function renderWrongInsights(){
       +`<div class="insight-sub-lbl">가장 자주 틀리는 영역</div><div class="weak-rows">${rowsHtml}</div>`);
 }
 
-function updateHome(){let totalW=getWrong().length+getSentenceWrong().length+getGrammarWrong().length+getToneWrong().length;let dueCnt=getDueWords().length;let masterCnt=getMasteredSet().size;let _ltCnt=_getLongTermCount();document.getElementById('homeStats').textContent=`단어 ${allWords().length.toLocaleString('ko-KR')} · 문장 ${sentences.length.toLocaleString('ko-KR')} · 암기 완료 ${masterCnt} · 장기 ${_ltCnt} · 복습 ${dueCnt}`;let _hw=document.getElementById('homeWordCountDesc');if(_hw)_hw.textContent=`난이도 6단계 · ${words.length.toLocaleString('ko-KR')}단어`;let _hs=document.getElementById('homeSentCountDesc');if(_hs)_hs.textContent=`실전 회화 ${sentences.length.toLocaleString('ko-KR')}문장`;let _hp=document.getElementById('homePatternCountDesc');if(_hp&&typeof corePatterns!=='undefined')_hp.textContent=`문법 요약 · 핵심 패턴 ${corePatterns.length.toLocaleString('ko-KR')}`;let _ra=_buildReviewAnalysis(),_rt=document.getElementById('homeReviewTitle'),_rs=document.getElementById('homeReviewSub');if(_rt&&_rs){_rt.textContent=_ra.shortTags.length?`맞춤 복습 추천 · ${_ra.shortTags.join(' · ')}`:'맞춤 복습 분석 · 오답 노트';_rs.textContent=`최근 7일 ${_ra.weekTotal}회 학습 · ${_ra.totalWrong?`오답 ${_ra.totalWrong}개 상세 분석 보기`:'오답 0개 · 학습 현황 보기'}`}let sb=document.getElementById('homeStreakBadge');if(sb){let st=_getStreakState();sb.textContent=`${st.streak}일 연속 · 오늘 ${st.todayCount}회`}let db=document.getElementById('homeDueBanner'),dt=document.getElementById('homeDueTitle');if(db&&dt){if(dueCnt>0){dt.textContent=`오늘 복습할 단어 ${dueCnt}개`;db.classList.remove('hidden')}else{db.classList.add('hidden')}}}function startSrsFromHome(){show('wordQuiz');startSrsQuiz()}
+function updateHome(){renderHomeDailyCard();let totalW=getWrong().length+getSentenceWrong().length+getGrammarWrong().length+getToneWrong().length;let dueCnt=getDueWords().length;let masterCnt=getMasteredSet().size;let _ltCnt=_getLongTermCount();document.getElementById('homeStats').textContent=`단어 ${allWords().length.toLocaleString('ko-KR')} · 문장 ${sentences.length.toLocaleString('ko-KR')} · 암기 완료 ${masterCnt} · 장기 ${_ltCnt} · 복습 ${dueCnt}`;let _hw=document.getElementById('homeWordCountDesc');if(_hw)_hw.textContent=`난이도 6단계 · ${words.length.toLocaleString('ko-KR')}단어`;let _hs=document.getElementById('homeSentCountDesc');if(_hs)_hs.textContent=`실전 회화 ${sentences.length.toLocaleString('ko-KR')}문장`;let _hp=document.getElementById('homePatternCountDesc');if(_hp&&typeof corePatterns!=='undefined')_hp.textContent=`문법 요약 · 핵심 패턴 ${corePatterns.length.toLocaleString('ko-KR')}`;let _ra=_buildReviewAnalysis(),_rt=document.getElementById('homeReviewTitle'),_rs=document.getElementById('homeReviewSub');if(_rt&&_rs){_rt.textContent=_ra.shortTags.length?`맞춤 복습 추천 · ${_ra.shortTags.join(' · ')}`:'맞춤 복습 분석 · 오답 노트';_rs.textContent=`최근 7일 ${_ra.weekTotal}회 학습 · ${_ra.totalWrong?`오답 ${_ra.totalWrong}개 상세 분석 보기`:'오답 0개 · 학습 현황 보기'}`}let sb=document.getElementById('homeStreakBadge');if(sb){let st=_getStreakState();sb.textContent=`${st.streak}일 연속 · 오늘 ${st.todayCount}회`}let db=document.getElementById('homeDueBanner'),dt=document.getElementById('homeDueTitle');if(db&&dt){if(dueCnt>0){dt.textContent=`오늘 복습할 단어 ${dueCnt}개`;db.classList.remove('hidden')}else{db.classList.add('hidden')}}}function startSrsFromHome(){show('wordQuiz');startSrsQuiz()}
 const antMap={};_antPairs.forEach(([a,b])=>{if(!antMap[a])antMap[a]=[];if(!antMap[b])antMap[b]=[];if(!antMap[a].includes(b))antMap[a].push(b);if(!antMap[b].includes(a))antMap[b].push(a)});const _catGroups=[{"name":"회화·표현","cats":["인사","기본 표현","표현","드라마·구어"]},{"name":"감정·사람","cats":["감정","성격","가족","사람","신체","건강"]},{"name":"음식·요리","cats":["음식","과일","조미료","요리"]},{"name":"일상·소비","cats":["생활","의류","색깔","쇼핑","금융","취미","기술"]},{"name":"이동·공간·자연","cats":["장소","위치","교통","여행","자연","동물","날씨"]},{"name":"사회·일·학습","cats":["직업","학습","사회","문화"]},{"name":"기초 문법·시간","cats":["기능어","동사","형용사","시간","빈도","숫자","순서","단위명사","대명사","의문사","접속사","비교"]}];const _catToGroup={};_catGroups.forEach(g=>g.cats.forEach(c=>{_catToGroup[c]=g.name}));function _filterByCatOrTheme(all,val){if(val==='전체')return all;if(wordThemes[val]){let set=new Set(wordThemes[val]);return all.filter(w=>set.has(w.thai))}if(val.startsWith('그룹::')){let g=_catGroups.find(x=>x.name===val.slice(4));if(g){let set=new Set(g.cats);return all.filter(w=>set.has(w.cat||'나만의 단어'))}}return all.filter(w=>(w.cat||'나만의 단어')===val)}function _buildCatOptionsHtml(all,withCounts){let counts={};all.forEach(w=>{let c=w.cat||'나만의 단어';counts[c]=(counts[c]||0)+1});let allSet=new Set(all.map(w=>w.thai));let thOpts=Object.keys(wordThemes).map(t=>{let c=wordThemes[t].filter(x=>allSet.has(x)).length;return `<option value="${t}">${t} (${c}개)</option>`}).join('');let used=new Set(),grpHtml='';_catGroups.forEach(g=>{let sub=g.cats.filter(c=>counts[c]&&(!withCounts||counts[c]>=4));let gCnt=g.cats.reduce((s,c)=>s+(counts[c]||0),0);if(!sub.length&&(!gCnt||(withCounts&&gCnt<4)))return;let opts='';if(!withCounts||gCnt>=4)opts+=`<option value="그룹::${g.name}">${g.name} 전체 (${gCnt}개)</option>`;sub.forEach(c=>{used.add(c);opts+=`<option value="${c}">${c} (${counts[c]}개)</option>`});grpHtml+=`<optgroup label="${g.name}">${opts}</optgroup>`});let extra=Object.keys(counts).filter(c=>!used.has(c)&&(!withCounts||counts[c]>=4));if(extra.length){grpHtml+=`<optgroup label="기타 / 나만의 단어">${extra.map(c=>`<option value="${c}">${c} (${counts[c]}개)</option>`).join('')}</optgroup>`}return `<option value="전체">전체 카테고리 (${all.length}개)</option><optgroup label="테마별 모아보기">${thOpts}</optgroup>${grpHtml}`}function jumpToWord(thai){let s=document.getElementById('wordSearch'),f=document.getElementById('categoryFilter');if(s)s.value='';if(f)f.value='전체';renderWords(false);let idx=visibleWordList.findIndex(x=>x.thai===thai);if(idx>=0){currentIndex=idx;renderWords(false)}}function renderWordRelations(w){let el=document.getElementById('wRelations');if(!el||!w){if(el)el.classList.add('hidden');return}let all=allWords(),byTh=new Map(all.map(x=>[x.thai,x]));let ants=(antMap[w.thai]||[]).map(t=>byTh.get(t)).filter(Boolean);let antSet=new Set(ants.map(x=>x.thai));let rels=(_relMap[w.thai]||[]).filter(t=>!antSet.has(t)).map(t=>byTh.get(t)).filter(Boolean).slice(0,4);let exIdxs=(_wordSentMap[w.thai]||[]).filter(i=>sentences[i]).slice(0,3);if(!ants.length&&!rels.length&&!exIdxs.length){el.classList.add('hidden');return}let h='';if(ants.length){h+=`<div class="rel-row"><span class="rel-lbl">↔ 반대말</span>${ants.map(x=>`<button class="rel-chip ant" onclick="jumpToWord('${_q(x.thai)}')">${_esc(x.thai)} <span style="opacity:.75">${_esc(x.meaning.split(',')[0])}</span></button>`).join('')}</div>`}if(rels.length){h+=`<div class="rel-row"><span class="rel-lbl">연관 단어</span>${rels.map(x=>`<button class="rel-chip" onclick="jumpToWord('${_q(x.thai)}')">${_esc(x.thai)} <span style="opacity:.75">${_esc(x.meaning.split(',')[0])}</span></button>`).join('')}</div>`}if(exIdxs.length){h+=`<div class="rel-row" style="align-items:flex-start;margin-top:7px"><span class="rel-lbl" style="margin-top:6px">예문</span><div style="display:flex;flex-direction:column;gap:5px;flex:1;min-width:180px">${exIdxs.map(i=>`<button class="rel-chip sent" onclick="jumpToSentence(${i})">${sentences[i].thai}<br><span style="font-size:11.5px;opacity:.75">${sentences[i].meaning}</span></button>`).join('')}</div></div>`}el.innerHTML=h;el.classList.remove('hidden')}
 function selectWordIndex(i){if(i>=0&&i<visibleWordList.length){currentIndex=i;renderWords(false,false)}}
 function _getLastWord(){try{return JSON.parse(localStorage.getItem('thaiStudyLastWord')||'null')}catch(e){return null}}function _saveLastWord(thai,cat){if(!thai)return;safeSet('thaiStudyLastWord',JSON.stringify({thai,cat:cat||'전체'}))}function _getLastSent(){try{return JSON.parse(localStorage.getItem('thaiStudyLastSent')||'null')}catch(e){return null}}function _saveLastSent(idx,cat){if(idx==null||idx<0||!sentences[idx])return;safeSet('thaiStudyLastSent',JSON.stringify({idx,cat:cat||'전체'}))}function _updateResumeBtns(){let wb=document.getElementById('resumeWordBtn'),sb=document.getElementById('resumeSentBtn');if(wb)wb.disabled=!_getLastWord();if(sb)sb.disabled=!_getLastSent()}function resumeLastWord(){let last=_getLastWord();if(!last||!last.thai){_showToast('저장된 마지막 단어 위치가 없어요.',2200);return}let ws=document.getElementById('wordSearch'),f=document.getElementById('categoryFilter');if(ws)ws.value='';if(f){f.innerHTML=_buildCatOptionsHtml(allWords(),false);f.value=[...f.options].some(o=>o.value===last.cat)?last.cat:'전체'}let list=_filterByCatOrTheme(allWords(),f?f.value:'전체');let idx=list.findIndex(x=>x.thai===last.thai);if(idx<0&&f&&f.value!=='전체'){f.value='전체';list=allWords();idx=list.findIndex(x=>x.thai===last.thai)}if(idx<0){_showToast('저장된 단어를 찾을 수 없어요.',2200);return}currentIndex=idx;renderWords(false,false);_showToast('마지막으로 보던 단어로 이동했어요.',1800)}function resumeLastSentence(){let last=_getLastSent();if(!last||last.idx==null||!sentences[last.idx]){_showToast('저장된 마지막 문장 위치가 없어요.',2200);return}_initSentenceCats();let ss=document.getElementById('sentenceSearch'),f=document.getElementById('sentenceCatFilter');if(ss)ss.value='';if(f)f.value=[...f.options].some(o=>o.value===last.cat)?last.cat:'전체';let idxs=_getVisibleSentenceIndices();if(!idxs.includes(last.idx)&&f&&f.value!=='전체'){f.value='전체'}sentenceIndex=last.idx;renderSentence(false,false);_showToast('마지막으로 보던 문장으로 이동했어요.',1800)}
@@ -1931,4 +2279,133 @@ function _migrateOldSpellings(){
 _migrateOldSpellings();_applyTheme();_syncHideMeaningBtn();updateWqModeDesc();
 _resetSearchInputs();window.addEventListener('pageshow',_resetSearchInputs);_updateTtsBtn();_syncAutoPlayBtns();applyPronVisibility();updateHome();(function(){function _bindSwipe(id,onL,onR){let el=document.getElementById(id);if(!el)return;let sx=0,sy=0,ok=false;el.addEventListener('touchstart',e=>{if(e.touches.length!==1){ok=false;return}let tg=e.target;if(tg&&tg.closest&&tg.closest('button,input,select,textarea,a'))return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;ok=true},{passive:true});el.addEventListener('touchend',e=>{if(!ok||!e.changedTouches.length)return;ok=false;let dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4){if(dx<0)onL();else onR()}},{passive:true})}_bindSwipe('wordSwipeStage',nextWord,prevWord);_bindSwipe('sentSwipeStage',nextSentence,prevSentence)})();try{history.replaceState({view:'home'},'','#home')}catch(e){}window.addEventListener('popstate',e=>{let m=document.getElementById('installModal');if(m&&!m.classList.contains('hidden')){m.classList.add('hidden');return}_navLock=true;try{let v=(e.state&&e.state.view)||'home';let base=v.split(':')[0];let sec=document.getElementById(base);if(!sec)base='home';if(v==='grammar:patterns'){show('grammar',true);let btns=document.querySelectorAll('#grammarTabs .tab-btn');showGrammarTab('patterns',btns[2]||null)}else{show(base,true)}}finally{_navLock=false}});
 let _deferredInstall=null;function _isStandalone(){return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true}function _syncInstallUi(){let r=document.getElementById('pwaInstallRow');if(!r)return;if(_isStandalone()){r.classList.add('hidden');return}r.classList.remove('hidden');let b=document.getElementById('pwaInstallBtn');if(b)b.textContent=_deferredInstall?'홈 화면에 앱 설치 (바로 설치)':'홈 화면에 앱 설치 방법'}window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();_deferredInstall=e;_syncInstallUi()});window.addEventListener('appinstalled',()=>{_deferredInstall=null;let r=document.getElementById('pwaInstallRow');if(r)r.classList.add('hidden');_showToast('홈 화면에 Thai Study 앱이 설치됐어요!',3200)});async function handlePwaInstall(){if(_deferredInstall){try{_deferredInstall.prompt();let ch=await _deferredInstall.userChoice;_deferredInstall=null;_syncInstallUi();if(ch&&ch.outcome==='accepted')_showToast('설치를 진행하고 있어요!',2600)}catch(e){openInstallModal()}}else{openInstallModal()}}function openInstallModal(){let m=document.getElementById('installModal');if(m)m.classList.remove('hidden')}function closeInstallModal(){let m=document.getElementById('installModal');if(m)m.classList.add('hidden')}_syncInstallUi();if(navigator.storage&&navigator.storage.persist){navigator.storage.persist().catch(()=>{})}if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').then(reg=>{reg.addEventListener('updatefound',()=>{let nw=reg.installing;if(!nw)return;nw.addEventListener('statechange',()=>{if(nw.state==='installed'&&navigator.serviceWorker.controller)_showToast('새 버전이 준비됐어요. 다음에 다시 열면 자동 적용돼요!',3600)})})}).catch(()=>{})})}
+
+// === 하루 한 줄 태국어 (365일 일력 · 어제/오늘 전용 · 1월 1일 리셋) ===
+const _DAILY_DOW=['일','월','화','수','목','금','토'];
+let _dailyOffset=0; // 0: 오늘, -1: 어제 (내일 열람 불가)
+let _dailyRevealed=true;
+
+function _getDailyDateObj(offset){
+  const safeOff=(offset===-1)?-1:0;
+  const now=new Date();
+  return new Date(now.getFullYear(),now.getMonth(),now.getDate()+safeOff);
+}
+function _getDayOfYear(dt){
+  const start=new Date(dt.getFullYear(),0,1);
+  return Math.floor((dt-start)/86400000)+1; // 1..366
+}
+function _getDailyEntry(offset){
+  if(typeof dailyQuotes==='undefined'||!Array.isArray(dailyQuotes)||!dailyQuotes.length)return null;
+  const dt=_getDailyDateObj(offset);
+  const doy=_getDayOfYear(dt);
+  const idx=(doy-1)%dailyQuotes.length;
+  return {dt,doy,q:dailyQuotes[idx]};
+}
+function _escDailyHtml(s){
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function _splitDailyLines(text,cls){
+  return String(text||'').split(/\s*\/\s*/).map(p=>`<span class="${cls}">${_escDailyHtml(p.trim())}</span>`).join('');
+}
+function renderHomeDailyCard(){
+  const card=document.getElementById('homeDailyCard');
+  if(!card)return;
+  const info=_getDailyEntry(0);
+  if(!info){card.classList.add('hidden');return;}
+  card.classList.remove('hidden');
+  const mm=String(info.dt.getMonth()+1).padStart(2,'0');
+  const dd=String(info.dt.getDate()).padStart(2,'0');
+  document.getElementById('homeDailyMmdd').textContent=`${mm}.${dd}`;
+  document.getElementById('homeDailyDow').textContent=_DAILY_DOW[info.dt.getDay()];
+  document.getElementById('homeDailyTh').textContent=info.q.th;
+}
+function openDailyView(offset){
+  _dailyOffset=(offset===-1)?-1:0;
+  _dailyRevealed=true;
+  if(document.getElementById('daily').classList.contains('hidden')){
+    show('daily');
+  }else{
+    renderDailyView();
+  }
+}
+function toggleDailyReveal(){
+  _dailyRevealed=!_dailyRevealed;
+  _syncDailyRevealUI();
+}
+function _syncDailyRevealUI(){
+  const rom=document.getElementById('dailyRomanMain');
+  const body=document.getElementById('dailyRevealBody');
+  const note=document.getElementById('dailyHiddenNote');
+  const btn=document.getElementById('dailyToggleBtn');
+  if(rom)rom.classList.toggle('hidden',!_dailyRevealed);
+  if(body)body.classList.toggle('hidden',!_dailyRevealed);
+  if(note)note.classList.toggle('hidden',_dailyRevealed);
+  if(btn){
+    btn.textContent=_dailyRevealed?'발음·뜻 가리기':'발음과 뜻 보기';
+    btn.classList.toggle('toggle-on',!_dailyRevealed);
+  }
+}
+function speakDailyQuote(rate){
+  const info=_getDailyEntry(_dailyOffset);
+  if(!info)return;
+  const clean=info.q.th.replace(/\s*\/\s*/g,', ');
+  speakText(clean,rate||1);
+}
+function renderDailyView(){
+  const info=_getDailyEntry(_dailyOffset);
+  if(!info)return;
+  const {dt,doy,q}=info;
+  const yInfo=_getDailyEntry(-1);
+  const tInfo=_getDailyEntry(0);
+
+  const btnY=document.getElementById('dailyBtnYesterday');
+  const btnT=document.getElementById('dailyBtnToday');
+  if(btnY&&yInfo){
+    const ym=String(yInfo.dt.getMonth()+1).padStart(2,'0');
+    const yd=String(yInfo.dt.getDate()).padStart(2,'0');
+    btnY.textContent=`← 어제 (${ym}.${yd})`;
+    btnY.classList.toggle('active',_dailyOffset===-1);
+  }
+  if(btnT&&tInfo){
+    const tm=String(tInfo.dt.getMonth()+1).padStart(2,'0');
+    const td=String(tInfo.dt.getDate()).padStart(2,'0');
+    btnT.textContent=`오늘 (${tm}.${td})`;
+    btnT.classList.toggle('active',_dailyOffset===0);
+  }
+
+  document.getElementById('dailyMetaDate').textContent=`${dt.getMonth()+1}월 ${dt.getDate()}일 ${_DAILY_DOW[dt.getDay()]}요일 · Day ${String(doy).padStart(3,'0')}`;
+  document.getElementById('dailyMetaTheme').textContent=q.theme;
+  document.getElementById('dailyThMain').innerHTML=_splitDailyLines(q.th,'daily-th-line');
+  document.getElementById('dailyRomanMain').innerHTML=_splitDailyLines(q.roman,'daily-roman-line');
+  document.getElementById('dailyKoMain').innerHTML=_splitDailyLines(q.ko,'daily-ko-line');
+  document.getElementById('dailyContextText').textContent=q.desc;
+
+  const wbSec=document.getElementById('dailyWbSection');
+  const wbGrid=document.getElementById('dailyWbGrid');
+  const wList=Array.isArray(q.words)?q.words:[];
+  if(!wList.length){
+    wbSec.classList.add('hidden');
+  }else{
+    wbSec.classList.remove('hidden');
+    wbGrid.innerHTML='';
+    wList.forEach((w,i)=>{
+      const btn=document.createElement('button');
+      btn.type='button';
+      const spanFull=(wList.length%2===1&&i===wList.length-1);
+      btn.className='daily-wb-card'+(spanFull?' span-full':'');
+      btn.innerHTML=`<span class="daily-wb-th">${_escDailyHtml(w[0])}</span><span class="daily-wb-rom">${_escDailyHtml(w[1])}</span><span class="daily-wb-ko">${_escDailyHtml(w[2])}</span>`;
+      btn.addEventListener('click',()=>speakText(w[0],0.92));
+      wbGrid.appendChild(btn);
+    });
+  }
+  _syncDailyRevealUI();
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible'){
+    renderHomeDailyCard();
+    const dSec=document.getElementById('daily');
+    if(dSec&&!dSec.classList.contains('hidden'))renderDailyView();
+  }
+});
+
 </script></body></html>
