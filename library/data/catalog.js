@@ -16,6 +16,23 @@ window.LIBRARY_CATALOG = [
     "totalPatterns": 50
   },
   {
+    "id": "shades",
+    "titleEn": "Shades",
+    "spineTitle": "Shades",
+    "titleTh": "เด็ก เรียบ ร้าย",
+    "shelf": 0,
+    "slot": 3,
+    "spineColor": "#95A2C4",
+    "spineBg": "#95A2C4",
+    "spineTextColor": "#181E2C",
+    "spineW": 20,
+    "spineH": 97,
+    "cover": "./covers/shades.jpg",
+    "dataFile": "./data/shades.js",
+    "totalScenes": 144,
+    "totalPatterns": 45
+  },
+  {
     "id": "girl-rules",
     "titleEn": "Girl Rules",
     "titleTh": "กฎหลัก...ห้ามรักเธอ",
@@ -199,7 +216,7 @@ window.LIBRARY_CATALOG = [
     "titleEn": "Khom Khlang",
     "titleTh": "ข่มขลัง",
     "shelf": 0,
-    "slot": 7,
+    "slot": 8,
     "spineColor": "#6B4249",
     "spineBg": "linear-gradient(90deg, #4A2C32 0%, #764B52 28%, #5E383F 86%, #3C2227 100%)",
     "spineW": 20,
