@@ -79,7 +79,7 @@ const dailyQuotes = [
     "day": 4,
     "theme": "신조어 · 구어",
     "th": "ชงเข้มมาก / คู่นี้มีลุ้นแน่นอน",
-    "roman": "chong khêem mâak / khûu níi mii lún nâe-noon",
+    "roman": "chong khêm mâak / khûu níi mii lún nâe-noon",
     "ko": "주접(떡밥) 진짜 진하게 마시네 / 이 커플 확실히 가능성 있어",
     "desc": "ชง은 원래 커피를 타는 동사지만, 신조어로 커플을 엮어 주거나(주접 떨기) 웃긴 분위기를 띄운다는 뜻입니다.",
     "words": [
@@ -90,7 +90,7 @@ const dailyQuotes = [
       ],
       [
         "เข้ม",
-        "khêem",
+        "khêm",
         "진하다"
       ],
       [
@@ -514,7 +514,7 @@ const dailyQuotes = [
     "day": 20,
     "theme": "밈 · 자조",
     "th": "เรื่องดีๆ ไม่ค่อยจำ / เรื่องน่าอายจำได้ทุกตอน",
-    "roman": "rûeang dii-dii mâi khôi jam / rûeang nâa-aai jam dâi thúk toon",
+    "roman": "rûeang dii-dii mâi khôoi jam / rûeang nâa-aai jam dâi thúk toon",
     "ko": "좋은 일은 잘 기억 안 나는데 / 창피한 일은 모든 장면이 생생해",
     "desc": "잠들기 전 이불 킥을 부르는 흑역사만 선명하게 떠오르는 현대인들을 위한 현실 공감 문장입니다.",
     "words": [
@@ -604,7 +604,7 @@ const dailyQuotes = [
     "day": 23,
     "theme": "신조어 · 구어",
     "th": "วันหยุดนี้พักผ่อนแบบฉ่ำๆ / ไม่ออกจากบ้านเลย",
-    "roman": "wan-yùt níi phák-phòn bàep chàm-chàm / mâi òok jàak bâan loei",
+    "roman": "wan-yùt níi phák-phòon bàep chàm-chàm / mâi òok jàak bâan loei",
     "ko": "이번 휴일은 아주 찐하게(촉촉하게) 쉴 거야 / 집 밖엔 한 발짝도 안 나가",
     "desc": "ฉ่ำ은 원래 '촉촉하다·즙이 많다'이지만 요즘 신조어로는 '아주 듬뿍·제대로·만족스럽게'라는 뜻으로 대유행 중입니다.",
     "words": [
@@ -749,7 +749,7 @@ const dailyQuotes = [
     "day": 28,
     "theme": "신조어 · 구어",
     "th": "แกงกันเก่งมาก / เพื่อนแท้หรือเปล่าเนี่ย",
-    "roman": "kaeng kan kèng mâak / phûean tháe rǔe-plào nîa",
+    "roman": "kaeng kan kèng mâak / phûean tháe rǔe-plàao nîa",
     "ko": "진짜 잘 놀려(낚아) 먹네 / 너 진짜 내 친구 맞냐?",
     "desc": "แกง은 원래 '커리'이지만 신조어로는 '장난치다·낚다·엽사 올려 놀리다'라는 뜻으로 아주 흔히 씁니다.",
     "words": [
@@ -974,7 +974,7 @@ const dailyQuotes = [
     "day": 36,
     "theme": "바이럴 밈",
     "th": "ทรงอย่างแบด / แซดอย่างบ่อย",
-    "roman": "song yàang báet / sáet yàang bòi",
+    "roman": "song yàang báet / sáet yàang bòoi",
     "ko": "겉모습은 나쁜 남자 스타일인데 / 알고 보면 맨날 울적해",
     "desc": "태국 국민 바이럴 곡 가사에서 터진 전설의 밈. แบด(bad)·แซด(sad)는 외래어라 구어 고성으로 발음합니다.",
     "words": [
@@ -1079,7 +1079,7 @@ const dailyQuotes = [
     "day": 40,
     "theme": "밈 · 자조",
     "th": "เรื่องงานไม่ค่อยถนัด / เรื่องนัดกินหมูกระทะขอให้บอก",
-    "roman": "rûeang ngaan mâi khôi thà-nàt / rûeang nát kin mǔu-krà-thá khǒo hâi bòok",
+    "roman": "rûeang ngaan mâi khôoi thà-nàt / rûeang nát kin mǔu-krà-thá khǒo hâi bòok",
     "ko": "일하는 건 별로 소질 없는데 / 무끄라타 먹으러 가는 약속이라면 불러 줘",
     "desc": "ถนัด(능숙하다)과 นัด(약속)의 운율을 맞춘 태국 직장인·대학생 회식 밈입니다.",
     "words": [
@@ -1230,7 +1230,7 @@ const dailyQuotes = [
       ],
       [
         "ช่อง",
-        "chông",
+        "chôong",
         "칸, 창구, 채널, 틈"
       ],
       [
@@ -2084,7 +2084,7 @@ const dailyQuotes = [
     "day": 77,
     "theme": "밈 · 자조",
     "th": "พรุ่งนี้ค่อยลดน้ำหนัก / วันนี้ขออิ่มก่อน",
-    "roman": "phrûng-níi khôi lót náam-nàk / wan-níi khǒo ìm kòon",
+    "roman": "phrûng-níi khôoi lót náam-nàk / wan-níi khǒo ìm kòon",
     "ko": "다이어트는 내일부터 / 오늘은 일단 배 좀 채우고",
     "desc": "맛있는 야식 앞에서 늘 흔들리는 만국 공통의 현실 다짐. น้ำ은 구어에서 장모음 고성(náam)으로 읽습니다.",
     "words": [
@@ -2100,7 +2100,7 @@ const dailyQuotes = [
       ],
       [
         "ค่อย",
-        "khôi",
+        "khôoi",
         "나중에, 그다음에, 천천히, 살살"
       ],
       [
@@ -4134,7 +4134,7 @@ const dailyQuotes = [
     "day": 151,
     "theme": "비틀기 격언",
     "th": "เรื่องกินเรื่องใหญ่ / เรื่องอื่นค่อยว่ากันทีหลัง",
-    "roman": "rûeang kin rûeang yài / rûeang ùen khôi wâa kan thii-lǎng",
+    "roman": "rûeang kin rûeang yài / rûeang ùen khôoi wâa kan thii-lǎng",
     "ko": "먹는 게 제일 큰일이야 / 다른 일은 나중에 생각하자",
     "desc": "태국인들이 점심시간이나 회식 자리에서 가장 자주 외치는 국민 생활 신조입니다.",
     "words": [
@@ -4609,7 +4609,7 @@ const dailyQuotes = [
     "day": 168,
     "theme": "비틀기 격언",
     "th": "อย่ามองคนแค่เปลือกนอก / แต่ถ้าเปลือกนอกสวยก็ขอมองนานหน่อย",
-    "roman": "yàa moong khon khâe plùeak-nôok / tàe thâa plùeak-nôok sǔai kô khǒo moong naan nòi",
+    "roman": "yàa moong khon khâe plùeak-nôok / tàe thâa plùeak-nôok sǔai kô khǒo moong naan nòoi",
     "ko": "사람을 겉모습만 보지 말라지만 / 겉모습이 예쁘면 좀 오래 봐도 되잖아",
     "desc": "내면이 중요하다는 정론에 솔직한(?) 본심을 덧붙인 유쾌한 비틀기입니다.",
     "words": [
@@ -5189,7 +5189,7 @@ const dailyQuotes = [
     "day": 190,
     "theme": "비틀기 격언",
     "th": "อย่าปล่อยให้อดีตมาทำร้ายเรา / เพราะปัจจุบันก็ทำร้ายเก่งอยู่แล้ว",
-    "roman": "yàa plòi hâi à-dìit maa tham-ráai rao / phró pàt-jù-ban kô tham-ráai kèng yùu láeo",
+    "roman": "yàa plòoi hâi à-dìit maa tham-ráai rao / phró pàt-jù-ban kô tham-ráai kèng yùu láeo",
     "ko": "과거가 너를 상처 입히게 두지 마 / 현재도 이미 충분히 상처를 잘 주거든",
     "desc": "따뜻한 힐링 명언인 척 시작해서 현실 매운맛으로 꺾어 버리는 태국식 블랙 유머입니다.",
     "words": [
@@ -5200,7 +5200,7 @@ const dailyQuotes = [
       ],
       [
         "ปล่อยให้",
-        "plòi hâi",
+        "plòoi hâi",
         "~하게 내버려 두다"
       ],
       [
@@ -5694,7 +5694,7 @@ const dailyQuotes = [
     "day": 208,
     "theme": "비틀기 격언",
     "th": "เรื่องเรียนไม่ค่อยสู้ / เรื่องกินไม่เคยถอย",
-    "roman": "rûeang rian mâi khôi sûu / rûeang kin mâi khoei thǒi",
+    "roman": "rûeang rian mâi khôoi sûu / rûeang kin mâi khoei thǒi",
     "ko": "공부에는 별로 의욕이 없지만 / 먹는 데서는 한 번도 물러선 적 없다",
     "desc": "먹을 것 앞에서만 무한 전투력이 발동하는 자신을 유쾌하게 표현한 학생·직장인 밈입니다.",
     "words": [
@@ -5779,7 +5779,7 @@ const dailyQuotes = [
     "day": 211,
     "theme": "태국 속담 · 관용구",
     "th": "ฟ้าหลังฝน / ย่อมสดใสเสมอ",
-    "roman": "fáa lǎng fǒn / yôm sòt-sǎi sà-mǒe",
+    "roman": "fáa lǎng fǒn / yôom sòt-sǎi sà-mǒe",
     "ko": "비 온 뒤의 하늘은 / 언제나 맑고 화창하기 마련이다",
     "desc": "힘들고 어두운 시기가 지나고 나면 반드시 맑고 희망찬 날이 찾아온다는 따뜻한 태국 대표 격언입니다.",
     "words": [
@@ -5795,7 +5795,7 @@ const dailyQuotes = [
       ],
       [
         "ย่อม",
-        "yôm",
+        "yôom",
         "[격식어] 당연히 ~하기 마련이다"
       ],
       [
@@ -6869,7 +6869,7 @@ const dailyQuotes = [
     "day": 252,
     "theme": "밈 · 자조",
     "th": "ทำเป็นเข้มแข็ง / ที่จริงแค่อยากกินของหวาน",
-    "roman": "tham pen khêem-khǎeng / thîi-jing khâe yàak kin khǒong-wǎan",
+    "roman": "tham pen khêm-khǎeng / thîi-jing khâe yàak kin khǒong-wǎan",
     "ko": "강한 척 버티고 있었는데 / 사실은 그냥 달달한 디저트가 먹고 싶었을 뿐",
     "desc": "힘든 하루를 버텨 낸 뒤 당 충전이 간절할 때 달콤하게 투정 부리는 문장입니다.",
     "words": [
@@ -7030,7 +7030,7 @@ const dailyQuotes = [
       ],
       [
         "เปล่า",
-        "plào",
+        "plàao",
         "아니, 아무것도 아닌, 비어 있는"
       ]
     ]
@@ -7934,7 +7934,7 @@ const dailyQuotes = [
     "day": 290,
     "theme": "신조어 · 구어",
     "th": "นอยด์อ่า / วันนี้ไม่ค่อยมีแรงเลย",
-    "roman": "nooi àa / wan-níi mâi khôi mii raeng loei",
+    "roman": "nooi àa / wan-níi mâi khôoi mii raeng loei",
     "ko": "아 기분 축 처지네 / 오늘 영 기운이 없다",
     "desc": "นอยด์(paranoid에서 유래 → 찝찝하다·우울하다·기분 빠지다)에 탄식 어미 อ่า를 붙인 นอยด์อ่า가 대유행 밈입니다.",
     "words": [
@@ -8219,7 +8219,7 @@ const dailyQuotes = [
     "day": 301,
     "theme": "태국 속담 · 관용구",
     "th": "ตัดหาง / ปล่อยวัด",
-    "roman": "tàt hǎang / plòi wát",
+    "roman": "tàt hǎang / plòoi wát",
     "ko": "꼬리를 자르고 / 사원에 풀어 놓다",
     "desc": "말을 안 듣거나 더는 책임질 수 없는 상대와 인연을 완전히 끊어 버린다는 단호한 관용구입니다.",
     "words": [
@@ -8235,7 +8235,7 @@ const dailyQuotes = [
       ],
       [
         "ปล่อย",
-        "plòi",
+        "plòoi",
         "놓아주다, 풀다, 내버려 두다"
       ],
       [
@@ -9484,7 +9484,7 @@ const dailyQuotes = [
     "day": 346,
     "theme": "신조어 · 구어",
     "th": "แบกหลังหักแล้ว / ช่วยกันหน่อยสิเพื่อน",
-    "roman": "bàek lǎng hàk láeo / chûai kan nòi sì phûean",
+    "roman": "bàek lǎng hàk láeo / chûai kan nòoi sì phûean",
     "ko": "혼자 캐리하느라 허리 부러지겠어 / 좀 같이 도와줘 친구야",
     "desc": "แบก(어깨에 메다 → 팀을 캐리하다)과 หลังหัก(허리가 부러지다)을 합친 게임·조별과제 필수 신조어입니다.",
     "words": [
@@ -9505,7 +9505,7 @@ const dailyQuotes = [
       ],
       [
         "หน่อยสิ",
-        "nòi sì",
+        "nòoi sì",
         "좀 ~해 줘요"
       ]
     ]
