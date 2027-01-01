@@ -718,6 +718,86 @@ window.DRAMA_DATA["girl-rules"] = {
       "ko": "~해 두다 / 먼저 ~하다",
       "formula": "동사 + ไว้ (wái, ~해 두다) / ก่อน (kòon, 먼저/일단)",
       "nuance": "동사 뒤에 ไว้(wái)를 붙이면 동작 결과의 유지·사전 준비를, ก่อน(kòon)을 붙이면 다른 일보다 우선하거나 일단 잠시 하는 행동을 나타냄."
+    },
+    {
+      "id": "41",
+      "th": "ขอบคุณ(ที่)~",
+      "roman": "khòop-khun (thîi)~",
+      "ko": "고마워 / ~해 줘서 고마워",
+      "formula": "ขอบคุณ(ที่) + 고마운 이유/행동",
+      "nuance": "상대의 배려·위로·지지 등에 진심으로 고마움을 표현할 때 사용."
+    },
+    {
+      "id": "42",
+      "th": "สัญญา(ว่า)~",
+      "roman": "sǎn-yaa (wâa)~",
+      "ko": "약속해 / ~하겠다고 약속하다",
+      "formula": "สัญญา(ว่า) + 다짐/약속절",
+      "nuance": "상대방에게 신뢰를 주며 단단히 약속할 때 쓰는 핵심 표현."
+    },
+    {
+      "id": "43",
+      "th": "ต่อให้~ก็~",
+      "roman": "tòo hâi ~ kô ~",
+      "ko": "설령 ~하더라도 ~하다",
+      "formula": "ต่อให้ (설령 ~라도) + 양보절 + ก็ + 결과절",
+      "nuance": "극단적인 조건을 깔고 그럼에도 변함없는 결심이나 현실을 강조할 때 사용."
+    },
+    {
+      "id": "44",
+      "th": "ตั้งแต่~",
+      "roman": "tâng-tàe~",
+      "ko": "~부터 / ~이래로",
+      "formula": "ตั้งแต่ + 시점/사건 + 절",
+      "nuance": "과거의 특정 시점부터 지금까지 감정이나 상태가 이어져 왔음을 표현."
+    },
+    {
+      "id": "45",
+      "th": "ต่อจากนี้ / ต่อไปนี้",
+      "roman": "tòo-jàak-níi / tòo-pai-níi",
+      "ko": "앞으로는 / 지금부터",
+      "formula": "ต่อจากนี้ / ต่อไปนี้ + 변화된 결심절",
+      "nuance": "지금부터 달라질 관계나 태도를 분명히 선언할 때 사용."
+    },
+    {
+      "id": "46",
+      "th": "ยิ่ง~ยิ่ง~",
+      "roman": "yîng ~ yîng ~",
+      "ko": "~할수록 더욱 ~하다",
+      "formula": "ยิ่ง + 원인/정도 + ยิ่ง + 심화된 결과",
+      "nuance": "앞의 정도가 깊어질수록 뒤의 감정이나 결과도 함께 커짐을 강조."
+    },
+    {
+      "id": "47",
+      "th": "~ไม่ได้",
+      "roman": "~mâi dâi",
+      "ko": "~할 수 없다 / ~하면 안 된다",
+      "formula": "동사구 + ไม่ได้ (불가능/금지)",
+      "nuance": "동사 뒤에 놓여 능력·상황상 불가능하거나 허용되지 않음을 단호하게 표현."
+    },
+    {
+      "id": "48",
+      "th": "~ไม่ไหว",
+      "roman": "~mâi wǎi",
+      "ko": "도저히 ~못 하겠어 / 못 버티겠어",
+      "formula": "동사/감정동사 + ไม่ไหว",
+      "nuance": "감정·체력·상황이 한계에 다다라 더 이상 버티거나 참기 힘들 때 사용."
+    },
+    {
+      "id": "49",
+      "th": "~ที่สุด",
+      "roman": "~thîi sùt",
+      "ko": "가장 ~하다 / 제일 ~해",
+      "formula": "형용사/부사 + ที่สุด",
+      "nuance": "정도의 최상급을 강조할 때 형용사 뒤에 붙여 사용."
+    },
+    {
+      "id": "50",
+      "th": "นึกว่า~",
+      "roman": "núek wâa~",
+      "ko": "~인 줄 알았어",
+      "formula": "주어 + นึกว่า + 착각한 내용",
+      "nuance": "실제와 다르게 짐작하거나 오해했음을 털어놓을 때 쓰는 구어 표현."
     }
   ],
   "scenes": [
@@ -1384,6 +1464,58 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR022"
     },
     {
+      "id": "GR142",
+      "pair": "chacha-kornya",
+      "p": "02",
+      "ep": 2,
+      "part": 3,
+      "vid": "Imlc6ZShCPM",
+      "sec": 125,
+      "spk": "꺼야 → 샤샤",
+      "th": "ทำงานหาเงินเองได้ภูมิใจกว่า ดีกว่าต้องมานั่งทรีตคนที่เราไม่รัก เสียเวลา",
+      "roman": "tham-ngaan hǎa ngoen eeng dâi phuum-jai kwàa, dii kwàa tông maa nâng thrîit khon thîi rao mâi rák, sǐa wee-laa",
+      "ko": "직접 일해서 돈 버는 게 훨씬 뿌듯해. 사랑하지도 않는 사람 비위 맞추는 것보다 낫지, 시간 낭비야.",
+      "vocab": [
+        [
+          "ภูมิใจ",
+          "phuum-jai",
+          "뿌듯하다, 자랑스럽다"
+        ],
+        [
+          "เสียเวลา",
+          "sǐa wee-laa",
+          "시간 낭비다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR143",
+      "pair": "chacha-kornya",
+      "p": "31",
+      "ep": 2,
+      "part": 3,
+      "vid": "Imlc6ZShCPM",
+      "sec": 240,
+      "spk": "샤샤 → 꺼야",
+      "th": "จริง ๆ เธอก็ชอบเราอยู่บ้างแหละ คนเทสดีอ่ะ เขาก็ชอบเราทั้งนั้น",
+      "roman": "jing-jing thoe kô chôop rao yùu bâang làe, khon thêet dii à, khǎo kô chôop rao tháng-nán",
+      "ko": "사실 너도 나 조금은 좋아하잖아. 안목 좋은 사람들은 다 나를 좋아하거든.",
+      "vocab": [
+        [
+          "เทสดี",
+          "thêet dii",
+          "안목·취향이 좋다"
+        ],
+        [
+          "ทั้งนั้น",
+          "tháng-nán",
+          "모두 다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "min-praew",
       "p": "30",
       "ep": 2,
@@ -1408,6 +1540,32 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR023"
+    },
+    {
+      "id": "GR144",
+      "pair": "min-praew",
+      "p": "43",
+      "ep": 2,
+      "part": 3,
+      "vid": "Imlc6ZShCPM",
+      "sec": 376,
+      "spk": "프래우 → 민",
+      "th": "ต่อให้ดียังไง ความดีมันก็ทดแทนความเลวไม่ได้หรอกพี่",
+      "roman": "tòo hâi dii yang-ngai, khwaam dii man kô thót-thaen khwaam leo mâi dâi ròok phîi",
+      "ko": "아무리 잘해 줬어도, 좋았던 기억이 나쁜 짓을 대신해 줄 순 없어요 언니.",
+      "vocab": [
+        [
+          "ทดแทน",
+          "thót-thaen",
+          "대신하다, 보상하다"
+        ],
+        [
+          "ความเลว",
+          "khwaam leo",
+          "못된 짓, 악행"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -1439,6 +1597,53 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR024"
+    },
+    {
+      "id": "GR145",
+      "pair": "prim-bambi",
+      "p": "10",
+      "ep": 2,
+      "part": 3,
+      "vid": "Imlc6ZShCPM",
+      "sec": 536,
+      "spk": "밤비 → 프림",
+      "th": "ถึงยังไงฉันก็มีแกดูแลอยู่ดีป่ะ",
+      "roman": "thǔeng yang-ngai chǎn kô mii kae duu-lae yùu dii pà",
+      "ko": "어떻게 되든 어차피 네가 날 챙겨 줄 거잖아, 안 그래?",
+      "vocab": [
+        [
+          "ดูแล",
+          "duu-lae",
+          "챙기다, 돌보다"
+        ],
+        [
+          "อยู่ดี",
+          "yùu dii",
+          "어차피 ~하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR146",
+      "pair": "prim-bambi",
+      "p": "01",
+      "ep": 2,
+      "part": 3,
+      "vid": "Imlc6ZShCPM",
+      "sec": 642,
+      "spk": "밤비 → 프림",
+      "th": "ฉันแค่อยากมีแกอยู่ในชีวิตฉันอ่ะ เรากลับมาคบกันนะปริม",
+      "roman": "chǎn khâe yàak mii kae yùu nai chii-wít chǎn à, rao klàp maa khóp kan ná prim",
+      "ko": "난 그저 내 삶에 네가 있었으면 좋겠어. 우리 다시 사귀자, 프림.",
+      "vocab": [
+        [
+          "กลับมาคบกัน",
+          "klàp maa khóp kan",
+          "다시 사귀다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "prim-min",
@@ -1555,6 +1760,32 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR028"
     },
     {
+      "id": "GR147",
+      "pair": "chacha-kornya",
+      "p": "16",
+      "ep": 3,
+      "part": 1,
+      "vid": "opRiJrRYbsY",
+      "sec": 251,
+      "spk": "꺼야 → 샤샤",
+      "th": "คนที่มากับเทสปลอม ๆ ไม่มีวันได้เจอคนจริงใจหรอก เพราะสิ่งที่เธอตามหามันก็แค่คนชั่วคราว ลองใช้ใจนำดูบ้าง",
+      "roman": "khon thîi maa kàp thêet ploom-ploom mâi mii wan dâi joe khon jing-jai ròok, phró sìng thîi thoe taam-hǎa man kô khâe khon chûa-khraao, loong chái jai nam duu bâang",
+      "ko": "가짜 취향으로 다가오는 사람한테선 진심인 사람을 절대 못 만나. 네가 찾는 건 잠깐 스쳐 갈 사람뿐이잖아. 가끔은 마음 가는 대로 해 봐.",
+      "vocab": [
+        [
+          "จริงใจ",
+          "jing-jai",
+          "진심이다"
+        ],
+        [
+          "ชั่วคราว",
+          "chûa-khraao",
+          "일시적인"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "chacha-kornya",
       "p": "11",
       "ep": 3,
@@ -1584,6 +1815,105 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR029"
+    },
+    {
+      "id": "GR148",
+      "pair": "min-praew",
+      "p": "16",
+      "ep": 3,
+      "part": 1,
+      "vid": "opRiJrRYbsY",
+      "sec": 358,
+      "spk": "프래우 → 민",
+      "th": "พี่มินคะ พี่กล้าเลิกกับแฟนทั้งที ลองทำอะไรใหม่ ๆ ดูบ้าง เชื่อหนูสิ พี่ทำได้",
+      "roman": "phîi min khá, phîi klâa lôek kàp faen tháng-thii, loong tham à-rai mài-mài duu bâang, chûea nǔu sì, phîi tham dâi",
+      "ko": "민 언니, 기왕 용기 내서 전 남친이랑 헤어졌잖아요. 새로운 것도 한번 시도해 봐요. 저 믿어요, 언니 할 수 있어요.",
+      "vocab": [
+        [
+          "ทั้งที",
+          "tháng-thii",
+          "기왕 ~한 김에"
+        ],
+        [
+          "ลองทำดู",
+          "loong tham duu",
+          "한번 해 보다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR149",
+      "pair": "prim-bambi",
+      "p": "21",
+      "ep": 3,
+      "part": 1,
+      "vid": "opRiJrRYbsY",
+      "sec": 509,
+      "spk": "밤비 → 프림",
+      "th": "ถ้าเป็นเรื่องแกเนี่ย ไม่ต้องเรียนฉันก็รู้หมดทุกอย่างอยู่แล้ว",
+      "roman": "thâa pen rûeang kae nîa, mâi tông rian chǎn kô rúu mòt thúk yàang yùu láeo",
+      "ko": "네 일이라면 굳이 배우지 않아도 난 원래 다 알고 있지.",
+      "vocab": [
+        [
+          "ไม่ต้องเรียน",
+          "mâi tông rian",
+          "배울 필요 없다"
+        ],
+        [
+          "รู้หมดทุกอย่าง",
+          "rúu mòt thúk yàang",
+          "모든 걸 다 알다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR150",
+      "pair": "chacha-kornya",
+      "p": "34",
+      "ep": 3,
+      "part": 1,
+      "vid": "opRiJrRYbsY",
+      "sec": 545,
+      "spk": "꺼야 → 샤샤",
+      "th": "ไม่ต้องมาสอนหรอก เรารู้ว่าต้องทำงานยังไง",
+      "roman": "mâi tông maa sǒon ròok, rao rúu wâa tông tham-ngaan yang-ngai",
+      "ko": "가르치려 들지 마. 일 어떻게 해야 하는지 나도 알아.",
+      "vocab": [
+        [
+          "สอน",
+          "sǒon",
+          "가르치다, 훈수 두다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR151",
+      "pair": "prim-bambi",
+      "p": "33",
+      "ep": 3,
+      "part": 1,
+      "vid": "opRiJrRYbsY",
+      "sec": 689,
+      "spk": "밤비 → 프림",
+      "th": "ถ่ายให้หน่อยไม่ได้เหรอ แกเป็นคนเดียวที่รู้มุมดี ๆ ของฉันเสมอเลยนะ",
+      "roman": "thàai hâi nòi mâi dâi rǒe, kae pen khon diao thîi rúu mum dii-dii khǒong chǎn sà-mǒe loei ná",
+      "ko": "사진 좀 찍어 주면 안 돼? 내 예쁜 각도를 늘 제일 잘 아는 건 너뿐이잖아.",
+      "vocab": [
+        [
+          "มุมดี ๆ",
+          "mum dii-dii",
+          "잘 나오는 각도"
+        ],
+        [
+          "เสมอ",
+          "sà-mǒe",
+          "언제나"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "prim-baipor",
@@ -1762,6 +2092,74 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR035"
     },
     {
+      "id": "GR152",
+      "pair": "chacha-kornya",
+      "p": "41",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 87,
+      "spk": "꺼야 → 샤샤",
+      "th": "ยังไงก็ขอบคุณสำหรับวันไนต์สแตนด์ครั้งแรกและครั้งเดียวในชีวิตแล้วกันนะ",
+      "roman": "yang-ngai kô khòop-khun sǎm-ràp wan-nái-sà-taen khráng râek láe khráng diao nai chii-wít láeo-kan ná",
+      "ko": "어쨌든 내 인생 처음이자 마지막 원나잇 스탠드 고마웠어.",
+      "vocab": [
+        [
+          "ครั้งแรกและครั้งเดียว",
+          "khráng râek láe khráng diao",
+          "처음이자 마지막"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR153",
+      "pair": "chacha-bambi",
+      "p": "10",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 152,
+      "spk": "밤비 → 샤샤",
+      "th": "ไม่ต้องห่วงนะ วันนี้จะไม่เรื่องมาก ถึงจะไม่ชอบหน้ากัน แต่ยังตั้งใจทำงานก็ดีแล้ว",
+      "roman": "mâi tông hùang ná, wan níi jà mâi rûeang mâak, thǔeng jà mâi chôop nâa kan, tàe yang tâng-jai tham-ngaan kô dii láeo",
+      "ko": "걱정 마, 오늘은 까다롭게 안 굴 거야. 서로 맘에 안 들어도 일만 열심히 하면 됐지.",
+      "vocab": [
+        [
+          "เรื่องมาก",
+          "rûeang mâak",
+          "까다롭다"
+        ],
+        [
+          "ไม่ชอบหน้า",
+          "mâi chôop nâa",
+          "꼴 보기 싫다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR154",
+      "pair": "prim-kornya",
+      "p": "01",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 205,
+      "spk": "꺼야 → 프림",
+      "th": "พี่กลับไปดีกับคุณแบมบี้แล้วเหรอ",
+      "roman": "phîi klàp pai dii kàp khun baem-bîi láeo rǒe",
+      "ko": "언니, 밤비 씨랑 다시 잘해보기로 한 거예요?",
+      "vocab": [
+        [
+          "กลับไปดีกัน",
+          "klàp pai dii kan",
+          "다시 화해하다·재결합하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-kornya",
       "p": "35",
       "ep": 3,
@@ -1793,6 +2191,32 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR036"
     },
     {
+      "id": "GR155",
+      "pair": "prim-kornya",
+      "p": "36",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 281,
+      "spk": "꺼야 → 프림",
+      "th": "ไม่ว่าจะยังไง พี่ก็ไม่มีทางเปิดใจให้หนูอยู่ดี เพราะไม่ว่าตอนนั้นหรือตอนนี้ พี่ก็มีเขาอยู่ในใจคนเดียวมาตลอด",
+      "roman": "mâi wâa jà yang-ngai, phîi kô mâi mii thaang pòet-jai hâi nǔu yùu dii, phró mâi wâa toon nán rǔe toon níi, phîi kô mii khǎo yùu nai jai khon diao maa tà-lòot",
+      "ko": "어떻게 되든 언니는 어차피 나한테 마음을 열 리 없잖아요. 그때나 지금이나 언니 마음속엔 줄곧 그 사람 한 명뿐이니까.",
+      "vocab": [
+        [
+          "เปิดใจ",
+          "pòet-jai",
+          "마음을 열다"
+        ],
+        [
+          "มาตลอด",
+          "maa tà-lòot",
+          "줄곧"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "min-praew",
       "p": "05",
       "ep": 3,
@@ -1817,6 +2241,152 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR037"
+    },
+    {
+      "id": "GR156",
+      "pair": "min-praew",
+      "p": "26",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 507,
+      "spk": "민 → 프래우",
+      "th": "ก็ดีนะ ไม่เคยรู้สึกอะไรแบบนี้มาก่อนเลย",
+      "roman": "kô dii ná, mâi khoei rúu-sùek à-rai bàep níi maa kòon loei",
+      "ko": "좋네. 이런 기분은 전에 한 번도 느껴 본 적이 없어.",
+      "vocab": [
+        [
+          "มาก่อนเลย",
+          "maa kòon loei",
+          "전에는 전혀"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR157",
+      "pair": "prim-bambi",
+      "p": "36",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 647,
+      "spk": "밤비 → 프림",
+      "th": "แกเป็นคนเดียวที่ยอมรับฉันได้ ไม่ว่าฉันจะสภาพแย่แค่ไหน ฉันจะทำให้แกมีความสุขอีกครั้งเองนะปริม",
+      "roman": "kae pen khon diao thîi yoom-ráp chǎn dâi, mâi wâa chǎn jà sà-phâap yâe khâe nǎi, chǎn jà tham hâi kae mii khwaam-sùk ìik khráng eeng ná prim",
+      "ko": "내가 아무리 망가진 모습이어도 받아 줄 수 있는 사람은 너뿐이야. 내가 다시 너를 행복하게 해 줄게, 프림.",
+      "vocab": [
+        [
+          "ยอมรับ",
+          "yoom-ráp",
+          "받아들이다"
+        ],
+        [
+          "อีกครั้ง",
+          "ìik khráng",
+          "다시 한번"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR158",
+      "pair": "chacha-kornya",
+      "p": "05",
+      "ep": 3,
+      "part": 4,
+      "vid": "t-0CyIwwX80",
+      "sec": 751,
+      "spk": "꺼야 ↔ 샤샤",
+      "th": "ยังสนใจเป็นมากกว่าวันไนต์ป่ะ / เราจะให้เป็นอะไรล่ะ / เฟรนด์วิธเบเนฟิตไหมล่ะ ไม่ผูกมัด ไม่ต้องมีความรู้สึก",
+      "roman": "yang sǒn-jai pen mâak kwàa wan-nái pà / rao jà hâi pen à-rai lâ / freen wít bee-nee-fìt mǎi lâ, mâi phùuk-mát, mâi tông mii khwaam rúu-sùek",
+      "ko": "아직도 원나잇 이상으로 만날 생각 있어? / 무슨 사이가 되자는 건데? / 프렌즈 위드 베네핏 어때? 구속 없고, 감정 넣을 필요도 없고.",
+      "vocab": [
+        [
+          "ผูกมัด",
+          "phùuk-mát",
+          "구속하다, 얽매다"
+        ],
+        [
+          "ความรู้สึก",
+          "khwaam rúu-sùek",
+          "감정"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR159",
+      "pair": "prim-bambi",
+      "p": "07",
+      "ep": 4,
+      "part": 1,
+      "vid": "daXnghV3VeU",
+      "sec": 237,
+      "spk": "밤비 → 프림",
+      "th": "ตอนนั้นแกเคยบอกฉันว่าแกอยากทำงานมีเงินเยอะ ๆ จะได้เลือกซื้อแผ่นเสียงแบบไม่ต้องคิดเลย",
+      "roman": "toon nán kae khoei bòok chǎn wâa kae yàak tham-ngaan mii ngoen yóe-yóe, jà dâi lûeak súe phàen-sǐang bàep mâi tông khít loei",
+      "ko": "그때 네가 나한테 그랬잖아. 일해서 돈 많이 벌고 싶다고, 그래야 고민 안 하고 LP판 마음껏 살 수 있다고.",
+      "vocab": [
+        [
+          "แผ่นเสียง",
+          "phàen-sǐang",
+          "LP판, 레코드판"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR160",
+      "pair": "prim-bambi",
+      "p": "21",
+      "ep": 4,
+      "part": 1,
+      "vid": "daXnghV3VeU",
+      "sec": 278,
+      "spk": "프림 → 밤비",
+      "th": "ยังไม่ใช่แฟนนะ นี่แค่โอกาส ดูพฤติกรรมไปก่อน อย่าเพิ่งดีใจไป",
+      "roman": "yang mâi châi faen ná, nîi khâe oo-kàat, duu phrúet-tì-kam pai kòon, yàa phôeng dii-jai pai",
+      "ko": "아직 애인 아니야, 이건 그냥 기회일 뿐이야. 일단 네 행동 지켜볼 거니까 벌써 좋아하지 마.",
+      "vocab": [
+        [
+          "พฤติกรรม",
+          "phrúet-tì-kam",
+          "행동, 태도"
+        ],
+        [
+          "ดีใจ",
+          "dii-jai",
+          "기뻐하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR161",
+      "pair": "chacha-kornya",
+      "p": "07",
+      "ep": 4,
+      "part": 1,
+      "vid": "daXnghV3VeU",
+      "sec": 369,
+      "spk": "샤샤 → 꺼야",
+      "th": "เอามาเป็นแปรงประจำของเธอก็ได้นะ วันหลังมาจะได้ใช้อันเดิม",
+      "roman": "ao maa pen praeng prà-jam khǒong thoe kô dâi ná, wan lǎng maa jà dâi chái an doem",
+      "ko": "네 전용 칫솔로 써도 돼. 다음에 또 오면 쓰던 거 그대로 쓰면 되잖아.",
+      "vocab": [
+        [
+          "แปรงประจำ",
+          "praeng prà-jam",
+          "전용 칫솔"
+        ],
+        [
+          "วันหลัง",
+          "wan lǎng",
+          "다음에"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "chacha-kornya",
@@ -1845,6 +2415,27 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR038"
     },
     {
+      "id": "GR162",
+      "pair": "chacha-kornya",
+      "p": "21",
+      "ep": 4,
+      "part": 1,
+      "vid": "daXnghV3VeU",
+      "sec": 540,
+      "spk": "샤샤 → 꺼야",
+      "th": "ก็บอกแล้วไง จริง ๆ เราเป็นคนน่ารักอยู่แล้ว",
+      "roman": "kô bòok láeo ngai, jing-jing rao pen khon nâa-rák yùu láeo",
+      "ko": "말했잖아, 난 원래 사랑스러운 사람이라고.",
+      "vocab": [
+        [
+          "บอกแล้วไง",
+          "bòok láeo ngai",
+          "말했잖아"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "chacha-kornya",
       "p": "22",
       "ep": 4,
@@ -1869,6 +2460,32 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR039"
+    },
+    {
+      "id": "GR163",
+      "pair": "prim-bambi",
+      "p": "08",
+      "ep": 4,
+      "part": 1,
+      "vid": "daXnghV3VeU",
+      "sec": 654,
+      "spk": "프림 → 밤비",
+      "th": "ฉันว่าไปโรงพยาบาลให้หมอเช็กดูดีกว่า เผื่อเป็นเยอะอ่ะ จะฝืนทำไม เดี๋ยวฉันพาไปเอง",
+      "roman": "chǎn wâa pai roong-phá-yaa-baan hâi mǒo chék duu dii kwàa, phùea pen yóe à, jà fǔen tham-mai, dǐao chǎn phaa pai eeng",
+      "ko": "병원 가서 의사한테 확인받는 게 낫겠어, 많이 다쳤을지도 모르잖아. 왜 억지로 참아, 내가 데려다줄게.",
+      "vocab": [
+        [
+          "เผื่อ",
+          "phùea",
+          "혹시 ~할까 봐"
+        ],
+        [
+          "ฝืน",
+          "fǔen",
+          "억지로 참다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -1952,6 +2569,131 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR042"
+    },
+    {
+      "id": "GR164",
+      "pair": "min-praew",
+      "p": "41",
+      "ep": 4,
+      "part": 3,
+      "vid": "NNTN8XnDzhw",
+      "sec": 85,
+      "spk": "프래우 ↔ 민",
+      "th": "พี่มิน แพรวขอบคุณสำหรับงานนี้นะ ช่วยชีวิตแพรวเลย / ไม่เป็นไร เดี๋ยวดังกว่านี้จะค่าตัวแพง ต้องรีบจ้าง",
+      "roman": "phîi min, phraeo khòop-khun sǎm-ràp ngaan níi ná, chûai chii-wít phraeo loei / mâi pen rai, dǐao dang kwàa níi jà khâa-tua phaeng, tông rîip jâang",
+      "ko": "민 언니, 이 일 줘서 고마워요. 완전 살려 줬어요. / 괜찮아, 더 유명해지면 몸값 비싸질 테니 빨리 섭외해야지.",
+      "vocab": [
+        [
+          "ช่วยชีวิต",
+          "chûai chii-wít",
+          "목숨을 구하다, 큰 도움이 되다"
+        ],
+        [
+          "ค่าตัวแพง",
+          "khâa-tua phaeng",
+          "출연료·몸값이 비싸다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR165",
+      "pair": "chacha-kornya",
+      "p": "08",
+      "ep": 4,
+      "part": 3,
+      "vid": "NNTN8XnDzhw",
+      "sec": 579,
+      "spk": "꺼야 → 프림",
+      "th": "ไม่ดีกว่าพี่ วันนี้ไม่มีอะไรให้ฉลอง ยินดีด้วยนะคะ",
+      "roman": "mâi dii kwàa phîi, wan níi mâi mii à-rai hâi chà-lǒong, yin-dii dûai ná khá",
+      "ko": "안 가는 게 낫겠어요 언니. 오늘은 축하할 일이 없네요. 축하드려요.",
+      "vocab": [
+        [
+          "ฉลอง",
+          "chà-lǒong",
+          "축하하다"
+        ],
+        [
+          "ยินดีด้วย",
+          "yin-dii dûai",
+          "축하해요"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR166",
+      "pair": "prim-bambi",
+      "p": "13",
+      "ep": 4,
+      "part": 3,
+      "vid": "NNTN8XnDzhw",
+      "sec": 635,
+      "spk": "프림 → 밤비",
+      "th": "ทำไมแกทำแบบนี้ ฉันยังไม่ได้ตกลงอะไรกับแกเลยนะ",
+      "roman": "tham-mai kae tham bàep níi, chǎn yang mâi dâi tòk-long à-rai kàp kae loei ná",
+      "ko": "왜 이렇게 멋대로 굴어? 나 아직 너랑 아무것도 합의한 적 없잖아.",
+      "vocab": [
+        [
+          "ตกลง",
+          "tòk-long",
+          "합의하다, 동의하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR167",
+      "pair": "prim-bambi",
+      "p": "34",
+      "ep": 4,
+      "part": 3,
+      "vid": "NNTN8XnDzhw",
+      "sec": 681,
+      "spk": "프림 → 밤비",
+      "th": "แต่ไม่ใช่ด้วยวิธีแบบนี้ไง ฉันทำด้วยตัวเองได้ ไม่ต้องยืมมือคนอื่น",
+      "roman": "tàe mâi châi dûai wí-thii bàep níi ngai, chǎn tham dûai tua-eeng dâi, mâi tông yuem mue khon ùen",
+      "ko": "하지만 이런 방식은 아니지. 나 혼자 힘으로도 해낼 수 있어, 남의 손 빌릴 필요 없어.",
+      "vocab": [
+        [
+          "ด้วยตัวเอง",
+          "dûai tua-eeng",
+          "스스로의 힘으로"
+        ],
+        [
+          "ยืมมือ",
+          "yuem mue",
+          "손을 빌리다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR168",
+      "pair": "prim-bambi",
+      "p": "26",
+      "ep": 4,
+      "part": 3,
+      "vid": "NNTN8XnDzhw",
+      "sec": 706,
+      "spk": "프림 → 밤비",
+      "th": "แกไม่เคยทำเพื่อฉันเลยแบมบี้ แกทำเพื่อตัวเองเหมือนเดิม",
+      "roman": "kae mâi khoei tham phûea chǎn loei baem-bîi, kae tham phûea tua-eeng mǔean doem",
+      "ko": "넌 단 한 번도 날 위해서 한 적이 없어, 밤비. 예전이랑 똑같이 네 자신만 생각하잖아.",
+      "vocab": [
+        [
+          "เพื่อตัวเอง",
+          "phûea tua-eeng",
+          "자기 자신을 위해"
+        ],
+        [
+          "เหมือนเดิม",
+          "mǔean doem",
+          "예전 그대로"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -2063,6 +2805,79 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR046"
     },
     {
+      "id": "GR169",
+      "pair": "prim-bambi",
+      "p": "07",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 96,
+      "spk": "밤비 → 프림",
+      "th": "ฉันไม่โกรธแกหรอก ฉันชอบเห็นแกมีความสุขอยู่แล้ว ไปทำงานเถอะ ตั้งใจนะ จะได้รีบมา",
+      "roman": "chǎn mâi kròot kae ròok, chǎn chôop hěn kae mii khwaam-sùk yùu láeo, pai tham-ngaan thòe, tâng-jai ná, jà dâi rîip maa",
+      "ko": "화 안 났어. 네가 행복해하는 걸 보는 게 원래 좋잖아. 얼른 일하러 가, 열심히 해서 빨리 와.",
+      "vocab": [
+        [
+          "ตั้งใจ",
+          "tâng-jai",
+          "열심히 하다"
+        ],
+        [
+          "รีบมา",
+          "rîip maa",
+          "서둘러 오다"
+        ]
+      ],
+      "note": "대학 시절 생일 회상 장면."
+    },
+    {
+      "id": "GR170",
+      "pair": "prim-bambi",
+      "p": "20",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 188,
+      "spk": "밤비 → 프림",
+      "th": "ฉันก็อยากเป็นคนแรกที่แกเลือกอ่ะ ฉันก็อยากเป็นคนแรกที่แกคิดถึง",
+      "roman": "chǎn kô yàak pen khon râek thîi kae lûeak à, chǎn kô yàak pen khon râek thîi kae khít-thǔeng",
+      "ko": "나도 네가 제일 먼저 선택하는 사람이 되고 싶어. 네가 제일 먼저 떠올리는 사람이 되고 싶다고.",
+      "vocab": [
+        [
+          "คนแรก",
+          "khon râek",
+          "첫 번째 사람"
+        ],
+        [
+          "คิดถึง",
+          "khít-thǔeng",
+          "떠올리다, 보고 싶다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR171",
+      "pair": "prim-bambi",
+      "p": "37",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 240,
+      "spk": "밤비 → 프림",
+      "th": "อย่าฝืนเลยปริม ฉันไม่อยากเป็นตัวถ่วงแกแล้วอ่ะ",
+      "roman": "yàa fǔen loei prim, chǎn mâi yàak pen tua-thùang kae láeo à",
+      "ko": "억지로 버티지 마 프림. 나 더 이상 네 발목 잡는 짐이 되고 싶지 않아.",
+      "vocab": [
+        [
+          "ตัวถ่วง",
+          "tua-thùang",
+          "짐, 발목 잡는 존재"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-bambi",
       "p": "11",
       "ep": 5,
@@ -2094,6 +2909,48 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR047"
     },
     {
+      "id": "GR172",
+      "pair": "chacha-kornya",
+      "p": "21",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 555,
+      "spk": "샤샤 → 꺼야",
+      "th": "ได้สิคะ เราเชื่อฟังคนสไตล์ลิสต์อยู่แล้ว",
+      "roman": "dâi sì khá, rao chûea-fang khon sà-tai-lít yùu láeo",
+      "ko": "물론이지, 난 원래 스타일리스트 말을 잘 듣거든.",
+      "vocab": [
+        [
+          "เชื่อฟัง",
+          "chûea-fang",
+          "말을 잘 듣다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR173",
+      "pair": "chacha-kornya",
+      "p": "41",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 570,
+      "spk": "샤샤 → 꺼야",
+      "th": "จะไม่ขอบคุณเราหน่อยเหรอที่หางานเงินเยอะให้แบบเนี้ย",
+      "roman": "jà mâi khòop-khun rao nòi rǒe thîi hǎa ngaan ngoen yóe hâi bàep nía",
+      "ko": "이렇게 돈 많이 주는 일 잡아 줬는데 고맙다는 말 한마디 안 해?",
+      "vocab": [
+        [
+          "หางาน",
+          "hǎa ngaan",
+          "일을 구해 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "min-praew",
       "p": "19",
       "ep": 5,
@@ -2118,6 +2975,27 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR048"
+    },
+    {
+      "id": "GR174",
+      "pair": "min-praew",
+      "p": "47",
+      "ep": 5,
+      "part": 1,
+      "vid": "_lRj0osHCS0",
+      "sec": 751,
+      "spk": "프래우 → 친구",
+      "th": "ไม่เป็นไรหรอก กูว่ากูชอบเขาอ่ะ คงถอนตัวไม่ได้แล้วแหละ",
+      "roman": "mâi pen rai ròok, kuu wâa kuu chôop khǎo à, khong thǒon tua mâi dâi láeo làe",
+      "ko": "괜찮아. 나 그 언니 좋아하는 것 같아. 이제 발 빼긴 틀렸어.",
+      "vocab": [
+        [
+          "ถอนตัว",
+          "thǒon tua",
+          "발을 빼다, 물러나다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "prim-bambi",
@@ -2437,6 +3315,95 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR060"
     },
     {
+      "id": "GR175",
+      "pair": "prim-bambi",
+      "p": "20",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 96,
+      "spk": "밤비 → 프림",
+      "th": "งั้นฉันขอทำเบรกฟาสต์ให้แกนะ เมื่อคืนแกดูแลฉันแล้ว ฉันอยากดูแลแกบ้าง",
+      "roman": "ngán chǎn khǒo tham brêek-fáat hâi kae ná, mûea khuen kae duu-lae chǎn láeo, chǎn yàak duu-lae kae bâang",
+      "ko": "그럼 내가 아침 만들어 줄게. 어젯밤 네가 날 챙겨 줬으니, 나도 널 챙겨 주고 싶어.",
+      "vocab": [
+        [
+          "ดูแล",
+          "duu-lae",
+          "챙기다, 돌보다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR176",
+      "pair": "prim-min",
+      "p": "09",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 210,
+      "spk": "프림 → 민",
+      "th": "ให้เกียรติน้องเขาหน่อยดิ ต้องชัดเจนกับเขาหน่อยสิ",
+      "roman": "hâi kìat nóong khǎo nòi dì, tông chát-jeen kàp khǎo nòi sì",
+      "ko": "동생 좀 존중해 줘. 관계를 확실하게 해 줘야지.",
+      "vocab": [
+        [
+          "ให้เกียรติ",
+          "hâi kìat",
+          "존중하다"
+        ],
+        [
+          "ชัดเจน",
+          "chát-jeen",
+          "확실하다, 분명하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR177",
+      "pair": "chacha-kornya",
+      "p": "27",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 413,
+      "spk": "샤샤 → 꺼야",
+      "th": "ไม่เป็นไร เดี๋ยวเราช่วยเธอเอง เธอจะได้มีเวลาเคลียร์กับเราไง",
+      "roman": "mâi pen rai, dǐao rao chûai thoe eeng, thoe jà dâi mii wee-laa khlia kàp rao ngai",
+      "ko": "괜찮아, 내가 도와줄게. 그래야 나랑 오해 풀 시간이 생기지.",
+      "vocab": [
+        [
+          "เคลียร์",
+          "khlia",
+          "오해를 풀다, 정리하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR178",
+      "pair": "chacha-kornya",
+      "p": "49",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 513,
+      "spk": "샤샤 → 꺼야",
+      "th": "ความปากแข็งของเธอก็น่าจะที่สุดเหมือนกัน",
+      "roman": "khwaam pàak-khǎeng khǒong thoe kô nâa jà thîi-sùt mǔean-kan",
+      "ko": "네가 고집 세고 솔직하지 못한 것도 아마 최고일걸.",
+      "vocab": [
+        [
+          "ปากแข็ง",
+          "pàak-khǎeng",
+          "입이 무겁다, 솔직히 인정 안 하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "chacha-kornya",
       "p": "23",
       "ep": 6,
@@ -2461,6 +3428,53 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR061"
+    },
+    {
+      "id": "GR179",
+      "pair": "prim-bambi",
+      "p": "01",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 613,
+      "spk": "밤비 → 의사",
+      "th": "น่าจะเพราะกลับมาคบกับแฟนเก่าค่ะ รู้สึกกลับมาสนุกกับชีวิต อยากทำนู่นทำนี่เต็มไปหมดเลยค่ะ",
+      "roman": "nâa jà phró klàp maa khóp kàp faen kào khâ, rúu-sùek klàp maa sà-nùk kàp chii-wít, yàak tham nûun tham nîi tem pai mòt loei khâ",
+      "ko": "전 애인과 다시 만나기 시작해서인 것 같아요. 삶이 다시 즐거워지고 이것저것 해 보고 싶은 게 가득해요.",
+      "vocab": [
+        [
+          "แฟนเก่า",
+          "faen kào",
+          "전 애인"
+        ],
+        [
+          "สนุกกับชีวิต",
+          "sà-nùk kàp chii-wít",
+          "삶을 즐기다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR180",
+      "pair": "min-praew",
+      "p": "50",
+      "ep": 6,
+      "part": 1,
+      "vid": "k12AcnpEt68",
+      "sec": 749,
+      "spk": "프래우 → 민",
+      "th": "หลงนึกว่าแพรวทำอะไรให้พี่ร้องไห้ซะอีก แพรวมีแต่อยากจะทำให้พี่ยิ้มได้ไหมล่ะ",
+      "roman": "lǒng núek wâa phraeo tham à-rai hâi phîi róong-hâi sá ìik, phraeo mii tàe yàak jà tham hâi phîi yím dâi mǎi lâ",
+      "ko": "내가 뭐 잘못해서 언니가 우는 줄 알고 깜짝 놀랐잖아. 난 언니를 웃게 해 주고 싶은 마음뿐인데.",
+      "vocab": [
+        [
+          "หลงนึกว่า",
+          "lǒng núek wâa",
+          "착각하고 ~인 줄 알다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -2567,6 +3581,95 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR065"
     },
     {
+      "id": "GR181",
+      "pair": "prim-bambi",
+      "p": "42",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 70,
+      "spk": "프림 ↔ 밤비",
+      "th": "สัญญาว่าจะไม่หนีหายไปไหนอีก / ไม่ไปไหนแล้ว อยู่กับแกนี่แหละ",
+      "roman": "sǎn-yaa wâa jà mâi nǐi hǎai pai nǎi ìik / mâi pai nǎi láeo, yùu kàp kae nîi làe",
+      "ko": "다시는 어디로도 도망쳐 사라지지 않겠다고 약속해. / 어디도 안 가, 네 곁에 있을 거야.",
+      "vocab": [
+        [
+          "หนีหายไป",
+          "nǐi hǎai pai",
+          "도망쳐 사라지다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR182",
+      "pair": "chacha-kornya",
+      "p": "41",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 186,
+      "spk": "프림 → 샤샤",
+      "th": "ถ้ามีอะไรให้ช่วยอ่ะก็บอกนะ แล้วก็วันนี้ขอบคุณมาก",
+      "roman": "thâa mii à-rai hâi chûai à kô bòok ná, láeo kô wan níi khòop-khun mâak",
+      "ko": "도울 일 있으면 언제든 말해 줘. 그리고 오늘 정말 고마웠어.",
+      "vocab": [
+        [
+          "มีอะไรให้ช่วย",
+          "mii à-rai hâi chûai",
+          "도울 일이 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR183",
+      "pair": "min-praew",
+      "p": "34",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 285,
+      "spk": "프래우 ↔ 민",
+      "th": "ถ้ามันทำอะไรพี่นะ เจอแพรวแน่ / ใจเย็น ไม่ต้องห่วง พี่รู้ว่าพี่ต้องจัดการกับมันยังไง",
+      "roman": "thâa man tham à-rai phîi ná, joe phraeo nâe / jai-yen, mâi tông hùang, phîi rúu wâa phîi tông jàt-kaan kàp man yang-ngai",
+      "ko": "그 인간이 언니한테 무슨 짓이라도 하면 나한테 죽어요. / 진정해, 걱정 마. 내가 어떻게 처리해야 할지 다 알아.",
+      "vocab": [
+        [
+          "ใจเย็น",
+          "jai-yen",
+          "진정하다"
+        ],
+        [
+          "จัดการ",
+          "jàt-kaan",
+          "처리하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR184",
+      "pair": "prim-bambi",
+      "p": "16",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 428,
+      "spk": "밤비 → 프림",
+      "th": "แกยังให้โอกาสฉันได้เลย ทำไมไม่ลองให้โอกาสพ่อเขาดูหน่อยล่ะ",
+      "roman": "kae yang hâi oo-kàat chǎn dâi loei, tham-mai mâi loong hâi oo-kàat phôo khǎo duu nòi lâ",
+      "ko": "너 나한테도 기회를 줬잖아. 아버지께도 한번 기회를 드려 보는 건 어때?",
+      "vocab": [
+        [
+          "ให้โอกาส",
+          "hâi oo-kàat",
+          "기회를 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-bambi",
       "p": "33",
       "ep": 6,
@@ -2591,6 +3694,53 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR066"
+    },
+    {
+      "id": "GR185",
+      "pair": "prim-bambi",
+      "p": "47",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 528,
+      "spk": "프림 → 밤비",
+      "th": "ฉันไม่มีทางเบื่อแกหรอก คบกับแกนะ ฉันเดาไม่ได้เลยว่าแกจะมาแบบไหน",
+      "roman": "chǎn mâi mii thaang bùea kae ròok, khóp kàp kae ná, chǎn dao mâi dâi loei wâa kae jà maa bàep nǎi",
+      "ko": "네가 질릴 리가 없잖아. 너랑 사귀면 다음에 어떻게 나올지 도무지 예측이 안 되거든.",
+      "vocab": [
+        [
+          "เบื่อ",
+          "bùea",
+          "질리다, 지루하다"
+        ],
+        [
+          "เดาไม่ได้",
+          "dao mâi dâi",
+          "짐작할 수 없다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR186",
+      "pair": "chacha-kornya",
+      "p": "42",
+      "ep": 6,
+      "part": 3,
+      "vid": "dNGHfOxoXpE",
+      "sec": 617,
+      "spk": "샤샤 → 꺼야",
+      "th": "คืนนี้เราขอนอนบ้านเธอได้ป่ะ นี่เราสัญญาเลยนะว่าเราจะไม่แตะต้องเธอเลย",
+      "roman": "khuen níi rao khǒo noon bâan thoe dâi pà, nîi rao sǎn-yaa loei ná wâa rao jà mâi tàe-tông thoe loei",
+      "ko": "오늘 밤 네 집에서 자도 돼? 절대 손끝 하나 안 건드리겠다고 약속할게.",
+      "vocab": [
+        [
+          "แตะต้อง",
+          "tàe-tông",
+          "건드리다, 손대다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -3002,6 +4152,105 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR080"
     },
     {
+      "id": "GR187",
+      "pair": "chacha-kornya",
+      "p": "42",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 108,
+      "spk": "샤샤 → 꺼야",
+      "th": "โอเค เราสัญญาว่าเราจะกวนตีนให้น้อยลง",
+      "roman": "oo-khee, rao sǎn-yaa wâa rao jà kuan-tiin hâi nóoi long",
+      "ko": "알았어, 앞으로 덜 깐족거리겠다고 약속할게.",
+      "vocab": [
+        [
+          "กวนตีน",
+          "kuan-tiin",
+          "깐족거리다, 약 올리다(구어)"
+        ],
+        [
+          "น้อยลง",
+          "nóoi long",
+          "줄어들다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR188",
+      "pair": "prim-bambi",
+      "p": "43",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 215,
+      "spk": "프림 → 밤비",
+      "th": "ที่ฉันต้องขยันทำออฟฟิศให้ประสบความสำเร็จ เพราะฉันอยากให้เขารู้ไงว่าต่อให้ไม่มีเขา พวกฉันก็อยู่กันได้สบาย",
+      "roman": "thîi chǎn tông khà-yǎn tham óof-fít hâi prà-sòp khwaam sǎm-rèt, phró chǎn yàak hâi khǎo rúu ngai wâa tòo hâi mâi mii khǎo, phûak chǎn kô yùu kan dâi sà-baai",
+      "ko": "내가 악착같이 회사를 성공시키려는 건, 아빠가 없어도 우리끼리 얼마든지 잘 산다는 걸 보여 주고 싶어서야.",
+      "vocab": [
+        [
+          "ประสบความสำเร็จ",
+          "prà-sòp khwaam sǎm-rèt",
+          "성공하다"
+        ],
+        [
+          "อยู่ได้สบาย",
+          "yùu dâi sà-baai",
+          "거뜬히 잘 살다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR189",
+      "pair": "prim-bambi",
+      "p": "44",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 325,
+      "spk": "밤비 → 프림",
+      "th": "ตั้งแต่คบกับแกมา ฉันเคยมาบ้านแกแค่ครั้งเดียวเอง ฉันคบแกที่แกเป็นแกไง",
+      "roman": "tâng-tàe khóp kàp kae maa, chǎn khoei maa bâan kae khâe khráng diao eeng, chǎn khóp kae thîi kae pen kae ngai",
+      "ko": "너랑 사귄 이래로 네 집에 온 건 딱 한 번뿐이잖아. 난 네 조건이 아니라 너 자체를 보고 사귀는 거야.",
+      "vocab": [
+        [
+          "ที่แกเป็นแก",
+          "thîi kae pen kae",
+          "너 있는 그대로"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR190",
+      "pair": "chacha-kornya",
+      "p": "02",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 558,
+      "spk": "꺼야 → 샤샤",
+      "th": "จะให้พูดอีกกี่รอบ เราไม่อยากให้ชีวิตวุ่นวายไปมากกว่านี้",
+      "roman": "jà hâi phûut ìik kìi rôop, rao mâi yàak hâi chii-wít wûn-waai pai mâak kwàa níi",
+      "ko": "몇 번을 더 말해야 해? 내 인생이 지금보다 더 복잡해지는 건 싫어.",
+      "vocab": [
+        [
+          "กี่รอบ",
+          "kìi rôop",
+          "몇 번"
+        ],
+        [
+          "วุ่นวาย",
+          "wûn-waai",
+          "복잡하다, 어지럽다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "chacha-kornya",
       "p": "19",
       "ep": 7,
@@ -3033,6 +4282,53 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR081"
     },
     {
+      "id": "GR191",
+      "pair": "prim-bambi",
+      "p": "36",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 737,
+      "spk": "프림 → 밤비",
+      "th": "ไม่ว่าจะทุกข์หรือว่าสุข ก็มีแกอยู่ในเรื่องราวของฉันตลอดนะ",
+      "roman": "mâi wâa jà thúk rǔe wâa sùk, kô mii kae yùu nai rûeang-raao khǒong chǎn tà-lòot ná",
+      "ko": "힘들 때나 행복할 때나 내 이야기 속엔 언제나 네가 있어.",
+      "vocab": [
+        [
+          "ทุกข์หรือสุข",
+          "thúk rǔe sùk",
+          "괴로움이나 기쁨"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR192",
+      "pair": "prim-bambi",
+      "p": "41",
+      "ep": 7,
+      "part": 3,
+      "vid": "OyghV4SB9xk",
+      "sec": 785,
+      "spk": "밤비 → 프림",
+      "th": "ของที่แกให้อ่ะ มันไม่ได้เกี่ยวกับราคาหรอก แต่มันมีค่าเพราะว่าแกนึกถึงฉันนะ",
+      "roman": "khǒong thîi kae hâi à, man mâi dâi kìao kàp raa-khaa ròok, tàe man mii khâa phró-wâa kae núek-thǔeng chǎn ná",
+      "ko": "네가 준 선물은 가격이 중요한 게 아니야. 네가 나를 생각해 줬다는 데 가치가 있는 거지.",
+      "vocab": [
+        [
+          "มีค่า",
+          "mii khâa",
+          "가치가 있다"
+        ],
+        [
+          "นึกถึง",
+          "núek-thǔeng",
+          "떠올리다, 생각하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-bambi",
       "p": "24",
       "ep": 7,
@@ -3057,6 +4353,152 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR082"
+    },
+    {
+      "id": "GR193",
+      "pair": "min-praew",
+      "p": "09",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 83,
+      "spk": "프래우 → 민",
+      "th": "เป็นแฟนกันมันก็ต้องดูแลกันและกันสิ จะให้พี่ดูแลฝ่ายเดียวได้ไง",
+      "roman": "pen faen kan man kô tông duu-lae kan láe kan sì, jà hâi phîi duu-lae fàai diao dâi ngai",
+      "ko": "사귀는 사이면 서로 챙겨 줘야죠. 어떻게 언니 혼자만 챙기게 둬요?",
+      "vocab": [
+        [
+          "กันและกัน",
+          "kan láe kan",
+          "서로"
+        ],
+        [
+          "ฝ่ายเดียว",
+          "fàai diao",
+          "한쪽만"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR194",
+      "pair": "min-praew",
+      "p": "25",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 169,
+      "spk": "프래우 → 민",
+      "th": "อย่าให้มันนานเกินไปแล้วกันพี่ ตอนนี้เหมือนแฟนเก็บเลย",
+      "roman": "yàa hâi man naan koen pai láeo-kan phîi, toon níi mǔean faen kèp loei",
+      "ko": "너무 오래 끌진 마세요 언니. 지금은 꼭 숨겨 둔 애인 같잖아요.",
+      "vocab": [
+        [
+          "นานเกินไป",
+          "naan koen pai",
+          "너무 오래되다"
+        ],
+        [
+          "แฟนเก็บ",
+          "faen kèp",
+          "숨겨 둔 애인"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR195",
+      "pair": "prim-bambi",
+      "p": "20",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 251,
+      "spk": "프림 → 밤비",
+      "th": "ฉันอยากให้แกทำฝันแกเป็นจริง เหมือนที่แกคอยสนับสนุนให้ฉันจนเปิดโปรดักชันได้นี่ไง",
+      "roman": "chǎn yàak hâi kae tham fǎn kae pen jing, mǔean thîi kae khooi sà-nàp-sà-nǔn hâi chǎn jon pòet proo-dák-chân dâi nîi ngai",
+      "ko": "네가 내 회사 차릴 때까지 응원해 줬던 것처럼, 나도 네가 네 꿈을 꼭 이루길 바라.",
+      "vocab": [
+        [
+          "ทำฝันเป็นจริง",
+          "tham fǎn pen jing",
+          "꿈을 이루다"
+        ],
+        [
+          "สนับสนุน",
+          "sà-nàp-sà-nǔn",
+          "지지하다, 응원하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR196",
+      "pair": "chacha-kornya",
+      "p": "20",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 670,
+      "spk": "샤샤 → 꺼야",
+      "th": "ก็แค่อยากมีฟีลนี้บ้าง คนที่ทะเลาะกันเรื่องไร้สาระ",
+      "roman": "kô khâe yàak mii fiiu níi bâang, khon thîi thá-ló kan rûeang rái-sǎa-rà",
+      "ko": "나도 가끔은 이런 기분 느껴 보고 싶어. 사소한 걸로 티격태격할 수 있는 사람.",
+      "vocab": [
+        [
+          "ไร้สาระ",
+          "rái-sǎa-rà",
+          "시시하다, 사소하다"
+        ],
+        [
+          "ทะเลาะกัน",
+          "thá-ló kan",
+          "다투다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR197",
+      "pair": "chacha-kornya",
+      "p": "33",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 780,
+      "spk": "샤샤 ↔ 꺼야",
+      "th": "ช่วยลืมกฎไปก่อนไม่ได้เหรอ / ไม่ได้",
+      "roman": "chûai luem kòt pai kòon mâi dâi rǒe / mâi dâi",
+      "ko": "규칙 좀 잠깐 잊어 주면 안 돼? / 안 돼.",
+      "vocab": [
+        [
+          "ลืมกฎ",
+          "luem kòt",
+          "규칙을 잊다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR198",
+      "pair": "prim-min",
+      "p": "29",
+      "ep": 7,
+      "part": 4,
+      "vid": "0tUsxpxGgoI",
+      "sec": 922,
+      "spk": "민 → 민 엄마",
+      "th": "มินไม่เห็นว่าโกจูเขาจะทำใครเดือดร้อนเลย ทำงานก็เก่ง รวยจะตาย",
+      "roman": "min mâi hěn wâa koo-juu khǎo jà tham khrai dùeat-róon loei, tham-ngaan kô kèng, ruai jà taai",
+      "ko": "고모가 누구한테 피해 준 것도 없잖아요. 일도 잘하고 돈도 엄청 잘 버시는데.",
+      "vocab": [
+        [
+          "เดือดร้อน",
+          "dùeat-róon",
+          "피해를 입다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "prim-baipor",
@@ -3204,6 +4646,53 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR087"
     },
     {
+      "id": "GR199",
+      "pair": "chacha-kornya",
+      "p": "44",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 175,
+      "spk": "샤샤 → 꺼야",
+      "th": "เราก็เป็นของเราแบบนี้มาตั้งนานแล้วอ่ะ",
+      "roman": "rao kô pen khǒong rao bàep níi maa tâng naan láeo à",
+      "ko": "난 원래 오래전부터 이런 사람이었어.",
+      "vocab": [
+        [
+          "ตั้งนานแล้ว",
+          "tâng naan láeo",
+          "오래전부터"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR200",
+      "pair": "chacha-kris",
+      "p": "26",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 294,
+      "spk": "크리스 → 샤샤",
+      "th": "แกนี่เบื่อง่ายไม่เปลี่ยนเลยนะ เอาชนะได้แล้วก็ทิ้ง",
+      "roman": "kae nîi bùea ngâai mâi plìan loei ná, ao chá-ná dâi láeo kô thíng",
+      "ko": "넌 쉽게 질리는 게 하나도 안 변했네. 손에 넣고 나면 바로 버리잖아.",
+      "vocab": [
+        [
+          "เบื่อง่าย",
+          "bùea ngâai",
+          "쉽게 질리다"
+        ],
+        [
+          "เอาชนะ",
+          "ao chá-ná",
+          "이기다, 정복하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "chacha-kris",
       "p": "33",
       "ep": 8,
@@ -3228,6 +4717,126 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR088"
+    },
+    {
+      "id": "GR201",
+      "pair": "prim-min",
+      "p": "02",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 396,
+      "spk": "프림 → 민",
+      "th": "เป็นกูกูก็หนอยนะเว้ย คบกับมึงเหมือนคบกับผีอ่ะ ไม่มีตัวตนเลย",
+      "roman": "pen kuu kuu kô nói ná wóei, khóp kàp mueng mǔean khóp kàp phǐi à, mâi mii tua-ton loei",
+      "ko": "나라도 서운하겠다. 너랑 사귀면 꼭 유령이랑 사귀는 기분일걸, 존재감이 아예 없잖아.",
+      "vocab": [
+        [
+          "ตัวตน",
+          "tua-ton",
+          "존재감"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR202",
+      "pair": "prim-bambi",
+      "p": "36",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 597,
+      "spk": "프림 → 애리",
+      "th": "ถ้ามีอะไรให้พี่ช่วย บอกได้เลยนะ ไม่ว่าจะเรื่องงานหรือเรื่องส่วนตัว ถ้าพี่ช่วยได้พี่จะช่วย",
+      "roman": "thâa mii à-rai hâi phîi chûai, bòok dâi loei ná, mâi wâa jà rûeang ngaan rǔe rûeang sùan-tua, thâa phîi chûai dâi phîi jà chûai",
+      "ko": "도울 일 있으면 언제든 말해. 일적인 거든 개인적인 거든, 내가 도울 수 있으면 도울게.",
+      "vocab": [
+        [
+          "เรื่องส่วนตัว",
+          "rûeang sùan-tua",
+          "개인적인 일"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR203",
+      "pair": "prim-bambi",
+      "p": "38",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 814,
+      "spk": "프림 → 애리",
+      "th": "ถ้าเศร้าอ่ะ ระบายออกมาให้หมดเลยได้นะ ให้เวลากับมันแล้วค่อยฮึด",
+      "roman": "thâa sâo à, rá-baai òok maa hâi mòt loei dâi ná, hâi wee-laa kàp man láeo khôi húet",
+      "ko": "슬프면 다 털어놔도 돼. 충분히 시간을 두고 나서 다시 힘내면 돼.",
+      "vocab": [
+        [
+          "ระบาย",
+          "rá-baai",
+          "털어놓다"
+        ],
+        [
+          "ฮึด",
+          "húet",
+          "다시 힘을 내다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR204",
+      "pair": "prim-bambi",
+      "p": "23",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 947,
+      "spk": "밤비 → 애리",
+      "th": "ฉันชื่นชมในความพยายามของเธอนะ แต่เธอต้องแยกให้ออกว่าเขาชอบหรือแค่จิตอาสา",
+      "roman": "chǎn chûen-chom nai khwaam phá-yaa-yaam khǒong thoe ná, tàe thoe tông yâek hâi òok wâa khǎo chôop rǔe khâe jìt aa-sǎa",
+      "ko": "네 노력은 높이 사지만, 그가 널 좋아해서 그러는 건지 그냥 봉사 정신인지 구분은 해야지.",
+      "vocab": [
+        [
+          "แยกให้ออก",
+          "yâek hâi òok",
+          "구분해 내다"
+        ],
+        [
+          "จิตอาสา",
+          "jìt aa-sǎa",
+          "봉사 정신"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR205",
+      "pair": "prim-bambi",
+      "p": "23",
+      "ep": 8,
+      "part": 2,
+      "vid": "vCTs24dUWcU",
+      "sec": 984,
+      "spk": "밤비 → 애리",
+      "th": "ไม่ได้กลัว แค่รำคาญ ความเฟรนด์ลี่เก็บไว้ใช้กับหมากับแมว อย่ามาใช้กับแฟนคนอื่น",
+      "roman": "mâi dâi klua, khâe ram-khaan, khwaam freen-lîi kèp wái chái kàp mǎa kàp maeo, yàa maa chái kàp faen khon ùen",
+      "ko": "무서워하는 게 아니라 귀찮은 거야. 그 친근함은 개나 고양이한테나 써, 남의 애인한테 쓰지 말고.",
+      "vocab": [
+        [
+          "รำคาญ",
+          "ram-khaan",
+          "성가시다, 짜증 나다"
+        ],
+        [
+          "แฟนคนอื่น",
+          "faen khon ùen",
+          "남의 애인"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "chacha-kornya",
@@ -3718,6 +5327,84 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR106"
     },
     {
+      "id": "GR206",
+      "pair": "prim-bambi",
+      "p": "13",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 177,
+      "spk": "밤비 → 프림",
+      "th": "แกรู้ทุกอย่างมาโดยตลอดเหรอ แล้วแกก็กลับมาคบกับฉันเนี่ยนะ แกกลับมาเพราะแกสงสารฉันเหรอ",
+      "roman": "kae rúu thúk yàang maa dooi tà-lòot rǒe, láeo kae kô klàp maa khóp kàp chǎn nîa ná, kae klàp maa phró kae sǒng-sǎan chǎn rǒe",
+      "ko": "너 그동안 다 알고 있었어? 그러면서 나랑 다시 사귄 거야? 날 동정해서 돌아온 거야?",
+      "vocab": [
+        [
+          "โดยตลอด",
+          "dooi tà-lòot",
+          "줄곧"
+        ],
+        [
+          "สงสาร",
+          "sǒng-sǎan",
+          "불쌍히 여기다, 동정하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR207",
+      "pair": "prim-bambi",
+      "p": "37",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 208,
+      "spk": "밤비 → 프림",
+      "th": "ฉันไม่ได้ต้องการความสงสาร ฉันต้องการความรัก เข้าใจไหม",
+      "roman": "chǎn mâi dâi tông-kaan khwaam sǒng-sǎan, chǎn tông-kaan khwaam-rák, khâo-jai mǎi",
+      "ko": "난 동정을 원하는 게 아니야. 난 사랑을 원한다고, 알아?",
+      "vocab": [
+        [
+          "ต้องการ",
+          "tông-kaan",
+          "원하다, 필요로 하다"
+        ],
+        [
+          "ความสงสาร",
+          "khwaam sǒng-sǎan",
+          "동정심"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR208",
+      "pair": "prim-bambi",
+      "p": "41",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 330,
+      "spk": "프림 ↔ 밤비",
+      "th": "ฟังนะ มันผ่านมาแล้ว แล้วตอนนี้ฉันก็อยู่ข้าง ๆ แก / ขอบคุณนะที่แกรักฉันมากขนาดนี้",
+      "roman": "fang ná, man phàan maa láeo, láeo toon níi chǎn kô yùu khâang-khâang kae / khòop-khun ná thîi kae rák chǎn mâak khà-nàat níi",
+      "ko": "잘 들어, 다 지나간 일이야. 그리고 지금 내가 네 곁에 있잖아. / 나를 이렇게까지 사랑해 줘서 고마워.",
+      "vocab": [
+        [
+          "ผ่านมาแล้ว",
+          "phàan maa láeo",
+          "지나갔다"
+        ],
+        [
+          "อยู่ข้าง ๆ",
+          "yùu khâang-khâang",
+          "곁에 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "kornya-kris",
       "p": "23",
       "ep": 9,
@@ -3742,6 +5429,121 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR107"
+    },
+    {
+      "id": "GR209",
+      "pair": "min-praew",
+      "p": "02",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 694,
+      "spk": "프래우 → 민",
+      "th": "สวยไม่สวยไม่สำคัญหรอกพี่ อยู่ที่คนถ่ายมากกว่า",
+      "roman": "sǔai mâi sǔai mâi sǎm-khan ròok phîi, yùu thîi khon thàai mâak kwàa",
+      "ko": "예쁘고 안 예쁘고는 안 중요해요 언니. 누가 찍어 주느냐가 더 중요하죠.",
+      "vocab": [
+        [
+          "อยู่ที่~",
+          "yùu thîi~",
+          "~에 달려 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR210",
+      "pair": "min-praew",
+      "p": "48",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 756,
+      "spk": "프래우 ↔ 민",
+      "th": "หึงเหรอ / อืม กลัวสู้เขาไม่ได้อ่ะ เท่ซะขนาดนั้น / เอาน่า พี่ไม่เล่นด้วยเขาก็ทำอะไรไม่ได้ป่ะ",
+      "roman": "hǔeng rǒe / uem, klua sûu khǎo mâi dâi à, thêe sá khà-nàat nán / ao nâa, phîi mâi lên dûai khǎo kô tham à-rai mâi dâi pà",
+      "ko": "질투하는 거야? / 응, 저 사람한테 밀릴까 봐 무서워. 저렇게 멋있잖아. / 에이, 내가 안 받아주면 저 사람도 어쩔 수 없잖아.",
+      "vocab": [
+        [
+          "สู้ไม่ได้",
+          "sûu mâi dâi",
+          "상대가 안 되다"
+        ],
+        [
+          "ไม่เล่นด้วย",
+          "mâi lên dûai",
+          "장단에 안 맞춰 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR211",
+      "pair": "prim-bambi",
+      "p": "45",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 912,
+      "spk": "프림 → 애리",
+      "th": "ต่อไปนี้แอร์รี่ก็อยู่ในเส้นของแอร์รี่ และอย่าล้ำเส้นเข้ามาหาพี่ก็พอ แล้วต่อจากนี้เราเป็นแค่เจ้านายกับลูกน้อง",
+      "roman": "tòo pai níi ae-rîi kô yùu nai sên khǒong ae-rîi, láe yàa lám-sên khâo maa hǎa phîi kô phoo, láeo tòo jàak níi rao pen khâe jâo-naai kàp lûuk-nóong",
+      "ko": "앞으로 애리는 애리 선을 지키고 나한테 선 넘지 마. 지금부터 우린 그냥 대표와 직원 사이야.",
+      "vocab": [
+        [
+          "ล้ำเส้น",
+          "lám-sên",
+          "선을 넘다"
+        ],
+        [
+          "เจ้านายกับลูกน้อง",
+          "jâo-naai kàp lûuk-nóong",
+          "상사와 부하 직원"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR212",
+      "pair": "prim-bambi",
+      "p": "08",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 1002,
+      "spk": "밤비 → 프림",
+      "th": "ฟังเพลงเศร้าก็ดีเหมือนกันนะ จมให้สุดดีกว่าฟังเพลงสนุกแล้วข้างในร้องไห้",
+      "roman": "fang phleeng sâo kô dii mǔean-kan ná, jom hâi sùt dii kwàa fang phleeng sà-nùk láeo khâang-nai róong-hâi",
+      "ko": "슬픈 노래 듣는 것도 괜찮네. 속으로 울면서 신나는 노래 듣는 것보다 끝까지 푹 잠기는 게 나아.",
+      "vocab": [
+        [
+          "จมให้สุด",
+          "jom hâi sùt",
+          "바닥까지 푹 잠기다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR213",
+      "pair": "prim-bambi",
+      "p": "47",
+      "ep": 9,
+      "part": 2,
+      "vid": "x_SuoehHioQ",
+      "sec": 1061,
+      "spk": "프림 → 밤비",
+      "th": "ฉันอยู่กับแกแล้วฉันเป็นตัวเองได้ขนาดนี้ ฉันจะไปอยากอยู่กับใครอีก",
+      "roman": "chǎn yùu kàp kae láeo chǎn pen tua-eeng dâi khà-nàat níi, chǎn jà pai yàak yùu kàp khrai ìik",
+      "ko": "너랑 있을 때 이렇게 나답게 지낼 수 있는데, 내가 다른 누구랑 있고 싶겠어.",
+      "vocab": [
+        [
+          "เป็นตัวเอง",
+          "pen tua-eeng",
+          "자기 자신답다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "chacha-bambi",
@@ -3775,6 +5577,126 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR108"
     },
     {
+      "id": "GR214",
+      "pair": "kornya-kris",
+      "p": "16",
+      "ep": 9,
+      "part": 3,
+      "vid": "UjdNgeL6DGM",
+      "sec": 444,
+      "spk": "크리스 ↔ 꺼야",
+      "th": "เราลองมาเป็นแฟนกันดูป่ะ / โทษนะ แต่เราก็เลือกได้เหมือนกัน",
+      "roman": "rao loong maa pen faen kan duu pà / thôot ná, tàe rao kô lûeak dâi mǔean-kan",
+      "ko": "우리 한번 사귀어 볼래? / 미안하지만, 나도 선택권은 있거든.",
+      "vocab": [
+        [
+          "เลือกได้",
+          "lûeak dâi",
+          "선택할 수 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR215",
+      "pair": "min-praew",
+      "p": "10",
+      "ep": 9,
+      "part": 4,
+      "vid": "a2h6TiF_wT4",
+      "sec": 6,
+      "spk": "민 → 프래우",
+      "th": "พี่ไม่อยากไปเจอคนอื่นแล้ว พี่ชอบที่เราต่างกัน ถึงแกจะตัวเท่านี้แต่แกก็ปกป้องพี่ได้",
+      "roman": "phîi mâi yàak pai joe khon ùen láeo, phîi chôop thîi rao tàang kan, thǔeng kae jà tua thâo níi tàe kae kô pòk-pôong phîi dâi",
+      "ko": "난 이제 다른 사람 만나고 싶지 않아. 우리가 서로 다른 게 좋아. 네가 체구는 작아도 날 지켜 줄 수 있잖아.",
+      "vocab": [
+        [
+          "ต่างกัน",
+          "tàang kan",
+          "서로 다르다"
+        ],
+        [
+          "ปกป้อง",
+          "pòk-pôong",
+          "지켜 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR216",
+      "pair": "min-praew",
+      "p": "49",
+      "ep": 9,
+      "part": 4,
+      "vid": "a2h6TiF_wT4",
+      "sec": 49,
+      "spk": "민 → 프래우",
+      "th": "ไม่มีใครทำใจพี่เต้นแรงได้เท่าแกอีกแล้ว",
+      "roman": "mâi mii khrai tham jai phîi tên raeng dâi thâo kae ìik láeo",
+      "ko": "너만큼 내 심장을 세게 뛰게 만드는 사람은 이제 아무도 없어.",
+      "vocab": [
+        [
+          "ใจเต้นแรง",
+          "jai tên raeng",
+          "심장이 세게 뛰다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR217",
+      "pair": "chacha-kornya",
+      "p": "46",
+      "ep": 9,
+      "part": 4,
+      "vid": "a2h6TiF_wT4",
+      "sec": 274,
+      "spk": "샤샤 → 꺼야",
+      "th": "เราประทับใจตั้งแต่ครั้งแรกที่เจอเธอ แล้วพอยิ่งรู้จัก เราก็ยิ่งชอบเธอ",
+      "roman": "rao prà-tháp-jai tâng-tàe khráng râek thîi joe thoe, láeo phoo yîng rúu-jàk, rao kô yîng chôop thoe",
+      "ko": "너를 처음 본 순간부터 인상 깊었어. 그리고 알면 알수록 네가 점점 더 좋아져.",
+      "vocab": [
+        [
+          "ประทับใจ",
+          "prà-tháp-jai",
+          "감명받다, 인상 깊다"
+        ],
+        [
+          "ยิ่งรู้จักยิ่งชอบ",
+          "yîng rúu-jàk yîng chôop",
+          "알수록 더 좋아지다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR218",
+      "pair": "prim-bambi",
+      "p": "47",
+      "ep": 9,
+      "part": 4,
+      "vid": "a2h6TiF_wT4",
+      "sec": 471,
+      "spk": "밤비 → 애리",
+      "th": "ฉันก็อยู่กับความรู้สึกผิดแบบนั้นมาตลอดเหมือนกัน แต่ฉันลงโทษตัวเองไปมากกว่านี้ไม่ได้แล้วอ่ะ ชีวิตเรามันก็ต้องไปต่อใช่ไหม",
+      "roman": "chǎn kô yùu kàp khwaam rúu-sùek phìt bàep nán maa tà-lòot mǔean-kan, tàe chǎn long-thôot tua-eeng pai mâak kwàa níi mâi dâi láeo à, chii-wít rao man kô tông pai tòo châi mǎi",
+      "ko": "나도 줄곧 그런 죄책감을 안고 살았어. 하지만 이 이상 나를 벌줄 순 없어. 우리 삶도 앞으로 나아가야 하잖아.",
+      "vocab": [
+        [
+          "ความรู้สึกผิด",
+          "khwaam rúu-sùek phìt",
+          "죄책감"
+        ],
+        [
+          "ไปต่อ",
+          "pai tòo",
+          "앞으로 나아가다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-min",
       "p": "23",
       "ep": 9,
@@ -3804,6 +5726,27 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR109"
+    },
+    {
+      "id": "GR219",
+      "pair": "prim-min",
+      "p": "48",
+      "ep": 9,
+      "part": 4,
+      "vid": "a2h6TiF_wT4",
+      "sec": 663,
+      "spk": "민 → 프림",
+      "th": "เดี๋ยวแบมบี้เขาก็โอเค มึงเลิกคิดมากได้แล้ว กูปลอบกันไปกันมาแบบนี้กูไม่ไหวแล้วเนี่ย",
+      "roman": "dǐao baem-bîi khǎo kô oo-khee, mueng lôek khít mâak dâi láeo, kuu plòop kan pai kan maa bàep níi kuu mâi wǎi láeo nîa",
+      "ko": "밤비도 곧 괜찮아질 거야, 너 그만 걱정해. 이렇게 서로 위로하다간 나도 못 버티겠어.",
+      "vocab": [
+        [
+          "ปลอบ",
+          "plòop",
+          "위로하다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "chacha-kornya",
@@ -3960,6 +5903,310 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR115"
+    },
+    {
+      "id": "GR220",
+      "pair": "min-praew",
+      "p": "07",
+      "ep": 10,
+      "part": 2,
+      "vid": "JuZGKGbiZX8",
+      "sec": 39,
+      "spk": "프래우 ↔ 민",
+      "th": "งั้นพี่ก็ต้องมาให้แพรวกอด จะได้ช่วยหลับง่ายขึ้นเยอะเลย / เดี๋ยวพี่มานอนกับแกแน่",
+      "roman": "ngán phîi kô tông maa hâi phraeo kòot, jà dâi chûai làp ngâai khûen yóe loei / dǐao phîi maa noon kàp kae nâe",
+      "ko": "그럼 언니가 나한테 안기러 와야지, 그래야 훨씬 잘 자죠. / 금방 너랑 자러 갈게.",
+      "vocab": [
+        [
+          "หลับง่ายขึ้น",
+          "làp ngâai khûen",
+          "잠들기 쉬워지다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR221",
+      "pair": "chacha-kornya",
+      "p": "02",
+      "ep": 10,
+      "part": 2,
+      "vid": "JuZGKGbiZX8",
+      "sec": 111,
+      "spk": "샤샤 → 꺼야",
+      "th": "สวยจริง แต่มันก็สวยเพิ่มขึ้นอีกเพราะว่าเราดูด้วยกัน",
+      "roman": "sǔai jing, tàe man kô sǔai phôem khûen ìik phró-wâa rao duu dûai-kan",
+      "ko": "정말 예쁘네. 그런데 우리 둘이 함께 보니까 더 예뻐 보여.",
+      "vocab": [
+        [
+          "เพิ่มขึ้น",
+          "phôem khûen",
+          "더해지다, 늘어나다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR222",
+      "pair": "chacha-kornya",
+      "p": "12",
+      "ep": 10,
+      "part": 2,
+      "vid": "JuZGKGbiZX8",
+      "sec": 264,
+      "spk": "샤샤 ↔ 꺼야",
+      "th": "เป็นแฟนกันนะ เวลาเราอยู่กับเธอ มันทำให้เรารักตัวเองมากขึ้น / เป็นดิ รอไร",
+      "roman": "pen faen kan ná, wee-laa rao yùu kàp thoe, man tham hâi rao rák tua-eeng mâak khûen / pen dì, roo rai",
+      "ko": "우리 사귀자. 너랑 함께 있으면 내가 나 자신을 더 사랑하게 돼. / 당연히 사귀지, 뭘 기다려.",
+      "vocab": [
+        [
+          "รักตัวเองมากขึ้น",
+          "rák tua-eeng mâak khûen",
+          "자신을 더 사랑하게 되다"
+        ]
+      ],
+      "note": "바닷가 별빛 아래 샤샤와 꺼야가 정식으로 연인이 되는 고백 장면."
+    },
+    {
+      "id": "GR223",
+      "pair": "prim-bambi",
+      "p": "34",
+      "ep": 10,
+      "part": 2,
+      "vid": "JuZGKGbiZX8",
+      "sec": 366,
+      "spk": "프림 → 밤비",
+      "th": "แกไม่ต้องพยายามเปลี่ยนแปลงอะไรเลยแบมบี้ ฉันชอบที่แกเป็นคุณหนูแบมบี้แบบนี้แหละ",
+      "roman": "kae mâi tông phá-yaa-yaam plìan-plaeng à-rai loei baem-bîi, chǎn chôop thîi kae pen khun-nǔu baem-bîi bàep níi làe",
+      "ko": "억지로 바꿀 필요 없어 밤비. 난 네가 이렇게 밤비 아가씨다운 모습 그대로인 게 좋아.",
+      "vocab": [
+        [
+          "เปลี่ยนแปลง",
+          "plìan-plaeng",
+          "변화시키다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR224",
+      "pair": "prim-min",
+      "p": "49",
+      "ep": 10,
+      "part": 2,
+      "vid": "JuZGKGbiZX8",
+      "sec": 552,
+      "spk": "프림 → 민",
+      "th": "ตอนนี้แบมบี้สำคัญที่สุดสำหรับกู",
+      "roman": "toon níi baem-bîi sǎm-khan thîi-sùt sǎm-ràp kuu",
+      "ko": "지금 나한테 제일 중요한 건 밤비야.",
+      "vocab": [
+        [
+          "สำคัญที่สุด",
+          "sǎm-khan thîi-sùt",
+          "가장 중요하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR225",
+      "pair": "prim-bambi",
+      "p": "11",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 11,
+      "spk": "밤비 → 프림",
+      "th": "ถ้าแกมีอะไรต้องทำ แกไปทำได้เลยนะ ไม่ต้องห่วงฉัน ฉันอยู่ได้",
+      "roman": "thâa kae mii à-rai tông tham, kae pai tham dâi loei ná, mâi tông hùang chǎn, chǎn yùu dâi",
+      "ko": "해야 할 일 있으면 가서 해도 돼. 내 걱정은 마, 나 괜찮아.",
+      "vocab": [
+        [
+          "อยู่ได้",
+          "yùu dâi",
+          "잘 지낼 수 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR226",
+      "pair": "prim-bambi",
+      "p": "21",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 55,
+      "spk": "프림 → 밤비",
+      "th": "มันก็ลงตัวแล้วนี่ไง ตอนนี้ฉันก็มีทุกอย่างอย่างที่ฝัน แล้วก็มีแก",
+      "roman": "man kô long-tua láeo nîi ngai, toon níi chǎn kô mii thúk yàang yàang thîi fǎn, láeo kô mii kae",
+      "ko": "이미 완벽하게 딱 맞아떨어졌잖아. 지금 난 꿈꾸던 모든 걸 가졌고, 그리고 너도 있으니까.",
+      "vocab": [
+        [
+          "ลงตัว",
+          "long-tua",
+          "딱 맞아떨어지다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR227",
+      "pair": "prim-bambi",
+      "p": "30",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 124,
+      "spk": "밤비 → 프림",
+      "th": "เป้าหมายในชีวิตของฉัน ก็มีแต่เรื่องที่ทำให้แกมีความสุข",
+      "roman": "pâo-mǎai nai chii-wít khǒong chǎn, kô mii tàe rûeang thîi tham hâi kae mii khwaam-sùk",
+      "ko": "내 인생의 목표는 오직 너를 행복하게 해 주는 일뿐이야.",
+      "vocab": [
+        [
+          "เป้าหมายในชีวิต",
+          "pâo-mǎai nai chii-wít",
+          "인생의 목표"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR228",
+      "pair": "chacha-kornya",
+      "p": "29",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 202,
+      "spk": "샤샤 → 꺼야",
+      "th": "อย่ามาฟอร์มเยอะ รักก็บอกว่ารัก เพราะเราก็รู้สึกเหมือนกัน",
+      "roman": "yàa maa foom yóe, rák kô bòok wâa rák, phró rao kô rúu-sùek mǔean-kan",
+      "ko": "폼 잡지 마. 사랑하면 사랑한다고 말해, 나도 똑같이 느끼고 있으니까.",
+      "vocab": [
+        [
+          "ฟอร์มเยอะ",
+          "foom yóe",
+          "자존심·폼을 잡다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR229",
+      "pair": "chacha-kornya",
+      "p": "20",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 246,
+      "spk": "샤샤 → 꺼야",
+      "th": "เราใช้ชีวิตตามใจคนอื่นมามากพอแล้วอ่ะ อยากตามใจตัวเองบ้าง มีแฟนก็อยากอวดแฟนให้โลกรู้",
+      "roman": "rao chái chii-wít taam-jai khon ùen maa mâak phoo láeo à, yàak taam-jai tua-eeng bâang, mii faen kô yàak ùat faen hâi lôok rúu",
+      "ko": "남들 뜻대로 산 건 이제 충분해. 내 마음대로도 살고 싶어. 애인이 생겼으면 세상에 자랑도 하고 싶고.",
+      "vocab": [
+        [
+          "ตามใจ",
+          "taam-jai",
+          "뜻대로 맞추다"
+        ],
+        [
+          "อวดแฟน",
+          "ùat faen",
+          "애인을 자랑하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR230",
+      "pair": "chacha-kornya",
+      "p": "39",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 281,
+      "spk": "샤샤 → 꺼야",
+      "th": "เธอไม่ใช่คนธรรมดา แต่เธอเป็นคนพิเศษ",
+      "roman": "thoe mâi châi khon tham-má-daa, tàe thoe pen khon phí-sèet",
+      "ko": "넌 평범한 사람이 아니야, 내겐 특별한 사람이야.",
+      "vocab": [
+        [
+          "คนธรรมดา",
+          "khon tham-má-daa",
+          "평범한 사람"
+        ],
+        [
+          "คนพิเศษ",
+          "khon phí-sèet",
+          "특별한 사람"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR231",
+      "pair": "chacha-kornya",
+      "p": "44",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 354,
+      "spk": "샤샤 → 꺼야",
+      "th": "ตั้งแต่ทำงานมาเยอะ ๆ เนี่ย นี่แทบไม่ได้เที่ยวเลยอ่ะ ถือว่าเป็นทริปแรกในรอบหลายเดือนเลยนะเนี่ย",
+      "roman": "tâng-tàe tham-ngaan maa yóe-yóe nîa, nîi thâep mâi dâi thîao loei à, thǔe wâa pen thríp râek nai rôop lǎai duean loei ná nîa",
+      "ko": "일 몰아서 한 뒤로 거의 여행을 못 갔거든. 몇 달 만의 첫 여행인 셈이야.",
+      "vocab": [
+        [
+          "ในรอบหลายเดือน",
+          "nai rôop lǎai duean",
+          "몇 달 만에"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR232",
+      "pair": "chacha-kornya",
+      "p": "30",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 386,
+      "spk": "샤샤 → 꺼야",
+      "th": "ขอแค่เข้านอนแล้วก็ตื่นเช้าไปวิ่งด้วยกันแบบนี้บ่อย ๆ ก็พอ",
+      "roman": "khǒo khâe khâo noon láeo kô tùen cháo pai wîng dûai-kan bàep níi bòi-bòi kô phoo",
+      "ko": "그저 같이 잠들고 아침에 일어나 함께 달리기만 자주 할 수 있으면 충분해.",
+      "vocab": [
+        [
+          "ตื่นเช้า",
+          "tùen cháo",
+          "아침 일찍 일어나다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR233",
+      "pair": "chacha-kornya",
+      "p": "21",
+      "ep": 10,
+      "part": 3,
+      "vid": "1y2PPPOBchc",
+      "sec": 427,
+      "spk": "꺼야 → 샤샤",
+      "th": "การทำอาหารเป็นการบอกรักชาช่าไง",
+      "roman": "kaan tham aa-hǎan pen kaan bòok rák chaa-châa ngai",
+      "ko": "요리해 주는 게 샤샤한테 사랑한다고 말하는 방식이잖아.",
+      "vocab": [
+        [
+          "บอกรัก",
+          "bòok rák",
+          "사랑을 고백하다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -4133,6 +6380,48 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR121"
     },
     {
+      "id": "GR234",
+      "pair": "kornya-bambi",
+      "p": "20",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 246,
+      "spk": "밤비 ↔ 꺼야",
+      "th": "เป้าหมายในชีวิตฉันมีแค่อยากเห็นปริมประสบความสำเร็จ / ฉันว่าพี่ปริมอยากมีเธออยู่ข้าง ๆ ในวันที่เขาประสบความสำเร็จนะ",
+      "roman": "pâo-mǎai nai chii-wít chǎn mii khâe yàak hěn prim prà-sòp khwaam sǎm-rèt / chǎn wâa phîi prim yàak mii thoe yùu khâang-khâang nai wan thîi khǎo prà-sòp khwaam sǎm-rèt ná",
+      "ko": "내 인생의 목표는 프림이 성공하는 걸 보는 것뿐이야. / 프림 언니는 자기가 성공한 날 네가 곁에 있길 바랄 거야.",
+      "vocab": [
+        [
+          "อยู่ข้าง ๆ",
+          "yùu khâang-khâang",
+          "곁에 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR235",
+      "pair": "kornya-bambi",
+      "p": "41",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 336,
+      "spk": "밤비 ↔ 꺼야",
+      "th": "ขอบใจนะ / ก็เห็นบอกว่าอยากเป็นเพื่อนกับฉัน เป็นให้แล้วนี่ไง",
+      "roman": "khòop-jai ná / kô hěn bòok wâa yàak pen phûean kàp chǎn, pen hâi láeo nîi ngai",
+      "ko": "고마워. / 나랑 친구 하고 싶다고 했잖아, 친구 돼 줬잖아.",
+      "vocab": [
+        [
+          "ขอบใจ",
+          "khòop-jai",
+          "고마워 (친근한 표현)"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "kornya-bambi",
       "p": "23",
       "ep": 11,
@@ -4157,6 +6446,79 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR122"
+    },
+    {
+      "id": "GR236",
+      "pair": "min-praew",
+      "p": "30",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 474,
+      "spk": "민 → 프래우 친구들",
+      "th": "ก็คบแล้วสบายใจ ทำให้พี่ยิ้มได้ แล้วก็เปิดโลกใหม่ให้พี่ด้วย แค่นี้ก็พอแล้วป่ะ",
+      "roman": "kô khóp láeo sà-baai-jai, tham hâi phîi yím dâi, láeo kô pòet lôok mài hâi phîi dûai, khâe níi kô phoo láeo pà",
+      "ko": "만나면 마음이 편하고 날 웃게 해 주고, 새로운 세상도 열어 줬잖아. 그거면 충분하지 않아?",
+      "vocab": [
+        [
+          "สบายใจ",
+          "sà-baai-jai",
+          "마음이 편하다"
+        ],
+        [
+          "เปิดโลกใหม่",
+          "pòet lôok mài",
+          "새로운 세상을 열다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR237",
+      "pair": "min-praew",
+      "p": "05",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 550,
+      "spk": "프래우 → 친구들",
+      "th": "พี่มินจะเป็นอะไรก็ให้เขานิยามตัวเอง อย่าไปยัดเยียด เอาที่เขาสบายใจก็พอแล้ว",
+      "roman": "phîi min jà pen à-rai kô hâi khǎo ní-yaam tua-eeng, yàa pai yát-yîat, ao thîi khǎo sà-baai-jai kô phoo láeo",
+      "ko": "민 언니 정체성은 언니가 스스로 정하게 둬, 강요하지 마. 언니가 편한 대로 하면 충분해.",
+      "vocab": [
+        [
+          "นิยามตัวเอง",
+          "ní-yaam tua-eeng",
+          "스스로를 정의하다"
+        ],
+        [
+          "ยัดเยียด",
+          "yát-yîat",
+          "강요하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR238",
+      "pair": "min-praew",
+      "p": "50",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 624,
+      "spk": "민 ↔ 프래우",
+      "th": "ขอบคุณนะที่พามาเจอเพื่อน ตอนแรกนึกว่าจะคุยกับใครไม่รู้เรื่องซะแล้ว / แพรวต้องขอบคุณพี่มากกว่าที่ยอมเข้ามาอยู่ในโลกของแพรว",
+      "roman": "khòop-khun ná thîi phaa maa joe phûean, toon râek núek wâa jà khui kàp khrai mâi rúu-rûeang sá láeo / phraeo tông khòop-khun phîi mâak kwàa thîi yoom khâo maa yùu nai lôok khǒong phraeo",
+      "ko": "친구들 소개해 줘서 고마워, 처음엔 대화가 안 통할 줄 알았거든. / 내 세상에 기꺼이 들어와 준 언니한테 내가 훨씬 더 고마워.",
+      "vocab": [
+        [
+          "คุยไม่รู้เรื่อง",
+          "khui mâi rúu-rûeang",
+          "대화가 안 통하다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "min-praew",
@@ -4188,6 +6550,215 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR123"
+    },
+    {
+      "id": "GR239",
+      "pair": "min-praew",
+      "p": "47",
+      "ep": 11,
+      "part": 2,
+      "vid": "2pw6EPMVbKk",
+      "sec": 678,
+      "spk": "민 → 프래우",
+      "th": "ตอนแรกพี่นึกภาพของเราสองคนไม่ออกเลย แต่ตอนนี้มันเริ่มชัดแล้ว ช่วยอยู่ทำให้มันชัดแบบนี้ไปเรื่อย ๆ เลยนะ",
+      "roman": "toon râek phîi núek phâap khǒong rao sǒong khon mâi òok loei, tàe toon níi man rôem chát láeo, chûai yùu tham hâi man chát bàep níi pai rûeai-rûeai loei ná",
+      "ko": "처음엔 우리 둘의 미래가 전혀 안 그려졌는데, 이젠 선명해지고 있어. 계속 이렇게 선명하게 곁에 있어 줘.",
+      "vocab": [
+        [
+          "นึกภาพไม่ออก",
+          "núek phâap mâi òok",
+          "상상이 안 되다"
+        ],
+        [
+          "ไปเรื่อย ๆ",
+          "pai rûeai-rûeai",
+          "계속해서"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR240",
+      "pair": "prim-kornya",
+      "p": "04",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 52,
+      "spk": "꺼야 → 프림",
+      "th": "พี่กับพี่มินเป็นเพื่อนรักกันนะ สร้างบริษัทนี้มาด้วยกัน ที่พี่ได้เข้าชิงก็เพราะพี่ทำมาด้วยกัน นะ ง้อพี่มินหน่อยเหอะ",
+      "roman": "phîi kàp phîi min pen phûean rák kan ná, sâang bòo-rì-sàt níi maa dûai-kan, thîi phîi dâi khâo-ching kô phró phîi tham maa dûai-kan, ná ngóo phîi min nòi hòe",
+      "ko": "언니랑 민 언니는 절친이잖아요, 이 회사도 같이 만들었고 후보에 오른 것도 함께 해낸 거잖아요. 민 언니 좀 달래 줘요.",
+      "vocab": [
+        [
+          "เข้าชิง",
+          "khâo-ching",
+          "후보에 오르다"
+        ],
+        [
+          "ง้อ",
+          "ngóo",
+          "달래다, 화해를 청하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR241",
+      "pair": "chacha-kornya",
+      "p": "06",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 103,
+      "spk": "샤샤 ↔ 꺼야",
+      "th": "ขอโทษนะที่ช่วงนี้แม่เข้ามาวุ่นวาย / ไม่ต้องขอโทษหรอก ก็เข้าใจแหละ",
+      "roman": "khǒo-thôot ná thîi chûang níi mâe khâo maa wûn-waai / mâi tông khǒo-thôot ròok, kô khâo-jai làe",
+      "ko": "요즘 엄마가 자꾸 참견해서 미안해. / 미안해할 필요 없어, 다 이해해.",
+      "vocab": [
+        [
+          "วุ่นวาย",
+          "wûn-waai",
+          "간섭하다, 소란 피우다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR242",
+      "pair": "chacha-kornya",
+      "p": "26",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 142,
+      "spk": "샤샤 → 꺼야",
+      "th": "เราไม่เคยคิดว่าเธอเป็นตัวปัญหาเลยนะกอหญ้า ทุกวันนี้ที่เรามีความสุขได้อ่ะก็เพราะเธอนะ",
+      "roman": "rao mâi khoei khít wâa thoe pen tua pan-hǎa loei ná koo-yâa, thúk wan níi thîi rao mii khwaam-sùk dâi à kô phró thoe ná",
+      "ko": "네가 골칫거리라고 생각한 적 단 한 번도 없어, 꺼야. 요즘 내가 행복할 수 있는 건 다 너 덕분이야.",
+      "vocab": [
+        [
+          "ตัวปัญหา",
+          "tua pan-hǎa",
+          "골칫거리, 문제아"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR243",
+      "pair": "chacha-kornya",
+      "p": "05",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 199,
+      "spk": "꺼야 → 샤샤",
+      "th": "ถ้าเธออยากเปิดตัว ยังไงแม่ก็ห้ามอะไรไม่ได้ เราก็อยากให้คนรู้เหมือนกัน แต่เราก็เคารพการตัดสินใจของเธอ",
+      "roman": "thâa thoe yàak pòet-tua, yang-ngai mâe kô hâam à-rai mâi dâi, rao kô yàak hâi khon rúu mǔean-kan, tàe rao kô khao-róp kaan tàt-sǐn-jai khǒong thoe",
+      "ko": "네가 공개하고 싶다면 어머니도 못 막으실 거야. 나도 사람들이 알았으면 좋겠지만, 네 결정을 존중해.",
+      "vocab": [
+        [
+          "เปิดตัว",
+          "pòet-tua",
+          "공개 연애를 밝히다"
+        ],
+        [
+          "เคารพการตัดสินใจ",
+          "khao-róp kaan tàt-sǐn-jai",
+          "결정을 존중하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR244",
+      "pair": "min-praew",
+      "p": "21",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 319,
+      "spk": "프래우 → 민",
+      "th": "พี่อยากจะระบาย อยากจะพูดอะไร พูดได้หมดทุกอย่างเลย แพรวพร้อมรับฟัง",
+      "roman": "phîi yàak jà rá-baai, yàak jà phûut à-rai, phûut dâi mòt thúk yàang loei, phraeo phróom ráp-fang",
+      "ko": "언니, 털어놓고 싶고 하고 싶은 말 있으면 뭐든 다 해요. 난 다 들어줄 준비 돼 있어요.",
+      "vocab": [
+        [
+          "พร้อมรับฟัง",
+          "phróom ráp-fang",
+          "들어줄 준비가 되어 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR245",
+      "pair": "min-praew",
+      "p": "10",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 343,
+      "spk": "프래우 → 민",
+      "th": "ได้ ถึงในใจจะค้านก็เถอะ แต่ค่อยพูดทีหลังแล้วกัน",
+      "roman": "dâi, thǔeng nai jai jà kháan kô thòe, tàe khôi phûut thii lǎng láeo-kan",
+      "ko": "알았어요, 속으론 반대해도 일단 나중에 말할게요.",
+      "vocab": [
+        [
+          "ค้าน",
+          "kháan",
+          "반대하다, 반박하다"
+        ],
+        [
+          "ทีหลัง",
+          "thii lǎng",
+          "나중에"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR246",
+      "pair": "prim-bambi",
+      "p": "27",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 416,
+      "spk": "밤비 → 프림",
+      "th": "แกอยากได้อะไรอ่ะ ฉันให้แกได้หมดแหละ",
+      "roman": "kae yàak dâi à-rai à, chǎn hâi kae dâi mòt làe",
+      "ko": "네가 원하는 게 뭐든 내가 다 해 줄 수 있어.",
+      "vocab": [
+        [
+          "ให้ได้หมด",
+          "hâi dâi mòt",
+          "다 줄 수 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR247",
+      "pair": "prim-bambi",
+      "p": "09",
+      "ep": 11,
+      "part": 3,
+      "vid": "J7jZNdRPyF0",
+      "sec": 512,
+      "spk": "밤비 → 프림",
+      "th": "คนที่แกควรจะแชร์รางวัลด้วยอ่ะ ไม่ใช่ฉัน แต่คือมิน",
+      "roman": "khon thîi kae khuan jà chae raang-wan dûai à, mâi châi chǎn, tàe khue min",
+      "ko": "네가 수상의 기쁨을 함께 나눠야 할 사람은 내가 아니라 민이야.",
+      "vocab": [
+        [
+          "แชร์รางวัล",
+          "chae raang-wan",
+          "수상의 기쁨을 나누다"
+        ]
+      ],
+      "note": ""
     },
     {
       "pair": "prim-min",
@@ -4439,6 +7010,152 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR132"
     },
     {
+      "id": "GR248",
+      "pair": "prim-bambi",
+      "p": "41",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 111,
+      "spk": "프림 (수상 소감)",
+      "th": "ก่อนอื่นปริมต้องขอบคุณมาก ๆ เลยนะคะสำหรับรางวัลนี้ ตัวปริมคนเดียวไม่สามารถมายืนอยู่ตรงนี้ได้เลยค่ะ",
+      "roman": "kòon ùen prim tông khòop-khun mâak-mâak loei ná khá sǎm-ràp raang-wan níi, tua prim khon diao mâi sǎa-mâat maa yuen yùu trong níi dâi loei khâ",
+      "ko": "우선 이 상을 주셔서 정말 감사합니다. 저 혼자의 힘으로는 결코 이 자리에 설 수 없었을 거예요.",
+      "vocab": [
+        [
+          "ก่อนอื่น",
+          "kòon ùen",
+          "무엇보다 먼저"
+        ],
+        [
+          "รางวัล",
+          "raang-wan",
+          "상, 수상"
+        ]
+      ],
+      "note": "신인 감독상 수상 소감 명장면."
+    },
+    {
+      "id": "GR249",
+      "pair": "prim-bambi",
+      "p": "20",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 153,
+      "spk": "프림 (수상 소감)",
+      "th": "เขาคอยบอกว่าปริมเก่งในตอนที่ปริมรู้สึกว่าปริมไม่มั่นใจในตัวเอง เขาคือคนที่ปริมอยากแชร์ความสุขด้วยค่ะ",
+      "roman": "khǎo khooi bòok wâa prim kèng nai toon thîi prim rúu-sùek wâa prim mâi mân-jai nai tua-eeng, khǎo khue khon thîi prim yàak chae khwaam-sùk dûai khâ",
+      "ko": "제가 자신감을 잃을 때마다 제가 잘하고 있다고 말해 주는 사람이 있어요. 그 사람이 바로 제가 행복을 함께 나누고 싶은 사람입니다.",
+      "vocab": [
+        [
+          "มั่นใจในตัวเอง",
+          "mân-jai nai tua-eeng",
+          "자신감을 갖다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR250",
+      "pair": "prim-bambi",
+      "p": "49",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 190,
+      "spk": "프림 ↔ 밤비",
+      "th": "แก ฉันทำได้แล้วนะ แต่รางวัลนี้ก็เป็นของแกด้วย / แฟนฉันเก่งที่สุด",
+      "roman": "kae, chǎn tham dâi láeo ná, tàe raang-wan níi kô pen khǒong kae dûai / faen chǎn kèng thîi-sùt",
+      "ko": "야, 나 해냈어. 이 상은 네 것이기도 해. / 내 애인이 최고야!",
+      "vocab": [
+        [
+          "ทำได้แล้ว",
+          "tham dâi láeo",
+          "해냈다"
+        ],
+        [
+          "เก่งที่สุด",
+          "kèng thîi-sùt",
+          "제일 잘하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR251",
+      "pair": "min-praew",
+      "p": "41",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 279,
+      "spk": "민 ↔ 프래우",
+      "th": "งั้นพี่ก็ต้องขอบคุณแกด้วยนะ ขอบคุณที่ทำหน้าที่เป็นแฟนที่น่ารัก คอยซัพพอร์ตพี่ตลอดเลย / มันไม่ใช่หน้าที่นะพี่ แพรวเต็มใจ",
+      "roman": "ngán phîi kô tông khòop-khun kae dûai ná, khòop-khun thîi tham nâa-thîi pen faen thîi nâa-rák, khooi sáp-phòot phîi tà-lòot loei / man mâi châi nâa-thîi ná phîi, phraeo tem-jai",
+      "ko": "그럼 나도 너한테 고맙다고 해야지. 늘 내 곁에서 든든하게 응원해 주는 사랑스러운 애인이 되어 줘서 고마워. / 의무가 아니에요 언니, 진심으로 기뻐서 하는 거예요.",
+      "vocab": [
+        [
+          "หน้าที่",
+          "nâa-thîi",
+          "의무, 역할"
+        ],
+        [
+          "เต็มใจ",
+          "tem-jai",
+          "기꺼이, 진심으로"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR252",
+      "pair": "prim-bambi",
+      "p": "49",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 350,
+      "spk": "밤비 → 프림",
+      "th": "ฉันไม่อยากให้วันที่แกสมควรจะมีความสุขที่สุดต้องมาพังเพราะความเห็นแก่ตัวของฉัน",
+      "roman": "chǎn mâi yàak hâi wan thîi kae sǒm-khuan jà mii khwaam-sùk thîi-sùt tông maa phang phró khwaam hěn-kàe-tua khǒong chǎn",
+      "ko": "네가 가장 행복해야 할 날이 내 이기심 때문에 망가지는 건 싫었어.",
+      "vocab": [
+        [
+          "สมควร",
+          "sǒm-khuan",
+          "마땅하다"
+        ],
+        [
+          "ความเห็นแก่ตัว",
+          "khwaam hěn-kàe-tua",
+          "이기심"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR253",
+      "pair": "prim-bambi",
+      "p": "45",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 432,
+      "spk": "밤비 → 프림",
+      "th": "งั้นต่อไปนี้มันจะไม่มีแล้วนะ คำว่าคบ ๆ เลิก ๆ อ่ะ เพราะมันจะมีแต่คำว่าคบกันไปตลอดเลย",
+      "roman": "ngán tòo pai níi man jà mâi mii láeo ná, kham wâa khóp-khóp lôek-lôek à, phró man jà mii tàe kham wâa khóp kan pai tà-lòot loei",
+      "ko": "그럼 앞으론 만나다 헤어지다 반복하는 건 없어. 영원히 함께 사귀는 것만 있을 거야.",
+      "vocab": [
+        [
+          "คบ ๆ เลิก ๆ",
+          "khóp-khóp lôek-lôek",
+          "만났다 헤어졌다 반복하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-bambi",
       "p": "10",
       "ep": 12,
@@ -4468,6 +7185,27 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR133"
+    },
+    {
+      "id": "GR254",
+      "pair": "chacha-kornya",
+      "p": "20",
+      "ep": 12,
+      "part": 2,
+      "vid": "a8XjfmGCDTo",
+      "sec": 584,
+      "spk": "샤샤 (인터뷰)",
+      "th": "ที่ช่าเปิดตัวเพราะว่าช่าให้เกียรติแฟนช่าค่ะ ใครที่ช่ารัก ช่าก็อยากให้คนอื่นรักด้วยนะคะ",
+      "roman": "thîi châa pòet-tua phró-wâa châa hâi kìat faen châa khâ, khrai thîi châa rák, châa kô yàak hâi khon ùen rák dûai ná khá",
+      "ko": "제가 공개 연애를 밝힌 건 제 연인을 존중하기 때문이에요. 제가 사랑하는 사람을 다른 분들도 함께 사랑해 주셨으면 좋겠어요.",
+      "vocab": [
+        [
+          "ให้เกียรติ",
+          "hâi kìat",
+          "존중하다"
+        ]
+      ],
+      "note": "취재진 앞에서 꺼야의 손을 잡고 당당히 공개 연애를 선언하는 장면."
     },
     {
       "pair": "chacha-kornya",
@@ -4662,6 +7400,79 @@ window.DRAMA_DATA["girl-rules"] = {
       "id": "GR140"
     },
     {
+      "id": "GR255",
+      "pair": "prim-min",
+      "p": "36",
+      "ep": 12,
+      "part": 4,
+      "vid": "O0uTfyJAKEA",
+      "sec": 226,
+      "spk": "프림 (축사)",
+      "th": "เจ๊ทำให้พวกหนูเชื่อว่าความรักของพวกหนูมันเป็นไปได้ ไม่ว่าจะเกิดอะไรขึ้น สิ่งที่สำคัญที่สุดคือการที่เราเชื่อใจกันและกันว่าจะสู้ไปด้วยกันตลอด",
+      "roman": "jée tham hâi phûak nǔu chûea wâa khwaam-rák khǒong phûak nǔu man pen pai dâi, mâi wâa jà kòet à-rai khûen, sìng thîi sǎm-khan thîi-sùt khue kaan thîi rao chûea-jai kan láe kan wâa jà sûu pai dûai-kan tà-lòot",
+      "ko": "언니 덕분에 우리 사랑도 가능하다는 걸 믿게 됐어요. 무슨 일이 일어나든 가장 중요한 건 끝까지 함께 이겨 낼 거라고 서로 믿는 마음이니까요.",
+      "vocab": [
+        [
+          "เป็นไปได้",
+          "pen pai dâi",
+          "가능하다"
+        ],
+        [
+          "เชื่อใจกันและกัน",
+          "chûea-jai kan láe kan",
+          "서로를 믿다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR256",
+      "pair": "min-praew",
+      "p": "30",
+      "ep": 12,
+      "part": 4,
+      "vid": "O0uTfyJAKEA",
+      "sec": 405,
+      "spk": "민 → 프래우",
+      "th": "แค่มีคนตื่นเช้าแล้วเข้านอนพร้อมกัน พี่ก็แฮปปี้แล้ว",
+      "roman": "khâe mii khon tùen cháo láeo khâo noon phróom kan, phîi kô háep-pîi láeo",
+      "ko": "그저 아침에 함께 눈 뜨고 밤에 함께 잠들 사람이 있으면 난 그것만으로 행복해.",
+      "vocab": [
+        [
+          "พร้อมกัน",
+          "phróom kan",
+          "함께, 동시에"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "GR257",
+      "pair": "prim-bambi",
+      "p": "47",
+      "ep": 12,
+      "part": 4,
+      "vid": "O0uTfyJAKEA",
+      "sec": 547,
+      "spk": "밤비 ↔ 프림",
+      "th": "แล้วถ้าแกต้องกอดฉันคนเดียวไปตลอดชีวิตอ่ะ ฉันไม่ให้แกกอดใครแล้วนะ / ได้สิ ฉันจะกอดแกแน่น ๆ ไม่ปล่อยให้ไปไหนเลย",
+      "roman": "láeo thâa kae tông kòot chǎn khon diao pai tà-lòot chii-wít à, chǎn mâi hâi kae kòot khrai láeo ná / dâi sì, chǎn jà kòot kae nâen-nâen mâi plòi hâi pai nǎi loei",
+      "ko": "평생 나만 안아 줘야 한다면 어떨 것 같아? 다른 사람 안는 건 안 돼. / 좋지, 어디도 못 가게 너만 꽉 안고 있을 거야.",
+      "vocab": [
+        [
+          "กอดแน่น ๆ",
+          "kòot nâen-nâen",
+          "꽉 안다"
+        ],
+        [
+          "ไม่ปล่อย",
+          "mâi plòi",
+          "놓지 않다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "pair": "prim-bambi",
       "p": "11",
       "ep": 12,
@@ -4691,6 +7502,32 @@ window.DRAMA_DATA["girl-rules"] = {
       ],
       "note": "",
       "id": "GR141"
+    },
+    {
+      "id": "GR258",
+      "pair": "chacha-kornya",
+      "p": "36",
+      "ep": 12,
+      "part": 4,
+      "vid": "O0uTfyJAKEA",
+      "sec": 835,
+      "spk": "프림·민·꺼야",
+      "th": "ไม่ว่าชีวิตคนเราจะอยากแต่งงาน มีลูก หรืออยู่เป็นโสด ขอแค่ได้มีช้อยส์เลือกก็พอ ไม่ต้องไปตามแพตเทิร์นใครหรอก",
+      "roman": "mâi wâa chii-wít khon rao jà yàak tàeng-ngaan, mii lûuk, rǔe yùu pen sòot, khǒo khâe dâi mii chói lûeak kô phoo, mâi tông pai taam pháet-thôen khrai ròok",
+      "ko": "결혼을 하든, 아이를 낳든, 혼자 살든, 그저 스스로 선택할 수만 있으면 충분해. 남들 정해 둔 틀을 따를 필요는 없어.",
+      "vocab": [
+        [
+          "อยู่เป็นโสด",
+          "yùu pen sòot",
+          "비혼·싱글로 살다"
+        ],
+        [
+          "ช้อยส์เลือก",
+          "chói lûeak",
+          "선택지"
+        ]
+      ],
+      "note": "엔딩에서 여섯 친구가 각자의 삶의 방식을 응원하며 마무리하는 명대사."
     }
   ]
 };

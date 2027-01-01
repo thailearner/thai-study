@@ -45,8 +45,8 @@ window.LIBRARY_CATALOG = [
     "cover": "./covers/girl-rules.jpg",
     "dataFile": "./data/girl-rules.js",
     "layoutMode": "pairs",
-    "totalScenes": 141,
-    "totalPatterns": 40
+    "totalScenes": 258,
+    "totalPatterns": 50
   },
   {
     "id": "whale-store",
@@ -108,8 +108,8 @@ window.LIBRARY_CATALOG = [
     "spineH": 98,
     "cover": "./covers/enemies-with-benefits.jpg",
     "dataFile": "./data/enemies-with-benefits.js",
-    "totalScenes": 117,
-    "totalPatterns": 39
+    "totalScenes": 228,
+    "totalPatterns": 50
   },
   {
     "id": "loyal-pin",
@@ -123,8 +123,8 @@ window.LIBRARY_CATALOG = [
     "spineH": 100,
     "cover": "./covers/loyal-pin.jpg",
     "dataFile": "./data/loyal-pin.js",
-    "totalScenes": 163,
-    "totalPatterns": 42
+    "totalScenes": 316,
+    "totalPatterns": 50
   },
   {
     "id": "gap",

@@ -495,6 +495,14 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "nuance": "복잡한 조건 없이 딱 한 가지만 있으면 충분하다는 만족이나 간절한 마음을 전하는 표현. 상황에 따라 최소 조건을 걸며 선을 긋는 데도 사용."
     },
     {
+      "id": "28",
+      "th": "~กว่า~",
+      "roman": "~kwàa~",
+      "ko": "~보다 더 ~하다",
+      "formula": "A + 형용사/동사 + กว่า + B",
+      "nuance": "두 대상을 비교해 우위나 정도 차이를 나타내는 기본 비교급 구문."
+    },
+    {
       "id": "29",
       "th": "~แล้ว",
       "roman": "~láeo",
@@ -589,6 +597,86 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "ko": "~해 두다 / 먼저 ~하다",
       "formula": "동사 + ไว้ (wái, ~해 두다) / ก่อน (kòon, 먼저/일단)",
       "nuance": "동사 뒤에 ไว้(wái)를 붙이면 동작 결과의 유지·사전 준비를, ก่อน(kòon)을 붙이면 다른 일보다 우선하거나 일단 잠시 하는 행동을 나타냄."
+    },
+    {
+      "id": "41",
+      "th": "ขอบคุณ(ที่)~",
+      "roman": "khòop-khun (thîi)~",
+      "ko": "고마워 / ~해 줘서 고마워",
+      "formula": "ขอบคุณ(ที่) + 이유/행동",
+      "nuance": "도움이나 배려에 진심으로 고마움을 전할 때 쓰는 표현."
+    },
+    {
+      "id": "42",
+      "th": "กำลัง~",
+      "roman": "kam-lang~",
+      "ko": "지금 ~하는 중이다",
+      "formula": "주어 + กำลัง + 동사 (+ อยู่)",
+      "nuance": "현재 진행 중인 동작이나 상황을 생생하게 나타낼 때 사용."
+    },
+    {
+      "id": "43",
+      "th": "ทำให้~",
+      "roman": "tham hâi~",
+      "ko": "~를 ~하게 만들다",
+      "formula": "주어/원인 + ทำให้ + 대상 + 상태/동사",
+      "nuance": "상대나 사건 때문에 특정 감정·결과가 생겨남을 표현."
+    },
+    {
+      "id": "44",
+      "th": "ถึง~ก็~",
+      "roman": "thǔeng ~ kô ~",
+      "ko": "비록 ~라도 ~하다",
+      "formula": "ถึง(แม้) + 양보절 + ก็ + 결과절",
+      "nuance": "조건이나 상황을 인정하면서도 흔들리지 않는 진심·결론을 강조."
+    },
+    {
+      "id": "45",
+      "th": "เพิ่ง~",
+      "roman": "phôeng~",
+      "ko": "방금 / 이제 막 ~했어",
+      "formula": "주어 + เพิ่ง + 동사",
+      "nuance": "동작이 아주 최근에 막 이루어졌음을 나타내는 부사."
+    },
+    {
+      "id": "46",
+      "th": "~หรือยัง",
+      "roman": "~rǔe yang",
+      "ko": "벌써 ~했어? / 아직이야?",
+      "formula": "동사구 + หรือยัง (구어: ยัง)",
+      "nuance": "어떤 동작이 완료되었는지 가볍게 확인할 때 쓰는 의문 표현."
+    },
+    {
+      "id": "47",
+      "th": "นึกว่า~",
+      "roman": "núek wâa~",
+      "ko": "~인 줄 알았어",
+      "formula": "주어 + นึกว่า + 착각한 내용",
+      "nuance": "실제와 다르게 짐작하거나 오해했음을 말할 때 쓰는 구어 표현."
+    },
+    {
+      "id": "48",
+      "th": "ไม่น่า~(เลย)",
+      "roman": "mâi nâa~(loei)",
+      "ko": "~하지 말았어야 했는데 / ~할 리 없어",
+      "formula": "주어 + ไม่น่า + 동사 (+ เลย)",
+      "nuance": "후회('~하지 말 걸') 또는 부정적 추측('~할 리 없다')을 표현."
+    },
+    {
+      "id": "49",
+      "th": "~ไม่ได้",
+      "roman": "~mâi dâi",
+      "ko": "~할 수 없다 / ~하면 안 된다",
+      "formula": "동사구 + ไม่ได้",
+      "nuance": "동사 뒤에 놓여 불가능하거나 허용되지 않음을 단호히 표현."
+    },
+    {
+      "id": "50",
+      "th": "~ไม่ไหว",
+      "roman": "~mâi wǎi",
+      "ko": "도저히 ~못 하겠어 / 못 버티겠어",
+      "formula": "동사/감정동사 + ไม่ไหว",
+      "nuance": "체력·감정이 한계에 다다라 더는 감당하기 어렵다는 표현."
     }
   ],
   "scenes": [
@@ -853,6 +941,96 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB118",
+      "p": "41",
+      "ep": 1,
+      "part": 3,
+      "vid": "0sx2_SvRHRM",
+      "sec": 37,
+      "spk": "란 → 멧사이",
+      "th": "ขอบคุณสำหรับทิชชู่เปียกวันนั้นนะคะ แล้วก็ขอโทษที่ไม่ได้มาแนะนำตัวจริง ๆ สักที",
+      "roman": "khòop-khun sǎm-ràp thít-chûu pìak wan nán ná khá, láeo kô khǒo-thôot thîi mâi dâi maa náe-nam tua jing-jing sàk thii",
+      "ko": "그날 물티슈 정말 감사했어요. 그리고 제대로 인사드리러 못 와서 죄송해요.",
+      "vocab": [
+        [
+          "ทิชชู่เปียก",
+          "thít-chûu pìak",
+          "물티슈"
+        ],
+        [
+          "แนะนำตัว",
+          "náe-nam tua",
+          "자기소개하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB119",
+      "p": "38",
+      "ep": 1,
+      "part": 3,
+      "vid": "0sx2_SvRHRM",
+      "sec": 130,
+      "spk": "란 → 영업팀",
+      "th": "ไม่เป็นไรหรอก พี่โอเค",
+      "roman": "mâi pen rai ròok, phîi oo-khee",
+      "ko": "괜찮아, 나 아무렇지도 않아.",
+      "vocab": [
+        [
+          "โอเค",
+          "oo-khee",
+          "괜찮다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB120",
+      "p": "11",
+      "ep": 1,
+      "part": 3,
+      "vid": "0sx2_SvRHRM",
+      "sec": 314,
+      "spk": "란 → 영업팀",
+      "th": "พอเป็นแบบนี้แล้ว เราต้องไปขอโทษเขาเลยอ่ะ เอางี้ เราไปขอโทษพร้อมกันนี่แหละ",
+      "roman": "phoo pen bàep níi láeo, rao tông pai khǒo-thôot khǎo loei à, ao ngíi, rao pai khǒo-thôot phróom kan nîi làe",
+      "ko": "이렇게 된 이상 당장 가서 사과해야 해. 이렇게 하자, 우리 다 같이 가서 사과하자.",
+      "vocab": [
+        [
+          "พร้อมกัน",
+          "phróom kan",
+          "함께, 동시에"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB121",
+      "p": "29",
+      "ep": 1,
+      "part": 3,
+      "vid": "0sx2_SvRHRM",
+      "sec": 345,
+      "spk": "란 → 와인(혼잣말)",
+      "th": "คืออยากจะมาขอโทษอ่ะ โกรธกับผีอะไรล่ะ นั่นงอนชัด ๆ",
+      "roman": "khue yàak jà maa khǒo-thôot à, kròot kàp phǐi à-rai lâ, nân ngoon chát-chát",
+      "ko": "사과하러 왔는데... 화 안 났긴 뭘 안 나, 딱 봐도 삐졌구만.",
+      "vocab": [
+        [
+          "งอน",
+          "ngoon",
+          "삐지다"
+        ],
+        [
+          "ชัด ๆ",
+          "chát-chát",
+          "딱 봐도, 명백히"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "19",
       "ep": 1,
       "part": 3,
@@ -876,6 +1054,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       ],
       "id": "EWB011",
       "note": ""
+    },
+    {
+      "id": "EWB122",
+      "p": "17",
+      "ep": 1,
+      "part": 3,
+      "vid": "0sx2_SvRHRM",
+      "sec": 395,
+      "spk": "란 → 와인",
+      "th": "อยากให้มันเป็นแค่วันไนต์สแตนด์เหรอ หรือคุณไวน์อยากเป็นเฟรนด์วิธเบเนฟิตคะ",
+      "roman": "yàak hâi man pen khâe wan-nái-sà-taen rǒe, rǔe khun wai yàak pen freen wít bee-nee-fìt khá",
+      "ko": "그냥 원나잇 스탠드로 끝내고 싶으세요? 아니면 프렌즈 위드 베네핏 하실래요?",
+      "vocab": [
+        [
+          "แค่",
+          "khâe",
+          "단지"
+        ],
+        [
+          "หรือ",
+          "rǔe",
+          "아니면"
+        ]
+      ],
+      "note": "1화 엔딩 훅: 란이 와인에게 FWB 관계를 처음 제안하는 순간."
     },
     {
       "p": "26",
@@ -1073,6 +1276,71 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB123",
+      "p": "11",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 32,
+      "spk": "와인 → 땡꽈",
+      "th": "สำหรับพี่อ่ะนะ สิ่งที่สำคัญที่สุดก็คือ กฎระเบียบและความถูกต้อง",
+      "roman": "sǎm-ràp phîi à ná, sìng thîi sǎm-khan thîi-sùt kô khue, kòt rá-bìap láe khwaam thùuk-tông",
+      "ko": "나한테 가장 중요한 건 규칙과 원칙이야.",
+      "vocab": [
+        [
+          "กฎระเบียบ",
+          "kòt rá-bìap",
+          "규칙, 규정"
+        ],
+        [
+          "ความถูกต้อง",
+          "khwaam thùuk-tông",
+          "올바름, 원칙"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB124",
+      "p": "21",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 63,
+      "spk": "와인 → 땡꽈",
+      "th": "แตงกวาเองก็อย่าเก็บเรื่องนี้ไปคิดมากเลยนะ",
+      "roman": "taeng-kwaa eeng kô yàa kèp rûeang níi pai khít mâak loei ná",
+      "ko": "땡꽈도 이 일로 너무 마음 쓰지 마.",
+      "vocab": [
+        [
+          "เก็บไปคิดมาก",
+          "kèp pai khít mâak",
+          "마음에 담아 두고 고민하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB125",
+      "p": "28",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 298,
+      "spk": "와인 → 혼잣말",
+      "th": "คงไม่มีอะไรแย่ไปกว่านี้แล้วล่ะ",
+      "roman": "khong mâi mii à-rai yâe pai kwàa níi láeo lâ",
+      "ko": "이보다 더 최악일 순 없겠지.",
+      "vocab": [
+        [
+          "แย่กว่า",
+          "yâe kwàa",
+          "더 최악이다"
+        ]
+      ],
+      "note": "볼링장 회식에서 란과 같은 팀이 되어 버린 와인의 탄식."
+    },
+    {
       "p": "08",
       "ep": 2,
       "part": 2,
@@ -1098,6 +1366,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB126",
+      "p": "24",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 502,
+      "spk": "란 ↔ 와인",
+      "th": "ชอบไหมคะ ถ้าชอบเดี๋ยวลัลล์ไปสั่งให้อีก / ชอบค่ะ",
+      "roman": "chôop mǎi khá, thâa chôop dǐao lan pai sàng hâi ìik / chôop khâ",
+      "ko": "마음에 드세요? 좋으면 제가 또 시켜 드릴게요. / 좋아요.",
+      "vocab": [
+        [
+          "สั่งให้",
+          "sàng hâi",
+          "주문해 주다"
+        ]
+      ],
+      "note": "술을 못 마시는 와인을 위해 란이 센스 있게 무알코올 목테일을 챙겨 주는 장면."
+    },
+    {
+      "id": "EWB127",
+      "p": "01",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 575,
+      "spk": "란 → 와인",
+      "th": "คนญี่ปุ่นเขามีความเชื่อว่าถ้าเราตื่นเต้นให้เขียนคำว่าคนแล้วก็กลืนเข้าไป แต่เราเป็นคนไทย ลัลล์ก็เลยขอเขียนคำนี้",
+      "roman": "khon yîi-pùn khǎo mii khwaam chûea wâa thâa rao tùen-tên hâi khǐan kham wâa khon láeo kô kluen khâo pai, tàe rao pen khon thai, lan kô loei khǒo khǐan kham níi",
+      "ko": "일본 사람들은 긴장될 때 '사람 인' 자를 써서 삼키는 풍습이 있대요. 우린 태국인이니까 제가 이 글자를 써 드릴게요.",
+      "vocab": [
+        [
+          "ตื่นเต้น",
+          "tùen-tên",
+          "긴장하다"
+        ],
+        [
+          "ความเชื่อ",
+          "khwaam chûea",
+          "믿음, 풍습"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "27",
       "ep": 2,
       "part": 2,
@@ -1120,6 +1433,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB021",
+      "note": ""
+    },
+    {
+      "id": "EWB128",
+      "p": "19",
+      "ep": 2,
+      "part": 2,
+      "vid": "RfA67TyAjS4",
+      "sec": 704,
+      "spk": "와인 → 란",
+      "th": "นอกจากเรื่องงาน วันนี้ก็มีอีกเรื่องที่ไวน์อยากหลุดออกจากกรอบตัวเองดูค่ะ เรื่องที่เราจะเป็นเฟรนด์วิธเบเนฟิตกัน",
+      "roman": "nôok-jàak rûeang ngaan, wan níi kô mii ìik rûeang thîi wai yàak lùt òok jàak kròop tua-eeng duu khâ, rûeang thîi rao jà pen freen wít bee-nee-fìt kan",
+      "ko": "일 말고도 오늘 제 틀을 한번 깨 보고 싶은 게 하나 더 있어요. 우리 프렌즈 위드 베네핏 하기로 한 그 일 말이에요.",
+      "vocab": [
+        [
+          "หลุดออกจากกรอบ",
+          "lùt òok jàak kròop",
+          "자기 틀을 깨고 나오다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1318,6 +1651,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB129",
+      "p": "22",
+      "ep": 2,
+      "part": 4,
+      "vid": "IYABof5lJXI",
+      "sec": 103,
+      "spk": "와인 → 란",
+      "th": "รอบก่อนหน้านี้เราสองคนสติไม่ค่อยเต็มร้อยกันใช่ไหม ที่ผ่านมาเราสองคนอาจจะรู้สึกดีเพราะว่าเราเมาก็ได้",
+      "roman": "rôop kòon-nâa níi rao sǒong khon sà-tì mâi khôi tem róoi kan châi mǎi, thîi phàan maa rao sǒong khon àat jà rúu-sùek dii phró-wâa rao mao kô dâi",
+      "ko": "저번엔 우리 둘 다 제정신이 아니었잖아요. 그동안 좋았던 건 술에 취해서 그랬을지도 몰라요.",
+      "vocab": [
+        [
+          "สติไม่เต็มร้อย",
+          "sà-tì mâi tem róoi",
+          "제정신이 아니다"
+        ],
+        [
+          "ที่ผ่านมา",
+          "thîi phàan maa",
+          "그동안"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "30",
       "ep": 2,
       "part": 4,
@@ -1343,6 +1701,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB130",
+      "p": "16",
+      "ep": 2,
+      "part": 4,
+      "vid": "IYABof5lJXI",
+      "sec": 151,
+      "spk": "란 → 와인",
+      "th": "อยากลองให้แน่ใจใช่ไหม งั้นเราเริ่มงานกันเมื่อไหร่ดี",
+      "roman": "yàak loong hâi nâe-jai châi mǎi, ngán rao rôem ngaan kan mûea-rài dii",
+      "ko": "확실히 확인해 보고 싶은 거죠? 그럼 우리 언제 '수습 기간' 시작할까요?",
+      "vocab": [
+        [
+          "แน่ใจ",
+          "nâe-jai",
+          "확신하다"
+        ],
+        [
+          "เริ่มงาน",
+          "rôem ngaan",
+          "일을 시작하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "10",
       "ep": 2,
       "part": 4,
@@ -1365,6 +1748,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB031",
+      "note": ""
+    },
+    {
+      "id": "EWB131",
+      "p": "37",
+      "ep": 2,
+      "part": 4,
+      "vid": "IYABof5lJXI",
+      "sec": 419,
+      "spk": "와인 ↔ 란",
+      "th": "ไวน์ยังไม่เคยมีแฟน แล้วก็ไม่เคยมีเฟรนด์วิธด้วย / นี่มันก็ครั้งแรกของลัลล์เหมือนกัน",
+      "roman": "wai yang mâi khoei mii faen, láeo kô mâi khoei mii freen-wít dûai / nîi man kô khráng râek khǒong lan mǔean-kan",
+      "ko": "난 연애해 본 적도 없고, 이런 관계도 처음이야. / 나도 이번이 처음이야.",
+      "vocab": [
+        [
+          "ครั้งแรก",
+          "khráng râek",
+          "처음"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1468,6 +1871,76 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB132",
+      "p": "25",
+      "ep": 3,
+      "part": 2,
+      "vid": "uHtcgRA8wdg",
+      "sec": 27,
+      "spk": "와인 → 란",
+      "th": "ชอบมาก ชอบอาหาร ชอบที่เที่ยวที่นู่น ชอบมังงะแล้วก็ชอบอนิเมะ ที่มาทำงานบริษัทญี่ปุ่นก็เพราะว่าอยากไปเนี่ยแหละ",
+      "roman": "chôop mâak, chôop aa-hǎan, chôop thîi thîao thîi nûun, chôop mang-ngà láeo kô chôop à-ní-mé, thîi maa tham-ngaan bòo-rì-sàt yîi-pùn kô phró-wâa yàak pai nîa làe",
+      "ko": "엄청 좋아해. 음식도, 여행지도, 만화랑 애니도 다 좋아. 일본 회사에 들어온 것도 일본에 가고 싶어서였어.",
+      "vocab": [
+        [
+          "ที่เที่ยว",
+          "thîi thîao",
+          "여행지"
+        ],
+        [
+          "บริษัทญี่ปุ่น",
+          "bòo-rì-sàt yîi-pùn",
+          "일본 회사"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB133",
+      "p": "12",
+      "ep": 3,
+      "part": 2,
+      "vid": "uHtcgRA8wdg",
+      "sec": 58,
+      "spk": "와인 ↔ 란",
+      "th": "งั้นก็ไปอ้อนพี่จันทราให้ลาหยุดยาวให้ไวน์สิ / งั้นถ้าลัลล์ขอได้ ไปด้วยกันป่ะล่ะ",
+      "roman": "ngán kô pai ôon phîi jan-thraa hâi laa yùt yaao hâi wai sì / ngán thâa lan khǒo dâi, pai dûai-kan pà lâ",
+      "ko": "그럼 잔트라 언니한테 애교 부려서 긴 휴가 받아 내 봐. / 그럼 내가 휴가 받아 내면 같이 갈래?",
+      "vocab": [
+        [
+          "อ้อน",
+          "ôon",
+          "애교 부리다"
+        ],
+        [
+          "หยุดยาว",
+          "yùt yaao",
+          "긴 휴가"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB134",
+      "p": "03",
+      "ep": 3,
+      "part": 2,
+      "vid": "uHtcgRA8wdg",
+      "sec": 122,
+      "spk": "란 → 와인",
+      "th": "ขอเวลาแป๊บนึงได้ป่ะ ว่าแล้วว่าไวน์ต้องเข้ากับสีนี้",
+      "roman": "khǒo wee-laa páep nueng dâi pà, wâa láeo wâa wai tông khâo kàp sǐi níi",
+      "ko": "잠깐만 시간 내줄래? 역시 이 색이 와인이랑 딱 어울릴 줄 알았어.",
+      "vocab": [
+        [
+          "เข้ากับ~",
+          "khâo kàp~",
+          "~와 잘 어울리다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "39",
       "ep": 3,
       "part": 2,
@@ -1515,6 +1988,46 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB037",
+      "note": ""
+    },
+    {
+      "id": "EWB135",
+      "p": "33",
+      "ep": 3,
+      "part": 2,
+      "vid": "uHtcgRA8wdg",
+      "sec": 540,
+      "spk": "와인 → 란",
+      "th": "ทีมเซลล์ไม่ต้องมาก็ได้ไม่ใช่เหรอ",
+      "roman": "thiim seeo mâi tông maa kô dâi mâi châi rǒe",
+      "ko": "영업팀은 안 와도 되는 거 아니었어요?",
+      "vocab": [
+        [
+          "ทีมเซลล์",
+          "thiim seeo",
+          "영업팀"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB136",
+      "p": "24",
+      "ep": 3,
+      "part": 2,
+      "vid": "uHtcgRA8wdg",
+      "sec": 600,
+      "spk": "란 ↔ 와인",
+      "th": "เอามา เดี๋ยวทำเอง / เดี๋ยวแปะให้",
+      "roman": "ao maa, dǐao tham eeng / dǐao pàe hâi",
+      "ko": "이리 줘, 내가 할게. / 내가 붙여 줄게.",
+      "vocab": [
+        [
+          "แปะ",
+          "pàe",
+          "(밴드를) 붙이다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1643,6 +2156,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB137",
+      "p": "24",
+      "ep": 3,
+      "part": 4,
+      "vid": "_0taVuq_eTw",
+      "sec": 165,
+      "spk": "와인 → 란",
+      "th": "งั้นทำแบบนี้ไหม ย้ายใส่กระถางแล้วเดี๋ยวเอาไปปลูกลงดินที่บ้านให้",
+      "roman": "ngán tham bàep níi mǎi, yáai sài krà-thǎang láeo dǐao ao pai plùuk long din thîi bâan hâi",
+      "ko": "그럼 이렇게 할래? 화분에 옮겨 담아서 내가 집에 가져가 땅에 심어 줄게.",
+      "vocab": [
+        [
+          "กระถาง",
+          "krà-thǎang",
+          "화분"
+        ],
+        [
+          "ปลูก",
+          "plùuk",
+          "심다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB138",
+      "p": "28",
+      "ep": 3,
+      "part": 4,
+      "vid": "_0taVuq_eTw",
+      "sec": 208,
+      "spk": "와인 → 란",
+      "th": "ก็ดีกว่าคนที่ไม่รู้อะไรเลยเหมือนคนแถวนี้แล้วกัน",
+      "roman": "kô dii kwàa khon thîi mâi rúu à-rai loei mǔean khon thǎeo níi láeo-kan",
+      "ko": "여기 옆에 있는 아무것도 모르는 사람보다는 낫지 뭐.",
+      "vocab": [
+        [
+          "คนแถวนี้",
+          "khon thǎeo níi",
+          "여기 옆에 있는 사람"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "37",
       "ep": 3,
       "part": 4,
@@ -1665,6 +2223,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB043",
+      "note": ""
+    },
+    {
+      "id": "EWB139",
+      "p": "50",
+      "ep": 3,
+      "part": 4,
+      "vid": "_0taVuq_eTw",
+      "sec": 265,
+      "spk": "란 → 영업팀",
+      "th": "โห ปวดท้องเลยอ่ะ สงสัยขับไม่ไหวแล้วอ่ะ บาสขับกลับให้หน่อยดิ",
+      "roman": "hǒo, pùat thóong loei à, sǒng-sǎi khàp mâi wǎi láeo à, báat khàp klàp hâi nòi dì",
+      "ko": "으, 배가 너무 아파서 운전 못 하겠어. 바스야, 대신 운전해서 돌아가 줄래?",
+      "vocab": [
+        [
+          "ปวดท้อง",
+          "pùat thóong",
+          "배가 아프다"
+        ],
+        [
+          "ขับไม่ไหว",
+          "khàp mâi wǎi",
+          "도저히 운전 못 하겠다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB140",
+      "p": "41",
+      "ep": 3,
+      "part": 4,
+      "vid": "_0taVuq_eTw",
+      "sec": 421,
+      "spk": "와인 ↔ 란",
+      "th": "อร่อยเลย งั้นกินเยอะ ๆ นะ / ขอบคุณนะ",
+      "roman": "à-ròi loei, ngán kin yóe-yóe ná / khòop-khun ná",
+      "ko": "맛있다, 많이 먹어. / 고마워.",
+      "vocab": [
+        [
+          "กินเยอะ ๆ",
+          "kin yóe-yóe",
+          "많이 먹다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1693,6 +2296,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB141",
+      "p": "03",
+      "ep": 3,
+      "part": 4,
+      "vid": "_0taVuq_eTw",
+      "sec": 533,
+      "spk": "란 → 와인",
+      "th": "ขอเลยนะ อดทนมาตั้งแต่เมื่อวานแล้วนะ",
+      "roman": "khǒo loei ná, òt-thon maa tâng-tàe mûea-waan láeo ná",
+      "ko": "이제 참지 않을래. 어제부터 꾹 참아 왔단 말이야.",
+      "vocab": [
+        [
+          "อดทน",
+          "òt-thon",
+          "참다, 견디다"
+        ],
+        [
+          "ตั้งแต่เมื่อวาน",
+          "tâng-tàe mûea-waan",
+          "어제부터"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB142",
+      "p": "47",
+      "ep": 4,
+      "part": 1,
+      "vid": "KkKsNU21U3w",
+      "sec": 470,
+      "spk": "란 → 와인",
+      "th": "จะกลับแล้วเหรอ นึกว่าออกไปหาลูกค้าแล้วจะไม่กลับเข้ามาแล้วซะอีก",
+      "roman": "jà klàp láeo rǒe, núek wâa òok pai hǎa lûuk-kháa láeo jà mâi klàp khâo maa láeo sá ìik",
+      "ko": "벌써 퇴근해? 외근 나갔다가 안 돌아올 줄 알았더니.",
+      "vocab": [
+        [
+          "ซะอีก",
+          "sá ìik",
+          "오히려 ~인 줄 알았더니"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "01",
       "ep": 4,
       "part": 1,
@@ -1715,6 +2363,56 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB045",
+      "note": ""
+    },
+    {
+      "id": "EWB143",
+      "p": "07",
+      "ep": 4,
+      "part": 1,
+      "vid": "KkKsNU21U3w",
+      "sec": 752,
+      "spk": "와인 → 란",
+      "th": "เมื่อตอนเที่ยงไปเดินเล่นตลาดนัดฝั่งตรงข้ามมา เห็นแล้วนึกถึงลัลล์ ถ้าอยากปลูกต้นไม้ เริ่มจากปลูกอะไรง่าย ๆ ก่อนแล้วกัน",
+      "roman": "mûea toon thîang pai doen lên tà-làat nát fàng trong-khâam maa, hěn láeo núek-thǔeng lan, thâa yàak plùuk tôn-mái, rôem jàak plùuk à-rai ngâai-ngâai kòon láeo-kan",
+      "ko": "점심때 길 건너 시장 구경 갔다가 보고 네 생각 났어. 식물 키우고 싶으면 쉬운 것부터 시작해 봐.",
+      "vocab": [
+        [
+          "ตลาดนัด",
+          "tà-làat nát",
+          "장터, 플리마켓"
+        ],
+        [
+          "นึกถึง",
+          "núek-thǔeng",
+          "떠올리다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB144",
+      "p": "41",
+      "ep": 4,
+      "part": 1,
+      "vid": "KkKsNU21U3w",
+      "sec": 766,
+      "spk": "란 → 와인",
+      "th": "ขอบคุณนะ เดี๋ยวจะพยายามเลี้ยงอย่างดีเลย",
+      "roman": "khòop-khun ná, dǐao jà phá-yaa-yaam líang yàang dii loei",
+      "ko": "고마워, 정성껏 잘 키워 볼게.",
+      "vocab": [
+        [
+          "พยายาม",
+          "phá-yaa-yaam",
+          "노력하다"
+        ],
+        [
+          "เลี้ยง",
+          "líang",
+          "키우다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1743,6 +2441,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB145",
+      "p": "40",
+      "ep": 4,
+      "part": 1,
+      "vid": "KkKsNU21U3w",
+      "sec": 805,
+      "spk": "란 → 와인",
+      "th": "โอเค งั้นเดี๋ยวขอเคลียร์งานแป๊บนึง แล้วไปรับที่คอนโดนะ",
+      "roman": "oo-khee, ngán dǐao khǒo khlia ngaan páep nueng, láeo pai ráp thîi khoon-doo ná",
+      "ko": "좋아, 그럼 잠깐 일만 정리하고 콘도로 데리러 갈게.",
+      "vocab": [
+        [
+          "เคลียร์งาน",
+          "khlia ngaan",
+          "일을 정리하다"
+        ],
+        [
+          "ไปรับ",
+          "pai ráp",
+          "데리러 가다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "38",
       "ep": 4,
       "part": 2,
@@ -1768,6 +2491,81 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB146",
+      "p": "12",
+      "ep": 4,
+      "part": 2,
+      "vid": "H50jdxOZ_dY",
+      "sec": 197,
+      "spk": "란 → 와인",
+      "th": "รอช่างมาก่อนก็ไม่ได้ นี่ยิ่งนานมันยิ่งซึมนะ แล้วถ้าไปโดนระบบไฟฟ้า งานหยาบเลย",
+      "roman": "roo châang maa kòon kô mâi dâi, nîi yîng naan man yîng suem ná, láeo thâa pai doon rá-bòp fai-fáa, ngaan yàap loei",
+      "ko": "수리기사 기다릴 때가 아니야, 오래 둘수록 물이 더 스며든다고. 전기 배선에 닿기라도 하면 큰일이야.",
+      "vocab": [
+        [
+          "ซึม",
+          "suem",
+          "스며들다"
+        ],
+        [
+          "งานหยาบ",
+          "ngaan yàap",
+          "큰일 나다, 골치 아파지다(구어)"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB147",
+      "p": "41",
+      "ep": 4,
+      "part": 2,
+      "vid": "H50jdxOZ_dY",
+      "sec": 374,
+      "spk": "와인 ↔ 란",
+      "th": "ปากหวานแบบนี้เอง มิน่าถึงขายเก่ง / อันนี้ชมหรือด่าคะ จะได้ทำอารมณ์ถูก / ก็ขอบคุณนะ อุตส่าห์คุยให้",
+      "roman": "pàak wǎan bàep níi eeng, mí-nâa thǔeng khǎai kèng / an níi chom rǔe dàa khá, jà dâi tham aa-rom thùuk / kô khòop-khun ná, ùt-sàa khui hâi",
+      "ko": "이렇게 말솜씨가 좋으니 영업을 잘하지. / 칭찬이야 욕이야? 표정 맞추게 알려 줘. / 고맙다는 뜻이야, 일부러 대신 얘기해 줘서.",
+      "vocab": [
+        [
+          "มิน่า",
+          "mí-nâa",
+          "어쩐지"
+        ],
+        [
+          "อุตส่าห์",
+          "ùt-sàa",
+          "일부러, 애써"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB148",
+      "p": "49",
+      "ep": 4,
+      "part": 2,
+      "vid": "H50jdxOZ_dY",
+      "sec": 482,
+      "spk": "와인 ↔ 란",
+      "th": "ไม่ได้หรอก เดี๋ยวคนที่บริษัทสงสัย / ก็ไม่ต้องไปกลับพร้อมกันดิ ถ้าเราแยกไปกลับใครเขาจะไปรู้",
+      "roman": "mâi dâi ròok, dǐao khon thîi bòo-rì-sàt sǒng-sǎi / kô mâi tông pai klàp phróom kan dì, thâa rao yâek pai klàp khrai khǎo jà pai rúu",
+      "ko": "안 돼, 회사 사람들이 의심할 거야. / 출퇴근만 따로 하면 되지, 따로 다니면 누가 알겠어.",
+      "vocab": [
+        [
+          "สงสัย",
+          "sǒng-sǎi",
+          "의심하다"
+        ],
+        [
+          "แยกไปกลับ",
+          "yâek pai klàp",
+          "따로 출퇴근하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "02",
       "ep": 4,
       "part": 2,
@@ -1790,6 +2588,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB048",
+      "note": ""
+    },
+    {
+      "id": "EWB149",
+      "p": "02",
+      "ep": 4,
+      "part": 2,
+      "vid": "H50jdxOZ_dY",
+      "sec": 528,
+      "spk": "와인 → 란",
+      "th": "ก็ได้ ถ้างั้นขอไปอยู่ด้วยหน่อยนะ รอไวน์ก่อนนะ เดี๋ยวไปเก็บของก่อน",
+      "roman": "kô dâi, thâa ngán khǒo pai yùu dûai nòi ná, roo wai kòon ná, dǐao pai kèp khǒong kòon",
+      "ko": "알았어, 그럼 신세 좀 질게. 잠깐만 기다려, 짐 좀 챙겨 올게.",
+      "vocab": [
+        [
+          "เก็บของ",
+          "kèp khǒong",
+          "짐을 싸다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB150",
+      "p": "12",
+      "ep": 4,
+      "part": 2,
+      "vid": "H50jdxOZ_dY",
+      "sec": 568,
+      "spk": "와인 → 란",
+      "th": "อ๋อ กลิ่นโยเกิร์ตที่ได้กลิ่นบ่อย ๆ ลองทาไหม ถ้าได้กลิ่นนี้มันก็เหมือนไวน์อยู่ด้วยตลอดอ่ะ",
+      "roman": "ǒo, klìn yoo-kòet thîi dâi klìn bòi-bòi, loong thaa mǎi, thâa dâi klìn níi man kô mǔean wai yùu dûai tà-lòot à",
+      "ko": "아, 자주 나던 그 요거트 향이구나. 한번 발라 볼래? 이 향이 나면 내가 늘 옆에 있는 것 같을 텐데.",
+      "vocab": [
+        [
+          "กลิ่น",
+          "klìn",
+          "향기"
+        ],
+        [
+          "ทา",
+          "thaa",
+          "바르다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -1888,6 +2731,46 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB151",
+      "p": "08",
+      "ep": 4,
+      "part": 4,
+      "vid": "mvNAthnaI5o",
+      "sec": 180,
+      "spk": "란 → 뉴",
+      "th": "ขอบคุณคุณนิวมากเลยนะคะที่เข้ามาช่วยตลอดเลย คือปกติแล้วพวกนั้นทางทีมลัลล์ทำอยู่แล้ว ปล่อยให้ทางทีมลัลล์ทำต่อไปดีกว่านะคะ",
+      "roman": "khòop-khun khun niu mâak loei ná khá thîi khâo maa chûai tà-lòot loei, khue pòk-kà-tì láeo phûak nán thaang thiim lan tham yùu láeo, plòi hâi thaang thiim lan tham tòo pai dii kwàa ná khá",
+      "ko": "매번 도와주셔서 정말 감사해요, 뉴 씨. 근데 원래 그건 저희 팀이 맡던 일이라 저희 팀이 계속 진행하는 게 낫겠네요.",
+      "vocab": [
+        [
+          "ปล่อยให้",
+          "plòi hâi",
+          "~하게 맡겨 두다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB152",
+      "p": "36",
+      "ep": 4,
+      "part": 4,
+      "vid": "mvNAthnaI5o",
+      "sec": 369,
+      "spk": "와인 → 란",
+      "th": "ไม่อยากพูดถึงอ่ะ ขอไม่พูดได้ไหม",
+      "roman": "mâi yàak phûut thǔeng à, khǒo mâi phûut dâi mǎi",
+      "ko": "그 사람 얘기하고 싶지 않아. 말 안 해도 될까?",
+      "vocab": [
+        [
+          "พูดถึง",
+          "phûut thǔeng",
+          "~에 대해 언급하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "04",
       "ep": 4,
       "part": 4,
@@ -1935,6 +2818,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB054",
+      "note": ""
+    },
+    {
+      "id": "EWB153",
+      "p": "33",
+      "ep": 4,
+      "part": 4,
+      "vid": "mvNAthnaI5o",
+      "sec": 425,
+      "spk": "와인 → 란",
+      "th": "จะว่าไปแล้วเราไม่ได้คบกันอยู่ ลัลล์ไม่เห็นต้องเอาคำพูดของไวน์ไปคิดมากเลย",
+      "roman": "jà wâa pai láeo rao mâi dâi khóp kan yùu, lan mâi hěn tông ao kham-phûut khǒong wai pai khít mâak loei",
+      "ko": "따지고 보면 우리 사귀는 사이도 아니잖아. 내 말에 그렇게 신경 쓸 필요 없어.",
+      "vocab": [
+        [
+          "จะว่าไปแล้ว",
+          "jà wâa pai láeo",
+          "따지고 보면"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2013,6 +2916,71 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB154",
+      "p": "18",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 62,
+      "spk": "와인 → 땡꽈",
+      "th": "ที่พี่เรียกแตงกวามาวันนี้ เพราะพี่มีเรื่องอยากจะคุยด้วย แต่ว่าเรื่องนี้ห้ามใครในออฟฟิศรู้เด็ดขาด",
+      "roman": "thîi phîi rîak taeng-kwaa maa wan níi, phró phîi mii rûeang yàak jà khui dûai, tàe-wâa rûeang níi hâam khrai nai óof-fít rúu dèt-khàat",
+      "ko": "오늘 너를 부른 건 할 얘기가 있어서야. 근데 이 일은 회사 사람들 아무도 몰라야 해, 절대 비밀이야.",
+      "vocab": [
+        [
+          "เด็ดขาด",
+          "dèt-khàat",
+          "절대로"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB155",
+      "p": "45",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 171,
+      "spk": "와인 → 란",
+      "th": "เมื่อกี้พี่ปูคนข้างห้องเพิ่งโทรมาบอกว่าห้องไวน์ซ่อมเสร็จแล้วอ่ะ เกรงใจลัลล์น่ะ",
+      "roman": "mûea-kîi phîi puu khon khâang hôong phôeng thoo maa bòok wâa hôong wai sôom sèt láeo à, kreng-jai lan nâ",
+      "ko": "방금 옆집 언니한테 전화 왔는데 내 방 수리가 다 끝났대. 너한테 미안해서.",
+      "vocab": [
+        [
+          "ซ่อมเสร็จ",
+          "sôom sèt",
+          "수리가 끝나다"
+        ],
+        [
+          "เกรงใจ",
+          "kreng-jai",
+          "미안하다, 신세 지기 송구하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB156",
+      "p": "33",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 188,
+      "spk": "란 → 와인",
+      "th": "เฮ้ย ไม่ต้องเกรงใจ เรื่องแค่นี้เอง งั้นเดี๋ยวลัลล์ไปส่งนะ",
+      "roman": "hóei, mâi tông kreng-jai, rûeang khâe níi eeng, ngán dǐao lan pai sòng ná",
+      "ko": "에이, 미안해할 필요 없어, 이 정도쯤이야. 그럼 내가 데려다줄게.",
+      "vocab": [
+        [
+          "ไปส่ง",
+          "pai sòng",
+          "데려다주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "03",
       "ep": 5,
       "part": 2,
@@ -2035,6 +3003,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB058",
+      "note": ""
+    },
+    {
+      "id": "EWB157",
+      "p": "36",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 358,
+      "spk": "와인 → 란",
+      "th": "แล้วก็ลัลล์ไม่สบายใจตรงไหนบอกไวน์ได้เลยนะ ไวน์ไม่อยากให้ลัลล์อึดอัดอ่ะ",
+      "roman": "láeo kô lan mâi sà-baai-jai trong nǎi bòok wai dâi loei ná, wai mâi yàak hâi lan ùet-àt à",
+      "ko": "그리고 불편한 점 있으면 언제든 말해 줘. 네가 나 때문에 답답해하지 않았으면 해.",
+      "vocab": [
+        [
+          "ไม่สบายใจ",
+          "mâi sà-baai-jai",
+          "마음이 불편하다"
+        ],
+        [
+          "อึดอัด",
+          "ùet-àt",
+          "답답하다, 거북하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB158",
+      "p": "37",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 380,
+      "spk": "란 → 와인",
+      "th": "คิดมาก ลัลล์ไม่เคยคิดอะไรอย่างนั้นเลยนะ",
+      "roman": "khít mâak, lan mâi khoei khít à-rai yàang nán loei ná",
+      "ko": "지나친 걱정이야. 난 그런 생각 단 한 번도 한 적 없어.",
+      "vocab": [
+        [
+          "คิดมาก",
+          "khít mâak",
+          "쓸데없이 깊이 생각하다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2063,6 +3076,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB159",
+      "p": "42",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 680,
+      "spk": "란 → 와인",
+      "th": "คือตอนนี้ทีมลัลล์กำลังสงสัยว่าคุณนิวเขาเป็นหนอนในบริษัท",
+      "roman": "khue toon níi thiim lan kam-lang sǒng-sǎi wâa khun niu khǎo pen nǒon nai bòo-rì-sàt",
+      "ko": "지금 우리 팀에서 뉴 씨가 회사 내부 스파이라고 의심하고 있어.",
+      "vocab": [
+        [
+          "หนอน",
+          "nǒon",
+          "내부 첩자, 스파이(비유)"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB160",
+      "p": "11",
+      "ep": 5,
+      "part": 2,
+      "vid": "tP2TZqtIems",
+      "sec": 706,
+      "spk": "란 → 와인",
+      "th": "ตอนนี้ทางที่ดีที่สุดเลยอ่ะ ลัลล์คิดว่าเราจะต้องจับให้ได้ว่าคุณนิวเขาใช้ความลับบริษัทในการขโมยลูกค้าจริงไหม",
+      "roman": "toon níi thaang thîi dii thîi-sùt loei à, lan khít wâa rao jà tông jàp hâi dâi wâa khun niu khǎo chái khwaam-láp bòo-rì-sàt nai kaan khà-mooi lûuk-kháa jing mǎi",
+      "ko": "지금 최선의 방법은 뉴 씨가 회사 기밀을 써서 고객을 빼돌렸는지 확실히 잡아내는 거야.",
+      "vocab": [
+        [
+          "ความลับบริษัท",
+          "khwaam-láp bòo-rì-sàt",
+          "회사 기밀"
+        ],
+        [
+          "ขโมย",
+          "khà-mooi",
+          "훔치다, 빼돌리다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "05",
       "ep": 5,
       "part": 2,
@@ -2088,6 +3146,66 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB161",
+      "p": "39",
+      "ep": 5,
+      "part": 3,
+      "vid": "Y-mhXV1deeU",
+      "sec": 52,
+      "spk": "란 → 잔트라",
+      "th": "ลัลล์ไม่ได้จะปกปิดนะคะ ลัลล์แค่อยากจัดการด้วยตัวเองก่อน",
+      "roman": "lan mâi dâi jà pòk-pìt ná khá, lan khâe yàak jàt-kaan dûai tua-eeng kòon",
+      "ko": "숨기려던 게 아니라, 먼저 제 선에서 해결하고 싶었던 것뿐이에요.",
+      "vocab": [
+        [
+          "ปกปิด",
+          "pòk-pìt",
+          "은폐하다, 숨기다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB162",
+      "p": "39",
+      "ep": 5,
+      "part": 3,
+      "vid": "Y-mhXV1deeU",
+      "sec": 328,
+      "spk": "란 → 영업팀",
+      "th": "พี่ไม่ได้ต้องการคนที่ไม่เคยทำผิด แต่พี่ต้องการคนที่มีความรับผิดชอบ",
+      "roman": "phîi mâi dâi tông-kaan khon thîi mâi khoei tham phìt, tàe phîi tông-kaan khon thîi mii khwaam ráp-phìt-chôop",
+      "ko": "난 실수 한 번 안 하는 사람을 원하는 게 아니라, 책임감 있는 사람을 원해.",
+      "vocab": [
+        [
+          "ความรับผิดชอบ",
+          "khwaam ráp-phìt-chôop",
+          "책임감"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB163",
+      "p": "46",
+      "ep": 5,
+      "part": 3,
+      "vid": "Y-mhXV1deeU",
+      "sec": 392,
+      "spk": "란 → 와인",
+      "th": "กลับมาแล้วเหรอ เหนื่อยไหม แล้วนี่กินอะไรมาหรือยัง",
+      "roman": "klàp maa láeo rǒe, nùeai mǎi, láeo nîi kin à-rai maa rǔe yang",
+      "ko": "왔어? 피곤하지? 저녁은 뭐 좀 먹고 왔어?",
+      "vocab": [
+        [
+          "เหนื่อยไหม",
+          "nùeai mǎi",
+          "피곤해?"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "36",
       "ep": 5,
       "part": 3,
@@ -2110,6 +3228,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB061",
+      "note": ""
+    },
+    {
+      "id": "EWB164",
+      "p": "05",
+      "ep": 5,
+      "part": 3,
+      "vid": "Y-mhXV1deeU",
+      "sec": 434,
+      "spk": "란 → 와인",
+      "th": "แต่ไวน์ก็ควรรอลัลล์ไหม ไม่ใช่ไปบอกเองแบบนั้นอ่ะ",
+      "roman": "tàe wai kô khuan roo lan mǎi, mâi châi pai bòok eeng bàep nán à",
+      "ko": "그래도 날 좀 기다려 줘야 했잖아. 그렇게 혼자 가서 말해 버릴 게 아니라.",
+      "vocab": [
+        [
+          "ควร~",
+          "khuan~",
+          "~해야 마땅하다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2238,6 +3376,46 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB165",
+      "p": "24",
+      "ep": 6,
+      "part": 1,
+      "vid": "m7N0L1C0nig",
+      "sec": 58,
+      "spk": "란 → 눔님",
+      "th": "ไม่เป็นไร เดี๋ยวพี่ไปคุยกับคุณไวน์ให้เอง",
+      "roman": "mâi pen rai, dǐao phîi pai khui kàp khun wai hâi eeng",
+      "ko": "괜찮아, 내가 직접 와인 팀장님한테 가서 얘기해 줄게.",
+      "vocab": [
+        [
+          "คุยให้",
+          "khui hâi",
+          "대신 얘기해 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB166",
+      "p": "47",
+      "ep": 6,
+      "part": 1,
+      "vid": "m7N0L1C0nig",
+      "sec": 111,
+      "spk": "프라우 → 란",
+      "th": "พราวย้ายมาเป็นซีเนียร์บัญชีที่นี่แล้วค่ะ นึกว่าพี่ไวน์จะบอกพี่ลัลล์ทุกเรื่องซะอีก",
+      "roman": "phraao yáai maa pen sii-nia ban-chii thîi nîi láeo khâ, núek wâa phîi wai jà bòok phîi lan thúk rûeang sá ìik",
+      "ko": "저 여기 회계팀 시니어로 이직했어요. 와인 언니가 란 언니한테 다 말해 줬을 줄 알았는데요.",
+      "vocab": [
+        [
+          "ย้ายมา",
+          "yáai maa",
+          "옮겨 오다, 이직하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "19",
       "ep": 6,
       "part": 1,
@@ -2263,6 +3441,71 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB167",
+      "p": "28",
+      "ep": 6,
+      "part": 1,
+      "vid": "m7N0L1C0nig",
+      "sec": 670,
+      "spk": "와인 → 회식 자리",
+      "th": "พี่ไม่ได้อยากมีแฟนอ่ะ แล้วพี่ก็ไม่เชื่อด้วยนะว่าจะมีใครรักเราได้ดีกว่าเรารักตัวเอง",
+      "roman": "phîi mâi dâi yàak mii faen à, láeo phîi kô mâi chûea dûai ná wâa jà mii khrai rák rao dâi dii kwàa rao rák tua-eeng",
+      "ko": "난 연애하고 싶지 않아. 내가 나 자신을 사랑하는 것보다 더 잘 사랑해 줄 사람이 있다는 것도 안 믿고.",
+      "vocab": [
+        [
+          "รักตัวเอง",
+          "rák tua-eeng",
+          "자기 자신을 사랑하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB168",
+      "p": "28",
+      "ep": 6,
+      "part": 1,
+      "vid": "m7N0L1C0nig",
+      "sec": 689,
+      "spk": "와인 → 회식 자리",
+      "th": "พี่คิดว่าการมีแฟนสำหรับพี่อ่ะ เป็นภาระมากกว่ามีความสุขอีก อยู่คนเดียวดีกว่า",
+      "roman": "phîi khít wâa kaan mii faen sǎm-ràp phîi à, pen phaa-rá mâak kwàa mii khwaam-sùk ìik, yùu khon diao dii kwàa",
+      "ko": "나한테 연애는 행복보다 짐이 더 큰 것 같아. 혼자 지내는 게 나아.",
+      "vocab": [
+        [
+          "ภาระ",
+          "phaa-rá",
+          "짐, 부담"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB169",
+      "p": "45",
+      "ep": 6,
+      "part": 1,
+      "vid": "m7N0L1C0nig",
+      "sec": 832,
+      "spk": "란 → 와인",
+      "th": "ยังไม่นอน เพิ่งทำผักดองเสร็จอ่ะ แล้วนี่ไวน์อาบน้ำเสร็จแล้วเหรอ",
+      "roman": "yang mâi noon, phôeng tham phàk-doong sèt à, láeo nîi wai àap-náam sèt láeo rǒe",
+      "ko": "아직 안 자, 방금 피클 다 담갔어. 씻고 나왔어?",
+      "vocab": [
+        [
+          "ผักดอง",
+          "phàk-doong",
+          "피클, 채소 절임"
+        ],
+        [
+          "อาบน้ำ",
+          "àap-náam",
+          "샤워하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "24",
       "ep": 6,
       "part": 1,
@@ -2283,6 +3526,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB170",
+      "p": "01",
+      "ep": 6,
+      "part": 2,
+      "vid": "ATRCtanIhHA",
+      "sec": 100,
+      "spk": "와인 → 란",
+      "th": "พอดีไวน์ไม่มีเวลากินเลยอ่ะ ไวน์ก็เลยกินข้าวกล่องพราวไป ไวน์ไม่อยากให้ใครสงสัยว่าเอาข้าวกล่องมาจากไหน",
+      "roman": "phoo-dii wai mâi mii wee-laa kin loei à, wai kô loei kin khâao klòong phraao pai, wai mâi yàak hâi khrai sǒng-sǎi wâa ao khâao klòong maa jàak nǎi",
+      "ko": "먹을 시간이 없어서 프라우 도시락을 먹었어. 도시락을 어디서 났냐고 사람들이 의심하는 건 싫거든.",
+      "vocab": [
+        [
+          "ข้าวกล่อง",
+          "khâao klòong",
+          "도시락"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB171",
+      "p": "43",
+      "ep": 6,
+      "part": 2,
+      "vid": "ATRCtanIhHA",
+      "sec": 134,
+      "spk": "란 → 와인",
+      "th": "แต่จริง ๆ แล้วมันเป็นที่ไวน์เองเปล่าอ่ะ ที่ไวน์มีกำแพงสูงจนมันทำร้ายคนที่เขาอยากดูแลไวน์จริง ๆ อ่ะ",
+      "roman": "tàe jing-jing láeo man pen thîi wai eeng plàao à, thîi wai mii kam-phaeng sǔung jon man tham-ráai khon thîi khǎo yàak duu-lae wai jing-jing à",
+      "ko": "근데 사실 네 탓은 아닐까? 네 벽이 너무 높아서 정말 널 챙겨 주고 싶은 사람한테 상처 주는 거잖아.",
+      "vocab": [
+        [
+          "กำแพงสูง",
+          "kam-phaeng sǔung",
+          "마음의 벽이 높다"
+        ],
+        [
+          "ทำร้าย",
+          "tham-ráai",
+          "상처를 주다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "33",
       "ep": 6,
       "part": 2,
@@ -2300,6 +3588,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB069",
+      "note": ""
+    },
+    {
+      "id": "EWB172",
+      "p": "13",
+      "ep": 6,
+      "part": 2,
+      "vid": "ATRCtanIhHA",
+      "sec": 173,
+      "spk": "와인 → 란",
+      "th": "ทำไมไวน์ต้องมารับผิดชอบความรู้สึกของลัลล์ด้วย ทั้ง ๆ ที่ไวน์ไม่ได้ขออ่ะ",
+      "roman": "tham-mai wai tông maa ráp-phìt-chôop khwaam rúu-sùek khǒong lan dûai, tháng-tháng thîi wai mâi dâi khǒo à",
+      "ko": "내가 부탁한 적도 없는데 왜 내가 네 감정까지 책임져야 해?",
+      "vocab": [
+        [
+          "ทั้ง ๆ ที่",
+          "tháng-tháng thîi",
+          "~인데도 불구하고"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2325,6 +3633,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB070",
+      "note": ""
+    },
+    {
+      "id": "EWB173",
+      "p": "20",
+      "ep": 6,
+      "part": 2,
+      "vid": "ATRCtanIhHA",
+      "sec": 697,
+      "spk": "와인 → 란",
+      "th": "ไวน์สับสนมาตลอดเลยว่าไวน์จะเผลอทำนิสัยไม่ดีกับลัลล์ ให้ลัลล์เหนื่อยเหมือนกับคนอื่น",
+      "roman": "wai sàp-sǒn maa tà-lòot loei wâa wai jà phlǒe tham ní-sǎi mâi dii kàp lan, hâi lan nùeai mǔean kàp khon ùen",
+      "ko": "나도 모르게 너한테 못되게 굴어서, 다른 사람들처럼 널 지치게 만들까 봐 줄곧 혼란스러웠어.",
+      "vocab": [
+        [
+          "สับสน",
+          "sàp-sǒn",
+          "혼란스럽다"
+        ],
+        [
+          "เผลอ",
+          "phlǒe",
+          "무심코 ~하다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2403,6 +3736,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB174",
+      "p": "17",
+      "ep": 6,
+      "part": 4,
+      "vid": "3ZHajg945oQ",
+      "sec": 261,
+      "spk": "란 → 와인",
+      "th": "เรื่องที่ไวน์พูดเมื่อคืนที่บอกว่าอยากลองเรียนรู้ที่จะอยู่กับใครสักคนดู หมายความว่าถ้าเราลองเรียนรู้กันได้แล้วเราจะคบกันหรือเปล่า",
+      "roman": "rûeang thîi wai phûut mûea khuen thîi bòok wâa yàak loong rian-rúu thîi jà yùu kàp khrai sàk khon duu, mǎai-khwaam wâa thâa rao loong rian-rúu kan dâi láeo rao jà khóp kan rǔe plàao",
+      "ko": "어젯밤 네가 누군가와 함께하는 법을 배워 보고 싶다고 한 말, 우리가 서로 알아 가고 나면 사귀게 된다는 뜻이야?",
+      "vocab": [
+        [
+          "เรียนรู้",
+          "rian-rúu",
+          "배우다, 알아 가다"
+        ],
+        [
+          "คบกัน",
+          "khóp kan",
+          "사귀다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "19",
       "ep": 6,
       "part": 4,
@@ -2426,6 +3784,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       ],
       "id": "EWB074",
       "note": ""
+    },
+    {
+      "id": "EWB175",
+      "p": "29",
+      "ep": 6,
+      "part": 4,
+      "vid": "3ZHajg945oQ",
+      "sec": 310,
+      "spk": "란 → 와인",
+      "th": "ตอนนี้ลัลล์แน่ใจแล้วแหละว่าลัลล์รู้สึกแบบนี้จริง ๆ ลัลล์ชอบไวน์",
+      "roman": "toon níi lan nâe-jai láeo làe wâa lan rúu-sùek bàep níi jing-jing, lan chôop wai",
+      "ko": "이젠 확실해, 내 마음이 진짜라는 거. 나 와인이 좋아.",
+      "vocab": [
+        [
+          "แน่ใจแล้ว",
+          "nâe-jai láeo",
+          "이제 확신하다"
+        ]
+      ],
+      "note": "란이 와인에게 처음으로 진심을 고백하는 명장면."
     },
     {
       "p": "15",
@@ -2475,6 +3853,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB076",
+      "note": ""
+    },
+    {
+      "id": "EWB176",
+      "p": "04",
+      "ep": 6,
+      "part": 4,
+      "vid": "3ZHajg945oQ",
+      "sec": 354,
+      "spk": "란 → 와인",
+      "th": "ขอโทษนะที่ลัลล์รู้สึกไปแล้วอ่ะ ลัลล์รอได้",
+      "roman": "khǒo-thôot ná thîi lan rúu-sùek pai láeo à, lan roo dâi",
+      "ko": "먼저 마음이 커져 버려서 미안해. 나 기다릴 수 있어.",
+      "vocab": [
+        [
+          "รู้สึกไปแล้ว",
+          "rúu-sùek pai láeo",
+          "이미 마음이 생겨 버리다"
+        ],
+        [
+          "รอได้",
+          "roo dâi",
+          "기다릴 수 있다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2673,6 +4076,71 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB177",
+      "p": "07",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 58,
+      "spk": "와인 → 란",
+      "th": "ขอโทษทีค่ะ เดี๋ยวไวน์แก้เอกสารนี้เองค่ะ จะได้ไม่ผิดอีก",
+      "roman": "khǒo-thôot thii khâ, dǐao wai kâe èek-kà-sǎan níi eeng khâ, jà dâi mâi phìt ìik",
+      "ko": "죄송하지만 이 서류는 제가 직접 수정할게요. 다시는 틀리지 않도록요.",
+      "vocab": [
+        [
+          "แก้เอกสาร",
+          "kâe èek-kà-sǎan",
+          "서류를 수정하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB178",
+      "p": "26",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 171,
+      "spk": "와인 ↔ 란",
+      "th": "นี่ก็เป็นวิธีการดูแลคนอื่นในแบบของไวน์นะ / ส่วนนี่ก็เป็นการดูแลคนอื่นในแบบของลัลล์เหมือนกัน",
+      "roman": "nîi kô pen wí-thii kaan duu-lae khon ùen nai bàep khǒong wai ná / sùan nîi kô pen kaan duu-lae khon ùen nai bàep khǒong lan mǔean-kan",
+      "ko": "이게 나름대로 다른 사람을 챙기는 내 방식이야. / 그리고 이게 남을 챙기는 내 방식이고.",
+      "vocab": [
+        [
+          "ในแบบของ~",
+          "nai bàep khǒong~",
+          "~만의 방식으로"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB179",
+      "p": "44",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 299,
+      "spk": "란 → 와인",
+      "th": "พอได้บอกความรู้สึกไปทั้งหมดก็โล่งอ่ะ ถึงจะยังไม่รู้คำตอบของไวน์ แต่การที่เราได้อยู่กับไวน์แบบนี้มันก็มีความสุขแล้วล่ะ",
+      "roman": "phoo dâi bòok khwaam rúu-sùek pai tháng-mòt kô lôong à, thǔeng jà yang mâi rúu kham-tòop khǒong wai, tàe kaan thîi rao dâi yùu kàp wai bàep níi man kô mii khwaam-sùk láeo lâ",
+      "ko": "내 마음을 다 털어놓고 나니까 후련해. 아직 네 답은 모르지만 이렇게 같이 있는 것만으로도 충분히 행복해.",
+      "vocab": [
+        [
+          "โล่ง",
+          "lôong",
+          "후련하다, 마음이 놓이다"
+        ],
+        [
+          "คำตอบ",
+          "kham-tòop",
+          "대답"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "39",
       "ep": 7,
       "part": 2,
@@ -2695,6 +4163,71 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB085",
+      "note": ""
+    },
+    {
+      "id": "EWB180",
+      "p": "35",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 659,
+      "spk": "와인 → 란",
+      "th": "ไวน์รู้สึกไม่ปลอดภัยเวลาอยู่ใกล้ใครอ่ะ ไวน์ระแวงว่าเขาจริงใจกับเราหรือเปล่า หรือว่าไวน์เชื่อใจใครได้หรือเปล่า",
+      "roman": "wai rúu-sùek mâi plòot-phai wee-laa yùu klâi khrai à, wai rá-waeng wâa khǎo jing-jai kàp rao rǔe plàao, rǔe wâa wai chûea-jai khrai dâi rǔe plàao",
+      "ko": "누군가 가까이 있으면 불안해. 그 사람이 진심인지, 내가 누군가를 믿어도 되는 건지 늘 경계하게 돼.",
+      "vocab": [
+        [
+          "ไม่ปลอดภัย",
+          "mâi plòot-phai",
+          "안전하지 않다"
+        ],
+        [
+          "ระแวง",
+          "rá-waeng",
+          "경계하다, 의심하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB181",
+      "p": "28",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 726,
+      "spk": "와인 → 란",
+      "th": "ไวน์รู้สึกมาตลอดว่าอยู่คนเดียวมันปลอดภัยกว่า ไม่มีใครมาทำร้ายไวน์แน่ ๆ เพราะไวน์กลัวว่าไวน์จะเจ็บอีก",
+      "roman": "wai rúu-sùek maa tà-lòot wâa yùu khon diao man plòot-phai kwàa, mâi mii khrai maa tham-ráai wai nâe-nâe, phró wai klua wâa wai jà jèp ìik",
+      "ko": "줄곧 혼자 있는 게 더 안전하다고 느꼈어. 아무도 날 해치지 못할 테니까, 또 다칠까 봐 무서워서.",
+      "vocab": [
+        [
+          "ปลอดภัยกว่า",
+          "plòot-phai kwàa",
+          "더 안전하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB182",
+      "p": "10",
+      "ep": 7,
+      "part": 2,
+      "vid": "WJxy0WIaNW8",
+      "sec": 791,
+      "spk": "란 → 와인",
+      "th": "ไวน์ไม่ได้ทำอะไรผิด ไม่เห็นต้องโทษตัวเองเลย ไอ้คนที่มันต้องรู้สึกผิดคือคนที่มันทำให้ไวน์ต้องเป็นแบบนี้ต่างหาก",
+      "roman": "wai mâi dâi tham à-rai phìt, mâi hěn tông thôot tua-eeng loei, âi khon thîi man tông rúu-sùek phìt khue khon thîi man tham hâi wai tông pen bàep níi tàang-hàak",
+      "ko": "넌 아무 잘못도 안 했어, 자책할 필요 전혀 없어. 죄책감을 느껴야 할 사람은 널 이렇게 만든 그 인간이지.",
+      "vocab": [
+        [
+          "โทษตัวเอง",
+          "thôot tua-eeng",
+          "자책하다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2745,6 +4278,131 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB087",
+      "note": ""
+    },
+    {
+      "id": "EWB183",
+      "p": "29",
+      "ep": 7,
+      "part": 3,
+      "vid": "I00-xKlFuCE",
+      "sec": 20,
+      "spk": "란 → 와인",
+      "th": "แต่ต่อจากนี้ อยากให้ไวน์รู้ไว้ว่าถึงแม้ว่าเราจะเป็นอะไรกัน ไวน์จะไม่ได้อยู่คนเดียวแล้วนะ เราผ่านเรื่องนี้ไปด้วยกันนะ",
+      "roman": "tàe tòo jàak níi, yàak hâi wai rúu wái wâa thǔeng-máe wâa rao jà pen à-rai kan, wai jà mâi dâi yùu khon diao láeo ná, rao phàan rûeang níi pai dûai-kan ná",
+      "ko": "하지만 앞으로는 우리가 어떤 사이든, 넌 더 이상 혼자가 아니라는 걸 알아 줘. 우리 이 일 함께 이겨 내자.",
+      "vocab": [
+        [
+          "ผ่านไปด้วยกัน",
+          "phàan pai dûai-kan",
+          "함께 이겨 내다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB184",
+      "p": "43",
+      "ep": 7,
+      "part": 3,
+      "vid": "I00-xKlFuCE",
+      "sec": 142,
+      "spk": "와인 → 땡꽈",
+      "th": "พี่แค่เจอคนที่ทำให้พี่รู้สึกอบอุ่น ปลอดภัย แล้วก็อยากอยู่กับเขาอ่ะ",
+      "roman": "phîi khâe joe khon thîi tham hâi phîi rúu-sùek òp-ùn, plòot-phai, láeo kô yàak yùu kàp khǎo à",
+      "ko": "그냥 나를 따뜻하고 안전하게 해 줘서, 함께 있고 싶은 사람을 만났어.",
+      "vocab": [
+        [
+          "อบอุ่น",
+          "òp-ùn",
+          "따뜻하다"
+        ],
+        [
+          "ปลอดภัย",
+          "plòot-phai",
+          "안전하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB185",
+      "p": "25",
+      "ep": 7,
+      "part": 3,
+      "vid": "I00-xKlFuCE",
+      "sec": 180,
+      "spk": "와인 → 땡꽈",
+      "th": "นี่พี่บอกแตงกวาคนแรกเลยนะ เพราะว่าพี่ไว้ใจแตงกวา ห้ามไปบอกใครนะ",
+      "roman": "nîi phîi bòok taeng-kwaa khon râek loei ná, phró-wâa phîi wái-jai taeng-kwaa, hâam pai bòok khrai ná",
+      "ko": "너한테 제일 먼저 말하는 거야, 널 믿으니까. 아무한테도 말하면 안 돼.",
+      "vocab": [
+        [
+          "ไว้ใจ",
+          "wái-jai",
+          "믿다, 신뢰하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB186",
+      "p": "12",
+      "ep": 7,
+      "part": 4,
+      "vid": "1pG0SB2i0mA",
+      "sec": 150,
+      "spk": "프라우 → 땡꽈",
+      "th": "นี่ยังไม่เข้าใจอีกเหรอ ก็ถ้าเราชอบพี่ไวน์อ่ะ เราจะจูบเธอทำไมวะ",
+      "roman": "nîi yang mâi khâo-jai ìik rǒe, kô thâa rao chôop phîi wai à, rao jà jùup thoe tham-mai wá",
+      "ko": "아직도 모르겠어? 내가 와인 언니를 좋아한다면 왜 너한테 키스를 하겠어?",
+      "vocab": [
+        [
+          "จูบ",
+          "jùup",
+          "키스하다"
+        ]
+      ],
+      "note": "프라우와 땡꽈의 오해가 풀리며 마음이 드러나는 장면."
+    },
+    {
+      "id": "EWB187",
+      "p": "47",
+      "ep": 7,
+      "part": 4,
+      "vid": "1pG0SB2i0mA",
+      "sec": 372,
+      "spk": "란 → 껀",
+      "th": "มาทำความรู้จักคุณกรทั้งที ลัลล์จะพลาดได้ยังไงล่ะคะ",
+      "roman": "maa tham khwaam rúu-jàk khun koon tháng-thii, lan jà phlâat dâi yang-ngai lâ khá",
+      "ko": "껀 본부장님께 인사드리는 자리인데 제가 어떻게 빠질 수 있겠어요.",
+      "vocab": [
+        [
+          "พลาด",
+          "phlâat",
+          "놓치다, 빠지다"
+        ]
+      ],
+      "note": "와인을 괴롭히려는 껀 앞에 란이 흑기사처럼 등장하는 장면."
+    },
+    {
+      "id": "EWB188",
+      "p": "31",
+      "ep": 7,
+      "part": 4,
+      "vid": "1pG0SB2i0mA",
+      "sec": 415,
+      "spk": "란 → 와인",
+      "th": "ไวน์ นั่งข้างลัลล์ดิ มีงานให้ดูอ่ะ",
+      "roman": "wai, nâng khâang lan dì, mii ngaan hâi duu à",
+      "ko": "와인, 내 옆에 앉아. 보여 줄 일 있거든.",
+      "vocab": [
+        [
+          "นั่งข้าง~",
+          "nâng khâang~",
+          "~옆에 앉다"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2933,6 +4591,91 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB189",
+      "p": "12",
+      "ep": 8,
+      "part": 3,
+      "vid": "DiVA8byF60E",
+      "sec": 98,
+      "spk": "와인 → 프라우",
+      "th": "พี่ก็ยังไม่ได้คิดถึงขนาดนั้นหรอก พี่กะว่าจะคุยกับคุณลัลล์ดูก่อน แต่ว่าถ้าเกิดทุกอย่างมันต้องเป็นไปตามนั้น พี่ก็โอเคอ่ะ",
+      "roman": "phîi kô yang mâi dâi khít thǔeng khà-nàat nán ròok, phîi kà wâa jà khui kàp khun lan duu kòon, tàe-wâa thâa kòet thúk yàang man tông pen pai taam nán, phîi kô oo-khee à",
+      "ko": "아직 거기까지 생각한 건 아니고 란이랑 먼저 얘기해 보려고. 근데 그렇게 돼야 한다면 나도 괜찮아.",
+      "vocab": [
+        [
+          "กะว่า",
+          "kà wâa",
+          "~할 작정이다"
+        ]
+      ],
+      "note": "사내 연애 금지 규정 때문에 퇴사까지 각오한 와인의 진심."
+    },
+    {
+      "id": "EWB190",
+      "p": "15",
+      "ep": 8,
+      "part": 3,
+      "vid": "DiVA8byF60E",
+      "sec": 125,
+      "spk": "와인 → 프라우",
+      "th": "อืม พี่ชอบมากเลย",
+      "roman": "uem, phîi chôop mâak loei",
+      "ko": "응, 정말 많이 좋아해.",
+      "vocab": [
+        [
+          "ชอบมากเลย",
+          "chôop mâak loei",
+          "정말 많이 좋아하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB191",
+      "p": "28",
+      "ep": 8,
+      "part": 3,
+      "vid": "DiVA8byF60E",
+      "sec": 253,
+      "spk": "란 → 껀",
+      "th": "เรื่องกำไรบริษัทก็เป็นความรับผิดชอบของลัลล์เหมือนกัน การเปลี่ยนเวนเดอร์น่าจะเพิ่มกำไรให้บริษัทมากกว่าการเปลี่ยนทีมของลัลล์นะคะ",
+      "roman": "rûeang kam-rai bòo-rì-sàt kô pen khwaam ráp-phìt-chôop khǒong lan mǔean-kan, kaan plìan wen-dôe nâa jà phôem kam-rai hâi bòo-rì-sàt mâak kwàa kaan plìan thiim khǒong lan ná khá",
+      "ko": "회사 수익도 제 책임이죠. 저희 팀을 교체하는 것보다 공급업체를 바꾸는 게 회사 수익을 더 늘릴 것 같은데요.",
+      "vocab": [
+        [
+          "กำไร",
+          "kam-rai",
+          "이익, 수익"
+        ],
+        [
+          "เพิ่ม",
+          "phôem",
+          "늘리다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB192",
+      "p": "21",
+      "ep": 8,
+      "part": 3,
+      "vid": "DiVA8byF60E",
+      "sec": 402,
+      "spk": "와인 → 란",
+      "th": "อย่าถามแบบนี้ดิ อย่าโกหกอ่ะ บอกให้ลัลล์เลิกยุ่งกับเขาไง",
+      "roman": "yàa thǎam bàep níi dì, yàa koo-hòk à, bòok hâi lan lôek yûng kàp khǎo ngai",
+      "ko": "그런 식으로 묻지 마, 거짓말하지 말고. 그 사람과 엮이지 말라고 했잖아.",
+      "vocab": [
+        [
+          "เลิกยุ่ง",
+          "lôek yûng",
+          "관여를 그만두다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "24",
       "ep": 8,
       "part": 3,
@@ -2955,6 +4698,51 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB096",
+      "note": ""
+    },
+    {
+      "id": "EWB193",
+      "p": "08",
+      "ep": 8,
+      "part": 3,
+      "vid": "DiVA8byF60E",
+      "sec": 508,
+      "spk": "와인 → 란",
+      "th": "กลับไหมล่ะ วันนี้เขาคงไม่มาแล้วแหละ ถ้าเจอเขาแล้วจะยังไง จะบุกจับเหรอ",
+      "roman": "klàp mǎi lâ, wan níi khǎo khong mâi maa láeo làe, thâa joe khǎo láeo jà yang-ngai, jà bùk jàp rǒe",
+      "ko": "이제 돌아갈까? 오늘 안 나올 것 같은데. 만나면 어쩌려고, 들이닥쳐서 잡을 거야?",
+      "vocab": [
+        [
+          "บุกจับ",
+          "bùk jàp",
+          "들이닥쳐 잡다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB194",
+      "p": "14",
+      "ep": 8,
+      "part": 4,
+      "vid": "-IeQBx8qYho",
+      "sec": 6,
+      "spk": "란 → 영업팀",
+      "th": "คุณทัศนัยน่าจะเป็นแค่นอมินี มองในแง่ร้ายที่สุดคือพี่กรเปิดบริษัทเองโดยใช้ชื่อเพื่อนที่เป็นอัมพาตตั้งบริษัทเวนเดอร์แล้วก็ขายให้เราในราคาแพง",
+      "roman": "khun thát-sà-nai nâa jà pen khâe noo-mí-nii, moong nai ngâe ráai thîi-sùt khue phîi koon pòet bòo-rì-sàt eeng dooi chái chûe phûean thîi pen am-phâat tâng bòo-rì-sàt wen-dôe láeo kô khǎai hâi rao nai raa-khaa phaeng",
+      "ko": "타사나이 씨는 명의만 빌려준 것 같아. 최악의 경우엔 껀 본부장이 거동 못 하는 친구 명의로 유령 회사를 세워 우리한테 비싸게 팔아먹은 거야.",
+      "vocab": [
+        [
+          "มองในแง่ร้าย",
+          "moong nai ngâe ráai",
+          "최악의 경우로 보다"
+        ],
+        [
+          "ราคาแพง",
+          "raa-khaa phaeng",
+          "비싼 가격"
+        ]
+      ],
       "note": ""
     },
     {
@@ -2983,6 +4771,66 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB195",
+      "p": "04",
+      "ep": 8,
+      "part": 4,
+      "vid": "-IeQBx8qYho",
+      "sec": 221,
+      "spk": "란 ↔ 와인",
+      "th": "ไวน์ ลัลล์ขอโทษนะ มาช้าอ่ะ / ไม่เป็นไร",
+      "roman": "wai, lan khǒo-thôot ná, maa cháa à / mâi pen rai",
+      "ko": "와인, 늦어서 미안해. / 괜찮아.",
+      "vocab": [
+        [
+          "มาช้า",
+          "maa cháa",
+          "늦게 오다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB196",
+      "p": "46",
+      "ep": 8,
+      "part": 4,
+      "vid": "-IeQBx8qYho",
+      "sec": 232,
+      "spk": "란 → 와인",
+      "th": "หิวไหม สั่งอะไรกินหรือยัง",
+      "roman": "hǐu mǎi, sàng à-rai kin rǔe yang",
+      "ko": "배고파? 뭐 시켜 먹었어?",
+      "vocab": [
+        [
+          "สั่งอะไรกิน",
+          "sàng à-rai kin",
+          "뭐 먹을 걸 시키다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB197",
+      "p": "36",
+      "ep": 8,
+      "part": 4,
+      "vid": "-IeQBx8qYho",
+      "sec": 240,
+      "spk": "와인 → 란",
+      "th": "ไวน์ไม่ได้อยากกินอะไรแล้วอ่ะ เพราะว่าเรื่องที่ไวน์จะพูดมันมีแค่นิดเดียวอ่ะ",
+      "roman": "wai mâi dâi yàak kin à-rai láeo à, phró-wâa rûeang thîi wai jà phûut man mii khâe nít diao à",
+      "ko": "난 이제 아무것도 먹고 싶지 않아. 내가 할 말은 아주 짧거든.",
+      "vocab": [
+        [
+          "นิดเดียว",
+          "nít diao",
+          "아주 조금"
+        ]
+      ],
+      "note": "껀의 협박 때문에 일부러 란에게 이별을 고하는 가슴 아픈 장면."
+    },
+    {
       "p": "19",
       "ep": 8,
       "part": 4,
@@ -3008,6 +4856,131 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB198",
+      "p": "41",
+      "ep": 8,
+      "part": 4,
+      "vid": "-IeQBx8qYho",
+      "sec": 300,
+      "spk": "와인 → 란",
+      "th": "ห้องไวน์ก็ซ่อมเสร็จแล้วด้วย เดี๋ยวไวน์จะกลับไปอยู่ห้องอ่ะ ขอบคุณมากนะสำหรับเรื่องที่ผ่านมา",
+      "roman": "hôong wai kô sôom sèt láeo dûai, dǐao wai jà klàp pai yùu hôong à, khòop-khun mâak ná sǎm-ràp rûeang thîi phàan maa",
+      "ko": "내 방 수리도 다 끝났고 이제 내 집으로 돌아갈게. 그동안 정말 고마웠어.",
+      "vocab": [
+        [
+          "เรื่องที่ผ่านมา",
+          "rûeang thîi phàan maa",
+          "그동안의 일"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB199",
+      "p": "01",
+      "ep": 9,
+      "part": 1,
+      "vid": "7Am1PNq6fzo",
+      "sec": 331,
+      "spk": "란 → 영업팀",
+      "th": "พอดีพี่คิดเรื่องอื่นเยอะไปหน่อยอ่ะ เลยไม่ได้ยินเสียงโทรศัพท์",
+      "roman": "phoo-dii phîi khít rûeang ùen yóe pai nòi à, loei mâi dâi-yin sǐang thoo-rá-sàp",
+      "ko": "다른 생각을 좀 많이 하느라 전화 소리를 못 들었어.",
+      "vocab": [
+        [
+          "ไม่ได้ยิน",
+          "mâi dâi-yin",
+          "듣지 못하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB200",
+      "p": "42",
+      "ep": 9,
+      "part": 1,
+      "vid": "7Am1PNq6fzo",
+      "sec": 464,
+      "spk": "란 → 잔트라",
+      "th": "อ๋อ ลัลล์กำลังจะไปพบคุณแนนที่ห้องพอดีค่ะ",
+      "roman": "ǒo, lan kam-lang jà pai phóp khun naen thîi hôong phoo-dii khâ",
+      "ko": "아, 저도 마침 낸 상무님 방으로 찾아가려던 참이었어요.",
+      "vocab": [
+        [
+          "กำลังจะ~",
+          "kam-lang jà~",
+          "막 ~하려는 참이다"
+        ],
+        [
+          "พอดี",
+          "phoo-dii",
+          "마침"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB201",
+      "p": "33",
+      "ep": 9,
+      "part": 1,
+      "vid": "7Am1PNq6fzo",
+      "sec": 491,
+      "spk": "란 → 영업팀",
+      "th": "เราไม่ได้ทำอะไรผิด ไม่มีอะไรต้องกลัวเว้ย",
+      "roman": "rao mâi dâi tham à-rai phìt, mâi mii à-rai tông klua wóei",
+      "ko": "우린 잘못한 게 없잖아, 무서워할 것 하나도 없어!",
+      "vocab": [
+        [
+          "ทำผิด",
+          "tham phìt",
+          "잘못을 저지르다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB202",
+      "p": "39",
+      "ep": 9,
+      "part": 1,
+      "vid": "7Am1PNq6fzo",
+      "sec": 580,
+      "spk": "란 → 낸",
+      "th": "ที่เรียกคุณแนนมาคุยกันวันนี้ไม่ใช่เรื่องนี้นะคะ คือจะคุยเรื่องการทุจริตของคุณกร",
+      "roman": "thîi rîak khun naen maa khui kan wan níi mâi châi rûeang níi ná khá, khue jà khui rûeang kaan thú-jà-rìt khǒong khun koon",
+      "ko": "오늘 낸 상무님을 뵙자고 한 건 이 문제 때문이 아니라 껀 본부장님의 비리 때문이에요.",
+      "vocab": [
+        [
+          "ทุจริต",
+          "thú-jà-rìt",
+          "부정부패, 비리"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB203",
+      "p": "49",
+      "ep": 9,
+      "part": 1,
+      "vid": "7Am1PNq6fzo",
+      "sec": 651,
+      "spk": "와인 → 껀",
+      "th": "แต่ยังไงพี่กรก็หนีสิ่งที่ทำไม่พ้นหรอก",
+      "roman": "tàe yang-ngai phîi koon kô nǐi sìng thîi tham mâi phón ròok",
+      "ko": "하지만 어차피 본부장님은 자신이 저지른 일에서 벗어나지 못할 거예요.",
+      "vocab": [
+        [
+          "หนีไม่พ้น",
+          "nǐi mâi phón",
+          "피할 수 없다, 벗어나지 못하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "39",
       "ep": 9,
       "part": 1,
@@ -3025,6 +4998,81 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB099",
+      "note": ""
+    },
+    {
+      "id": "EWB204",
+      "p": "37",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 69,
+      "spk": "와인 → 낸",
+      "th": "ฉันไม่เคยคิดกับคุณลัลล์ไปมากเกินกว่าเพื่อนร่วมงาน แล้วฉันก็เคยบอกกับลัลล์ไปตามตรงแล้ว ถูกต้องไหมคะคุณลัลล์",
+      "roman": "chǎn mâi khoei khít kàp khun lan pai mâak koen kwàa phûean-rûam-ngaan, láeo chǎn kô khoei bòok kàp lan pai taam-trong láeo, thùuk-tông mǎi khá khun lan",
+      "ko": "전 란 씨를 직장 동료 이상으로 생각한 적이 없고, 본인에게도 솔직히 말했습니다. 맞지요, 란 씨?",
+      "vocab": [
+        [
+          "เพื่อนร่วมงาน",
+          "phûean-rûam-ngaan",
+          "직장 동료"
+        ],
+        [
+          "ตามตรง",
+          "taam-trong",
+          "솔직하게"
+        ]
+      ],
+      "note": "란을 보호하기 위해 회의실에서 모진 거짓말을 삼키는 와인의 장면."
+    },
+    {
+      "id": "EWB205",
+      "p": "36",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 224,
+      "spk": "와인 → 낸",
+      "th": "เพราะฉันไม่อยากให้ใครก็ตามใช้ข้อกล่าวหานี้เป็นเครื่องมือขัดขวางไม่ให้คุณลัลล์ทำสิ่งที่คุณลัลล์ต้องทำ ดังนั้นฉันจึงขอแสดงความรับผิดชอบด้วยการลาออกเองค่ะ",
+      "roman": "phró chǎn mâi yàak hâi khrai kô taam chái khôo klàao-hǎa níi pen khrûeang-mue khàt-khwǎang mâi hâi khun lan tham sìng thîi khun lan tông tham, dang-nán chǎn jueng khǒo sà-daeng khwaam ráp-phìt-chôop dûai kaan laa-òok eeng khâ",
+      "ko": "누구도 이 의혹을 란 씨가 해야 할 일을 막는 수단으로 쓰지 못하게 하려는 겁니다. 그러니 제가 책임을 지고 사직하겠습니다.",
+      "vocab": [
+        [
+          "ข้อกล่าวหา",
+          "khôo klàao-hǎa",
+          "혐의, 의혹"
+        ],
+        [
+          "ขัดขวาง",
+          "khàt-khwǎang",
+          "방해하다"
+        ],
+        [
+          "ลาออก",
+          "laa-òok",
+          "퇴사하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB206",
+      "p": "13",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 403,
+      "spk": "란 → 와인",
+      "th": "ทำไมถึงทำแบบนี้อ่ะ ลาออกทำไมไวน์ไม่บอกลัลล์อ่ะ แล้วไวน์จะมารับผิดชอบคนเดียวทำไม",
+      "roman": "tham-mai thǔeng tham bàep níi à, laa-òok tham-mai wai mâi bòok lan à, láeo wai jà maa ráp-phìt-chôop khon diao tham-mai",
+      "ko": "왜 이렇게까지 해? 퇴사하면서 왜 나한테 말도 안 했어? 왜 혼자 다 책임지려 해?",
+      "vocab": [
+        [
+          "คนเดียว",
+          "khon diao",
+          "혼자서"
+        ]
+      ],
       "note": ""
     },
     {
@@ -3075,6 +5123,276 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB101",
+      "note": ""
+    },
+    {
+      "id": "EWB207",
+      "p": "38",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 544,
+      "spk": "영업팀 → 란",
+      "th": "ไม่ต้องขอโทษแล้วพี่ลัลล์ พี่ไม่ต้องแบกไว้คนเดียวแล้ว พวกผมสองคนก็อยู่ข้างพี่เสมอนะครับ",
+      "roman": "mâi tông khǒo-thôot láeo phîi lan, phîi mâi tông bàek wái khon diao láeo, phûak phǒm sǒong khon kô yùu khâang phîi sà-mǒe ná khráp",
+      "ko": "사과하지 마세요 란 팀장님, 혼자 다 짊어지실 필요 없어요. 저희 둘이 늘 팀장님 편이에요.",
+      "vocab": [
+        [
+          "แบกไว้",
+          "bàek wái",
+          "짊어지다"
+        ],
+        [
+          "อยู่ข้าง~",
+          "yùu khâang~",
+          "~의 편에 서다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB208",
+      "p": "01",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 708,
+      "spk": "란 → 낸",
+      "th": "ก็พวกเราไม่มีอะไรต้องปกปิดค่ะ มันก็เลยไม่มีอะไรต้องกลัว",
+      "roman": "kô phûak rao mâi mii à-rai tông pòk-pìt khâ, man kô loei mâi mii à-rai tông klua",
+      "ko": "저희는 숨길 게 없으니까 두려울 것도 없는 거예요.",
+      "vocab": [
+        [
+          "ไม่มีอะไรต้องกลัว",
+          "mâi mii à-rai tông klua",
+          "두려워할 게 없다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB209",
+      "p": "14",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 832,
+      "spk": "와인 → 프라우·땡꽈",
+      "th": "ลัลล์เพิ่งรีพอร์ตคุณนิวไป เพราะฉะนั้นตอนนี้สายของคุณนิวน่าจะอยากกำจัดลัลล์น่าดู",
+      "roman": "lan phôeng rii-phòot khun niu pai, phró-chà-nán toon níi sǎai khǒong khun niu nâa jà yàak kam-jàt lan nâa-duu",
+      "ko": "란이 뉴 씨를 고발했잖아. 그러니 지금 뉴 씨의 내부 조력자는 란을 엄청 치우고 싶어 할 거야.",
+      "vocab": [
+        [
+          "สาย",
+          "sǎai",
+          "내부 첩자, 스파이"
+        ],
+        [
+          "กำจัด",
+          "kam-jàt",
+          "제거하다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB210",
+      "p": "50",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 959,
+      "spk": "란 → 친구",
+      "th": "ถ้าห้ามใจไม่ให้รักใครมันง่ายมาก กูทำนานแล้วเว้ย กูไม่ไหวแล้วอ่ะ กูอยากเลิกรักเขาแล้ว กูอยากเลิกคิดถึงเขาแล้ว",
+      "roman": "thâa hâam jai mâi hâi rák khrai man ngâai mâak, kuu tham naan láeo wóei, kuu mâi wǎi láeo à, kuu yàak lôek rák khǎo láeo, kuu yàak lôek khít-thǔeng khǎo láeo",
+      "ko": "누군가를 사랑하지 않게 마음을 막는 게 쉬웠으면 진작 했지. 나 이제 못 버티겠어. 그만 사랑하고, 그만 보고 싶어.",
+      "vocab": [
+        [
+          "ห้ามใจ",
+          "hâam jai",
+          "마음을 억제하다"
+        ],
+        [
+          "เลิกรัก",
+          "lôek rák",
+          "사랑을 그만두다"
+        ]
+      ],
+      "note": "와인의 모진 이별 통보 뒤 란이 눈물 흘리며 속내를 터뜨리는 장면."
+    },
+    {
+      "id": "EWB211",
+      "p": "19",
+      "ep": 9,
+      "part": 2,
+      "vid": "uLz7qZQ4K5k",
+      "sec": 996,
+      "spk": "란 → 친구",
+      "th": "กูเห็นแก่ตัวไหม กูอยากให้เขาคิดถึงกูเหมือนที่กูคิดถึงเขา สักครึ่งนึงก็ยังดีอ่ะ",
+      "roman": "kuu hěn-kàe-tua mǎi, kuu yàak hâi khǎo khít-thǔeng kuu mǔean thîi kuu khít-thǔeng khǎo, sàk khrûeng nueng kô yang dii à",
+      "ko": "나 이기적인가? 내가 그 사람을 그리워하는 만큼, 딱 절반만이라도 나를 그리워해 줬으면 좋겠어.",
+      "vocab": [
+        [
+          "สักครึ่งนึง",
+          "sàk khrûeng nueng",
+          "딱 절반이라도"
+        ],
+        [
+          "ก็ยังดี",
+          "kô yang dii",
+          "그래도 좋겠다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB212",
+      "p": "04",
+      "ep": 9,
+      "part": 3,
+      "vid": "ApmsEB9cWl4",
+      "sec": 282,
+      "spk": "와인 → 땡꽈",
+      "th": "พี่ขอโทษ อย่าโกรธกันเลย แตงกวาเป็นคนเก่งอยู่แล้ว ไม่มีพี่แตงกวาก็อยู่ได้ แล้วพี่เชื่อว่าจะทำได้ดีด้วย",
+      "roman": "phîi khǒo-thôot, yàa kròot kan loei, taeng-kwaa pen khon kèng yùu láeo, mâi mii phîi taeng-kwaa kô yùu dâi, láeo phîi chûea wâa jà tham dâi dii dûai",
+      "ko": "미안해, 화내지 마. 넌 원래 유능하잖아, 내가 없어도 잘해 낼 거고 분명 멋지게 해낼 거라 믿어.",
+      "vocab": [
+        [
+          "อยู่ได้",
+          "yùu dâi",
+          "잘 해낼 수 있다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB213",
+      "p": "30",
+      "ep": 9,
+      "part": 3,
+      "vid": "ApmsEB9cWl4",
+      "sec": 443,
+      "spk": "란 → 멧사이",
+      "th": "ตาลัลล์ถามพี่เม็ดทรายบ้างนะคะ พี่เม็ดทรายชอบโกหกหน้าตายแบบนี้เหรอคะ",
+      "roman": "taa lan thǎam phîi mét-saai bâang ná khá, phîi mét-saai chôop koo-hòk nâa-taai bàep níi rǒe khá",
+      "ko": "이제 제 차례네요, 멧사이 언니. 원래 이렇게 눈 하나 깜짝 안 하고 거짓말하는 걸 좋아하세요?",
+      "vocab": [
+        [
+          "ตา~บ้าง",
+          "taa~bâang",
+          "~의 차례"
+        ],
+        [
+          "โกหกหน้าตาย",
+          "koo-hòk nâa-taai",
+          "뻔뻔하게 거짓말하다"
+        ]
+      ],
+      "note": "내부 스파이의 정체가 멧사이임을 란이 정면으로 밝혀내는 반전 장면."
+    },
+    {
+      "id": "EWB214",
+      "p": "48",
+      "ep": 9,
+      "part": 3,
+      "vid": "ApmsEB9cWl4",
+      "sec": 616,
+      "spk": "와인 → 껀",
+      "th": "ค่ะ ลัลล์ได้อยู่ที่นี่ต่อแน่ ๆ แต่พี่อ่ะไม่น่าได้อยู่",
+      "roman": "khâ, lan dâi yùu thîi-nîi tòo nâe-nâe, tàe phîi à mâi nâa dâi yùu",
+      "ko": "네, 란은 분명 여기 계속 남을 거예요. 하지만 본부장님은 못 남으실 것 같네요.",
+      "vocab": [
+        [
+          "ไม่น่า~",
+          "mâi nâa~",
+          "~할 리 없다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB215",
+      "p": "28",
+      "ep": 9,
+      "part": 3,
+      "vid": "ApmsEB9cWl4",
+      "sec": 656,
+      "spk": "와인 → 껀",
+      "th": "เมื่อก่อนไวน์เคยกลัวพี่นะ แต่ตอนนี้ไวน์สงสัยแล้วว่าไวน์จะกลัวพี่ทำไม ในเมื่อพี่ไม่ได้น่ากลัวเลย แต่ว่าพี่มันน่าตลกมากกว่า",
+      "roman": "mûea kòon wai khoei klua phîi ná, tàe toon níi wai sǒng-sǎi láeo wâa wai jà klua phîi tham-mai, nai mûea phîi mâi dâi nâa-klua loei, tàe-wâa phîi man nâa tà-lòk mâak kwàa",
+      "ko": "예전엔 당신이 무서웠지만, 이제 보니 왜 무서워했나 싶네요. 전혀 무섭지도 않고 오히려 우스울 뿐인데.",
+      "vocab": [
+        [
+          "เมื่อก่อน",
+          "mûea kòon",
+          "예전에"
+        ],
+        [
+          "น่าตลก",
+          "nâa tà-lòk",
+          "우스꽝스럽다"
+        ]
+      ],
+      "note": "트라우마를 완전히 극복하고 껀에게 통쾌하게 맞서는 와인의 사이다 명대사."
+    },
+    {
+      "id": "EWB216",
+      "p": "44",
+      "ep": 9,
+      "part": 4,
+      "vid": "x-2Inmye-Bs",
+      "sec": 211,
+      "spk": "란 → 멧사이",
+      "th": "ถึงวันนี้พี่จะหนีไปได้ แต่ไม่ได้แปลว่าพี่จะหนีไปได้ตลอดนะคะ",
+      "roman": "thǔeng wan níi phîi jà nǐi pai dâi, tàe mâi dâi plae wâa phîi jà nǐi pai dâi tà-lòot ná khá",
+      "ko": "오늘 당장은 도망칠 수 있을지 몰라도, 영원히 도망칠 수 있다는 뜻은 아니에요.",
+      "vocab": [
+        [
+          "ไม่ได้แปลว่า",
+          "mâi dâi plae wâa",
+          "~라는 뜻은 아니다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB217",
+      "p": "47",
+      "ep": 9,
+      "part": 4,
+      "vid": "x-2Inmye-Bs",
+      "sec": 226,
+      "spk": "란 → 멧사이",
+      "th": "ที่บอกว่าบริษัทนี้อยู่กันแบบครอบครัวในละคร ลัลล์ก็ไม่คิดนะคะว่าบทตัวร้ายจะเป็นของพี่",
+      "roman": "thîi bòok wâa bòo-rì-sàt níi yùu kan bàep khrôop-khrua nai lá-khoon, lan kô mâi khít ná khá wâa bòt tua-ráai jà pen khǒong phîi",
+      "ko": "이 회사가 드라마 속 가족 같다더니, 악역이 언니일 줄은 정말 몰랐네요.",
+      "vocab": [
+        [
+          "ตัวร้าย",
+          "tua-ráai",
+          "악역"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB218",
+      "p": "41",
+      "ep": 9,
+      "part": 4,
+      "vid": "x-2Inmye-Bs",
+      "sec": 253,
+      "spk": "란 ↔ 프라우",
+      "th": "ขอบคุณนะที่มาช่วยอ่ะ ถ้าไม่เอาบัญชีมาด้วยก็กลัวเขาจะไม่เชื่อ / พราวช่วยพี่ไวน์ต่างหาก ไม่ได้ช่วยพี่ลัลล์ซะหน่อย",
+      "roman": "khòop-khun ná thîi maa chûai à, thâa mâi ao ban-chii maa dûai kô klua khǎo jà mâi chûea / phraao chûai phîi wai tàang-hàak, mâi dâi chûai phîi lan sá nòi",
+      "ko": "도와줘서 고마워, 회계팀이 같이 안 왔으면 안 믿어 줬을 거야. / 와인 언니를 도운 거지 란 언니 도운 거 아니거든요.",
+      "vocab": [
+        [
+          "ต่างหาก",
+          "tàang-hàak",
+          "오히려 ~쪽"
+        ]
+      ],
       "note": ""
     },
     {
@@ -3353,6 +5671,116 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB219",
+      "p": "04",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 11,
+      "spk": "란 → 와인",
+      "th": "ลัลล์ขอโทษ ไวน์เปิดประตูให้ลัลล์หน่อย ลัลล์ขอโทษ",
+      "roman": "lan khǒo-thôot, wai pòet prà-tuu hâi lan nòi, lan khǒo-thôot",
+      "ko": "미안해, 와인 문 좀 열어 줘. 정말 미안해.",
+      "vocab": [
+        [
+          "เปิดประตู",
+          "pòet prà-tuu",
+          "문을 열다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB220",
+      "p": "19",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 95,
+      "spk": "프라우 → 땡꽈",
+      "th": "ไม่เป็นไรเลย ถ้ามีเรื่องอะไรถามทุกอย่างเลยนะ ไม่มีอะไรที่เป็นเรื่องเล็กเลย อยากเป็นความรักที่ดีให้อ่ะ",
+      "roman": "mâi pen rai loei, thâa mii rûeang à-rai thǎam thúk yàang loei ná, mâi mii à-rai thîi pen rûeang lék loei, yàak pen khwaam-rák thîi dii hâi à",
+      "ko": "전혀 괜찮아. 궁금한 거 있으면 뭐든 다 물어봐, 사소한 건 하나도 없어. 너한테 좋은 사랑이 되어 주고 싶어.",
+      "vocab": [
+        [
+          "เรื่องเล็ก",
+          "rûeang lék",
+          "사소한 일"
+        ]
+      ],
+      "note": "프라우가 땡꽈의 불안을 따뜻하게 다독여 주는 장면."
+    },
+    {
+      "id": "EWB221",
+      "p": "48",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 316,
+      "spk": "란 → 와인 엄마",
+      "th": "หนูเข้าใจแล้วค่ะว่าไวน์เขารู้สึกยังไง แล้วหนูก็ไม่น่าพูดแบบนั้นกับไวน์ไปเลย",
+      "roman": "nǔu khâo-jai láeo khâ wâa wai khǎo rúu-sùek yang-ngai, láeo nǔu kô mâi nâa phûut bàep nán kàp wai pai loei",
+      "ko": "와인이 어떤 마음이었는지 이제야 알겠어요. 제가 그렇게 말하지 말았어야 했는데.",
+      "vocab": [
+        [
+          "ไม่น่าพูดเลย",
+          "mâi nâa phûut loei",
+          "말하지 말았어야 했는데"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB222",
+      "p": "10",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 330,
+      "spk": "란 → 와인 엄마",
+      "th": "ที่เขาเลือกหนูมันไม่ใช่เพราะว่าเขาคิดน้อย แต่ว่าเขาคิดมาดีแล้วต่างหากว่าอนาคตที่มีหนูมันดีกว่าอนาคตไหน ๆ",
+      "roman": "thîi khǎo lûeak nǔu man mâi châi phró-wâa khǎo khít nóoi, tàe-wâa khǎo khít maa dii láeo tàang-hàak wâa à-naa-khót thîi mii nǔu man dii kwàa à-naa-khót nǎi-nǎi",
+      "ko": "와인이 저를 선택한 건 생각이 짧아서가 아니라, 제가 있는 미래가 그 어떤 미래보다 낫다고 깊이 고민하고 내린 결정이었어요.",
+      "vocab": [
+        [
+          "คิดมาดีแล้ว",
+          "khít maa dii láeo",
+          "깊이 잘 생각했다"
+        ],
+        [
+          "อนาคต",
+          "à-naa-khót",
+          "미래"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB223",
+      "p": "49",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 387,
+      "spk": "란 → 와인 엄마",
+      "th": "หนูรับปากไม่ได้หรอกนะคะว่าอนาคตมันจะเป็นยังไง แต่สิ่งที่หนูต้องทำตอนนี้คือทำให้ไวน์เขาเห็นว่าเขาตัดสินใจไม่ผิดค่ะ",
+      "roman": "nǔu ráp-pàak mâi dâi ròok ná khá wâa à-naa-khót man jà pen yang-ngai, tàe sìng thîi nǔu tông tham toon níi khue tham hâi wai khǎo hěn wâa khǎo tàt-sǐn-jai mâi phìt khâ",
+      "ko": "미래가 어떻게 될지 장담할 순 없지만, 지금 제가 해야 할 일은 와인의 선택이 틀리지 않았음을 증명해 보이는 거예요.",
+      "vocab": [
+        [
+          "รับปาก",
+          "ráp-pàak",
+          "약속하다, 장담하다"
+        ],
+        [
+          "ตัดสินใจไม่ผิด",
+          "tàt-sǐn-jai mâi phìt",
+          "잘못 결정하지 않았다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "04",
       "ep": 10,
       "part": 3,
@@ -3370,6 +5798,26 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB113",
+      "note": ""
+    },
+    {
+      "id": "EWB224",
+      "p": "38",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 550,
+      "spk": "란 → 와인",
+      "th": "ส่วนเรื่องไปญี่ปุ่นน่ะ ไวน์ก็ไปเหอะ ไม่เป็นไรหรอก เราก็คบกันแบบลองดิสแทนซ์ไง ลัลล์ไปญี่ปุ่นออกจะบ่อย",
+      "roman": "sùan rûeang pai yîi-pùn nâ, wai kô pai hòe, mâi pen rai ròok, rao kô khóp kan bàep loong dít-tháen ngai, lan pai yîi-pùn òok jà bòi",
+      "ko": "일본 가는 건 다녀와, 괜찮아. 우리 장거리 연애하면 되잖아, 나 일본 자주 가는데 뭐.",
+      "vocab": [
+        [
+          "ออกจะบ่อย",
+          "òok jà bòi",
+          "꽤 자주"
+        ]
+      ],
       "note": ""
     },
     {
@@ -3398,6 +5846,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB225",
+      "p": "32",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 652,
+      "spk": "란 ↔ 와인",
+      "th": "วันหลังถ้างอนเนี่ย ไปแค่แถวสาทรได้ป่ะ คืออันนี้มันไกลอ่ะ / วันหลังจะไม่หนีมาอีกแล้ว",
+      "roman": "wan lǎng thâa ngoon nîa, pai khâe thǎeo sǎa-thoon dâi pà, khue an níi man klai à / wan lǎng jà mâi nǐi maa ìik láeo",
+      "ko": "다음에 삐지면 사톤 근처까지만 가 줄래? 여긴 너무 멀잖아. / 다음엔 다시는 도망치지 않을게.",
+      "vocab": [
+        [
+          "วันหลัง",
+          "wan lǎng",
+          "다음번에"
+        ],
+        [
+          "หนีมา",
+          "nǐi maa",
+          "도망쳐 오다"
+        ]
+      ],
+      "note": ""
+    },
+    {
       "p": "31",
       "ep": 10,
       "part": 3,
@@ -3423,6 +5896,56 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
       "note": ""
     },
     {
+      "id": "EWB226",
+      "p": "44",
+      "ep": 10,
+      "part": 3,
+      "vid": "HlZygkNvlkA",
+      "sec": 929,
+      "spk": "낸 → 란",
+      "th": "เป็นเกียรติอย่างยิ่งนะคะที่ได้ร่วมงานกับคุณ ถึงแม้ว่าจะเป็นระยะเวลาไม่นาน แต่ฉันก็ชื่นชมในสปิริตการทำงานของพวกคุณมากค่ะ",
+      "roman": "pen kìat yàang yîng ná khá thîi dâi rûam ngaan kàp khun, thǔeng-máe wâa jà pen rá-yá wee-laa mâi naan, tàe chǎn kô chûen-chom nai sà-pì-rìt kaan tham-ngaan khǒong phûak khun mâak khâ",
+      "ko": "함께 일할 수 있어 대단히 영광이었습니다. 비록 짧은 기간이었지만 여러분의 직업정신을 진심으로 높이 평가합니다.",
+      "vocab": [
+        [
+          "เป็นเกียรติ",
+          "pen kìat",
+          "영광이다"
+        ],
+        [
+          "ชื่นชม",
+          "chûen-chom",
+          "존경하다, 높이 사다"
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "id": "EWB227",
+      "p": "45",
+      "ep": 10,
+      "part": 4,
+      "vid": "ev7gpRNvzMA",
+      "sec": 136,
+      "spk": "와인 ↔ 란",
+      "th": "ช้าไปสิบห้านาทีสี่สิบแปดวินะคะ / ก็เมื่อกี้รถติดข้างหน้านิดหน่อยอ่ะ วันนี้มีพนักงานใหม่มาไง ลัลล์ก็เลยอยู่คุยกับเขาแป๊บนึง",
+      "roman": "cháa pai sìp-hâa naa-thii sìi-sìp-pàet wí ná khá / kô mûea-kîi rót tìt khâang-nâa nít-nòi à, wan níi mii phá-nák-ngaan mài maa ngai, lan kô loei yùu khui kàp khǎo páep nueng",
+      "ko": "15분 48초 늦으셨어요. / 아까 앞이 조금 막혔어. 오늘 신입이 들어와서 잠깐 얘기하다 나왔거든.",
+      "vocab": [
+        [
+          "ช้าไป",
+          "cháa pai",
+          "늦다"
+        ],
+        [
+          "พนักงานใหม่",
+          "phá-nák-ngaan mài",
+          "신입사원"
+        ]
+      ],
+      "note": "3개월 만에 일본에서 돌아온 와인을 공항으로 마중 나간 엔딩 장면."
+    },
+    {
       "p": "08",
       "ep": 10,
       "part": 4,
@@ -3440,6 +5963,31 @@ window.DRAMA_DATA["enemies-with-benefits"] = {
         ]
       ],
       "id": "EWB116",
+      "note": ""
+    },
+    {
+      "id": "EWB228",
+      "p": "02",
+      "ep": 10,
+      "part": 4,
+      "vid": "ev7gpRNvzMA",
+      "sec": 267,
+      "spk": "와인 ↔ 란",
+      "th": "เห็นอ้อน ๆ เหมือนแมวเนี่ย ใครจะไปรู้ว่าดุอย่างกับเสือ / แต่เสือสวยขนาดเนี้ย ยอมให้ดุเลยค่ะ",
+      "roman": "hěn ôon-ôon mǔean maeo nîa, khrai jà pai rúu wâa dù yàang kàp sǔea / tàe sǔea sǔai khà-nàat nía, yoom hâi dù loei khâ",
+      "ko": "고양이처럼 애교 부리더니 호랑이처럼 무서울 줄 누가 알았어. / 근데 이렇게 예쁜 호랑이면 얼마든지 혼나도 좋아요.",
+      "vocab": [
+        [
+          "ดุ",
+          "dù",
+          "무섭다, 사납다"
+        ],
+        [
+          "เสือ",
+          "sǔea",
+          "호랑이"
+        ]
+      ],
       "note": ""
     },
     {
