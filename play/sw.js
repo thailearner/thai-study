@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thai-play-v3-11';
+const CACHE_NAME = 'thai-play-v4-11';
 const REQUIRED_ASSETS = [
   './',
   './index.html',
