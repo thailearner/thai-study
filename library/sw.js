@@ -1,4 +1,4 @@
-const CACHE_NAME = 'library-thai-pwa-v51';
+const CACHE_NAME = 'library-thai-pwa-v53';
 const REQUIRED_ASSETS = [
   './index.html',
   './manifest.webmanifest',
@@ -21,6 +21,7 @@ const OPTIONAL_ASSETS = [
   './data/khom-khlang.js',
   './data/affair.js',
   './data/my-safe-zone.js',
+  './data/secret-of-us.js',
   './data/shades.js',
   './covers/loyal-pin.jpg',
   './covers/whale-store.jpg',
@@ -37,6 +38,7 @@ const OPTIONAL_ASSETS = [
   './covers/khom-khlang.jpg',
   './covers/affair.jpg',
   './covers/my-safe-zone.jpg',
+  './covers/secret-of-us.jpg',
   './covers/shades.jpg',
   '../icons/icon-512.png',
   '../icons/icon-192.png',
