@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["loyal-pin"] = {
   "id": "loyal-pin",
   "titleEn": "The Loyal Pin",
@@ -556,9 +555,9 @@ window.DRAMA_DATA["loyal-pin"] = {
     {
       "id": "16",
       "th": "~ย่อม~",
-      "roman": "~yôm~",
+      "roman": "~yôom~",
       "ko": "당연히 ~하기 마련이야 / 당연하죠",
-      "formula": "주어 + ย่อม (yôm, [격식어] 당연히 ~하다) + 동사",
+      "formula": "주어 + ย่อม (yôom, [격식어] 당연히 ~하다) + 동사",
       "nuance": "구어 ต้อง(tông)보다 품위 있는 격식·문어체 조동사. 자연스러운 이치나 당연한 귀결, 변함없는 확신을 점잖게 나타낼 때 사용."
     },
     {
@@ -918,7 +917,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 741,
       "spk": "핀",
       "th": "อนิลเป็นอะไรหรือเปล่าคะ ถามแปลกนัก",
-      "roman": "a-nin pen à-rai rǔe plào khá, thǎam plàek nák",
+      "roman": "a-nin pen à-rai rǔe plàao khá, thǎam plàek nák",
       "ko": "아닌, 무슨 일 있어요? 질문이 참 이상하네요.",
       "vocab": [
         [
@@ -928,7 +927,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe plào",
+          "rǔe plàao",
           "~인지 아닌지"
         ],
         [
@@ -1009,7 +1008,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 264,
       "spk": "아닌",
       "th": "เราเป็นคนชวนคุณปิ่นเล่นซุกซนเอง เราก็ต้องรับผิดชอบ เราจะปล่อยให้คุณปิ่นลำบากเพียงลำพังได้อย่างไร",
-      "roman": "rao pen khon chuan khun pìn lên súk-son eeng, rao kô tông ráp-phìt-chôop, rao jà plòi hâi khun pìn lam-bàak phiang lam-phang dâi yàang-rai",
+      "roman": "rao pen khon chuan khun pìn lên súk-son eeng, rao kô tông ráp-phìt-chôop, rao jà plòoi hâi khun pìn lam-bàak phiang lam-phang dâi yàang-rai",
       "ko": "내가 쿤 핀을 꼬드겨서 장난친 거니까 내가 책임져야지. 어떻게 쿤 핀 혼자 고생하게 내버려 두겠어.",
       "vocab": [
         [
@@ -1997,7 +1996,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S178",
-      "p": "08",
+      "p": "10",
       "ep": 3,
       "part": 2,
       "vid": "vLS9roCy_xY",
@@ -2278,7 +2277,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 505,
       "spk": "아닌",
       "th": "แต่เราไม่ได้บอกว่าเราจะไม่ไปกับคุณปิ่นเสียหน่อย",
-      "roman": "tàe rao mâi dâi bòok wâa rao jà mâi pai kàp khun pìn sǐa nòi",
+      "roman": "tàe rao mâi dâi bòok wâa rao jà mâi pai kàp khun pìn sǐa nòoi",
       "ko": "하지만 내가 쿤 핀이랑 안 가겠다고 한 적은 없잖아.",
       "vocab": [
         [
@@ -2293,7 +2292,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "เสียหน่อย",
-          "sǐa nòi",
+          "sǐa nòoi",
           "~도 아닌데(가벼운 반박)"
         ]
       ],
@@ -2374,12 +2373,12 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 466,
       "spk": "아닌",
       "th": "อนิลเพียงอยากอยู่กับคุณปิ่น ไม่ได้อยากออกไปเที่ยวเล่นที่ไหนเสียหน่อย",
-      "roman": "a-nin phiang yàak yùu kàp khun pìn, mâi dâi yàak òok pai thîao lên thîi nǎi sǐa nòi",
+      "roman": "a-nin phiang yàak yùu kàp khun pìn, mâi dâi yàak òok pai thîao lên thîi nǎi sǐa nòoi",
       "ko": "난 그저 쿤 핀이랑 같이 있고 싶은 거야. 어디 놀러 나가고 싶은 게 아니잖아.",
       "vocab": [
         [
           "เสียหน่อย",
-          "sǐa nòi",
+          "sǐa nòoi",
           "~가 아니거든 (부정 강조 어미)"
         ]
       ],
@@ -2424,12 +2423,12 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 543,
       "spk": "핀",
       "th": "หญิงถวายอนิลแล้วนี่คะ อนิลประสงค์จะทำอันใดย่อมเป็นไปได้ทั้งสิ้นเพคะ",
-      "roman": "yǐng thà-wǎai a-nin láeo nîi khá, a-nin prà-sǒng jà tham an-dai yôm pen pai dâi tháng sîn phée-khá",
+      "roman": "yǐng thà-wǎai a-nin láeo nîi khá, a-nin prà-sǒng jà tham an-dai yôom pen pai dâi tháng sîn phée-khá",
       "ko": "이미 아닌께 올린 거잖아요. 아닌께서 무엇을 하시든 당연히 다 하실 수 있어요.",
       "vocab": [
         [
           "ย่อม",
-          "yôm",
+          "yôom",
           "당연히 ~하다"
         ],
         [
@@ -2569,7 +2568,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 410,
       "spk": "핀",
       "th": "ไม่ต้องเสียเวลารอหรอกค่ะคุณเกื้อ หญิงไม่ได้ทำบ่อยนัก",
-      "roman": "mâi tông sǐa wee-laa roo ròok khâ khun kûea, yǐng mâi dâi tham bòi nák",
+      "roman": "mâi tông sǐa wee-laa roo ròok khâ khun kûea, yǐng mâi dâi tham bòoi nák",
       "ko": "시간 낭비하며 기다리실 필요 없어요, 쿤 끄어. 저는 그걸 자주 만들지 않아요.",
       "vocab": [
         [
@@ -2579,7 +2578,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "บ่อยนัก",
-          "bòi nák",
+          "bòoi nák",
           "그다지 자주"
         ]
       ],
@@ -2662,7 +2661,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S195",
-      "p": "03",
+      "p": "31",
       "ep": 4,
       "part": 3,
       "vid": "2TDZKO7KMQE",
@@ -3073,7 +3072,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 806,
       "spk": "아닌",
       "th": "มีอะไรหรือเปล่าคะ",
-      "roman": "mii à-rai rǔe plào khá",
+      "roman": "mii à-rai rǔe plàao khá",
       "ko": "무슨 일 있어?",
       "vocab": [
         [
@@ -3088,7 +3087,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe plào",
+          "rǔe plàao",
           "~인지 아닌지"
         ]
       ],
@@ -3172,14 +3171,14 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S196",
-      "p": "36",
+      "p": "39",
       "ep": 5,
       "part": 2,
       "vid": "nX1ZfpuUpJ8",
       "sec": 102,
       "spk": "아닌",
       "th": "อนินไม่ได้เป็นอะไรเสียหน่อย นอนวันสองวันก็หาย พี่ชายใหญ่ไม่น่าทำให้เรื่องใหญ่โตเลย",
-      "roman": "a-nin mâi dâi pen à-rai sǐa nòi, noon wan sǒong wan kô hǎai, phîi chaai yài mâi nâa tham hâi rûeang yài-too loei",
+      "roman": "a-nin mâi dâi pen à-rai sǐa nòoi, noon wan sǒong wan kô hǎai, phîi chaai yài mâi nâa tham hâi rûeang yài-too loei",
       "ko": "전 아무렇지도 않아요, 하루 이틀 자면 나아요. 큰오라버니께서 일을 크게 만드실 필요 없었어요.",
       "vocab": [
         [
@@ -3242,7 +3241,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S199",
-      "p": "03",
+      "p": "01",
       "ep": 5,
       "part": 2,
       "vid": "nX1ZfpuUpJ8",
@@ -3728,7 +3727,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 843,
       "spk": "핀",
       "th": "สิ่งใดที่หญิงถวายอนิลแล้ว อนิลประสงค์จะทำอันใดย่อมเป็นไปได้ทั้งสิ้นเพคะ",
-      "roman": "sìng-dai thîi yǐng thà-wǎai a-nin láeo, a-nin prà-sǒng jà tham an-dai yôm pen pai dâi tháng-sîn phee-khá",
+      "roman": "sìng-dai thîi yǐng thà-wǎai a-nin láeo, a-nin prà-sǒng jà tham an-dai yôom pen pai dâi tháng-sîn phee-khá",
       "ko": "제가 이미 아닌에게 바친 몸이니, 아닌이 무엇을 원하든 다 괜찮아요.",
       "vocab": [
         [
@@ -3743,7 +3742,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "ย่อม",
-          "yôm",
+          "yôom",
           "[격식어] 당연히 ~하기 마련이다"
         ],
         [
@@ -4143,7 +4142,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 337,
       "spk": "핀",
       "th": "อนิลติดอะไรหรือเปล่าคะ",
-      "roman": "a-nin tìt à-rai rǔe plào khá",
+      "roman": "a-nin tìt à-rai rǔe plàao khá",
       "ko": "아닌, 무슨 걸리는 일이라도 있어요?",
       "vocab": [
         [
@@ -4158,7 +4157,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe plào",
+          "rǔe plàao",
           "~인지 아닌지"
         ]
       ],
@@ -4303,7 +4302,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 468,
       "spk": "핀",
       "th": "รักมากย่อมห่วงมาก",
-      "roman": "rák mâak yôm hùang mâak",
+      "roman": "rák mâak yôom hùang mâak",
       "ko": "많이 사랑할수록 걱정도 커지는 법이잖아요.",
       "vocab": [
         [
@@ -4313,7 +4312,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "ย่อม",
-          "yôm",
+          "yôom",
           "[격식어] 당연히 ~하기 마련이다"
         ],
         [
@@ -4604,7 +4603,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 332,
       "spk": "아닌",
       "th": "ถึงตรงนี้ คุณปิ่นย่อมรู้ว่าอนิลนั้นปรารถนาจะให้เราทั้งสองได้เคียงคู่กัน",
-      "roman": "thǔeng trong níi, khun pìn yôm rúu wâa a-nin nán pràat-thà-nǎa jà hâi rao tháng sǒong dâi khiang-khûu kan",
+      "roman": "thǔeng trong níi, khun pìn yôom rúu wâa a-nin nán pràat-thà-nǎa jà hâi rao tháng sǒong dâi khiang-khûu kan",
       "ko": "이쯤 되면 내가 우리 둘이 나란히 함께하길 얼마나 바라는지 쿤 핀도 당연히 알 거야.",
       "vocab": [
         [
@@ -4642,7 +4641,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S223",
-      "p": "07",
+      "p": "15",
       "ep": 7,
       "part": 3,
       "vid": "y5LWHrk9Lr0",
@@ -5047,7 +5046,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S236",
-      "p": "40",
+      "p": "10",
       "ep": 8,
       "part": 3,
       "vid": "an-JJ6UKVrg",
@@ -5178,7 +5177,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 530,
       "spk": "핀",
       "th": "ทำไมถึงปล่อยให้เมาถึงเพียงนี้คะ",
-      "roman": "tham-mai thǔeng plòi hâi mao thǔeng phiang níi khá",
+      "roman": "tham-mai thǔeng plòoi hâi mao thǔeng phiang níi khá",
       "ko": "왜 이렇게까지 취하게 놔뒀어요?",
       "vocab": [
         [
@@ -5188,7 +5187,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "~하도록 내버려 두다"
         ],
         [
@@ -5643,12 +5642,12 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 316,
       "spk": "아닌",
       "th": "ย่อมได้สิคะคุณปิ่น",
-      "roman": "yôm dâi sì khá khun pìn",
+      "roman": "yôom dâi sì khá khun pìn",
       "ko": "당연하지, 쿤 핀.",
       "vocab": [
         [
           "ย่อม",
-          "yôm",
+          "yôom",
           "[격식어] 당연히 ~하기 마련이다"
         ],
         [
@@ -6093,7 +6092,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 682,
       "spk": "아닌",
       "th": "หลังจากวันนี้อนิลคงมาหาคุณปิ่นบ่อย ๆ ไม่ได้แล้ว",
-      "roman": "lǎng jàak wan níi a-nin khong maa hǎa khun pìn bòi-bòi mâi dâi láeo",
+      "roman": "lǎng jàak wan níi a-nin khong maa hǎa khun pìn bòoi-bòoi mâi dâi láeo",
       "ko": "오늘 이후로는 쿤 핀을 자주 만나러 오기 어려울 것 같아.",
       "vocab": [
         [
@@ -6103,7 +6102,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "บ่อย ๆ",
-          "bòi-bòi",
+          "bòoi-bòoi",
           "자주"
         ],
         [
@@ -6339,7 +6338,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 277,
       "spk": "핀",
       "th": "หญิงนับถือที่อนิลนั้นไม่เคยปล่อยผ่านความรู้สึกตัวเองเลยสักครั้ง แตกต่างจากหญิง",
-      "roman": "yǐng náp-thǔe thîi a-nin nán mâi khoei plòi phàan khwaam rúu-sùek tua-eeng loei sàk khráng, tàek-tàang jàak yǐng",
+      "roman": "yǐng náp-thǔe thîi a-nin nán mâi khoei plòoi phàan khwaam rúu-sùek tua-eeng loei sàk khráng, tàek-tàang jàak yǐng",
       "ko": "자신의 감정을 단 한 번도 그냥 흘려보내지 않으시는 아닌이 정말 존경스러워요. 저와는 다르게요.",
       "vocab": [
         [
@@ -6349,7 +6348,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "ปล่อยผ่าน",
-          "plòi phàan",
+          "plòoi phàan",
           "그냥 넘기다"
         ],
         [
@@ -6648,12 +6647,12 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 218,
       "spk": "아닌",
       "th": "อนิลย่อมเป็นเด็กดีของคุณปิ่น",
-      "roman": "a-nin yôm pen dèk dii khǒong khun pìn",
+      "roman": "a-nin yôom pen dèk dii khǒong khun pìn",
       "ko": "난 당연히 쿤 핀의 착한 아이지.",
       "vocab": [
         [
           "ย่อม",
-          "yôm",
+          "yôom",
           "[격식어] 당연히 ~하기 마련이다"
         ],
         [
@@ -6912,19 +6911,19 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S268",
-      "p": "46",
+      "p": "13",
       "ep": 12,
       "part": 1,
       "vid": "bUhGoQO1IfU",
       "sec": 813,
       "spk": "핀",
       "th": "ท่านอาไม่ผิดหรอกเพคะ หญิงผิดเอง หญิงปล่อยกายปล่อยใจด้วยว่าหญิงคลั่งไคล้ลุ่มหลงท่านหญิงอนิลนัก",
-      "roman": "thân aa mâi phìt ròok phée-khá, yǐng phìt eeng, yǐng plòi kaai plòi jai dûai wâa yǐng khlâng-khlái lûm-lǒng thân yǐng a-nin nák",
+      "roman": "thân aa mâi phìt ròok phée-khá, yǐng phìt eeng, yǐng plòoi kaai plòoi jai dûai wâa yǐng khlâng-khlái lûm-lǒng thân yǐng a-nin nák",
       "ko": "고모님 잘못이 아니에요, 제가 잘못했어요. 제가 아닌 아가씨께 깊이 빠져 몸과 마음을 내어 드렸어요.",
       "vocab": [
         [
           "ปล่อยกายปล่อยใจ",
-          "plòi kaai plòi jai",
+          "plòoi kaai plòoi jai",
           "몸과 마음을 내어 주다"
         ],
         [
@@ -7497,7 +7496,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S280",
-      "p": "40",
+      "p": "38",
       "ep": 13,
       "part": 3,
       "vid": "PkG77Q-a8J4",
@@ -8014,7 +8013,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 361,
       "spk": "아닌",
       "th": "ทีแรกอนิลว่าจะยอมปล่อยเรื่องคุณปิ่น แต่หากคุณเกื้อนั้นมีพฤติกรรมเป็นเช่นนี้ เห็นทีอนิลจะปล่อยไปไม่ได้",
-      "roman": "thii râek a-nin wâa jà yoom plòi rûeang khun pìn, tàe hàak khun kûea nán mii phrúet-tì-kam pen chên níi, hěn-thii a-nin jà plòi pai mâi dâi",
+      "roman": "thii râek a-nin wâa jà yoom plòoi rûeang khun pìn, tàe hàak khun kûea nán mii phrúet-tì-kam pen chên níi, hěn-thii a-nin jà plòoi pai mâi dâi",
       "ko": "처음엔 쿤 핀을 놓아주려 했어요. 하지만 쿤 끄어가 이런 행실을 보인다면 도저히 그냥 넘어갈 수 없어요.",
       "vocab": [
         [
@@ -8239,12 +8238,12 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 594,
       "spk": "핀",
       "th": "อนิลกลับมาหาหญิงเร็ว ๆ นะคะ ครั้งนี้หญิงจะไม่มีทางปล่อยมือจากอนิลเด็ดขาด",
-      "roman": "a-nin klàp maa hǎa yǐng reo-reo ná khá, khráng níi yǐng jà mâi mii thaang plòi mue jàak a-nin dèt-khàat",
+      "roman": "a-nin klàp maa hǎa yǐng reo-reo ná khá, khráng níi yǐng jà mâi mii thaang plòoi mue jàak a-nin dèt-khàat",
       "ko": "아닌, 어서 제 곁으로 돌아와 주세요. 이번엔 절대 아닌의 손을 놓지 않을 거예요.",
       "vocab": [
         [
           "ปล่อยมือ",
-          "plòi mue",
+          "plòoi mue",
           "손을 놓다"
         ]
       ],
@@ -8538,7 +8537,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 922,
       "spk": "아닌",
       "th": "เมื่อคุณปิ่นตื่นขึ้นมาย่อมยังมีอนิลกอดอยู่เช่นนี้",
-      "roman": "mûea khun pìn tùen khûen maa yôm yang mii a-nin kòot yùu chên níi",
+      "roman": "mûea khun pìn tùen khûen maa yôom yang mii a-nin kòot yùu chên níi",
       "ko": "쿤 핀이 눈을 뜰 때면 여전히 내가 이렇게 안아 주고 있을 거야.",
       "vocab": [
         [
@@ -8789,7 +8788,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 326,
       "spk": "핀",
       "th": "แต่นี้ต่อไป ไม่ว่าอนิลจะตัดสินใจทำอะไร ไม่ว่าผลลัพธ์จะออกมาดีหรือเลวร้ายแค่ไหน ขอให้อนินจำไว้นะคะว่าหญิงจะอยู่ตรงนี้ ไม่ปล่อยมืออนิลเด็ดขาด",
-      "roman": "tàe níi tòo pai, mâi wâa a-nin jà tàt-sǐn-jai tham à-rai, mâi wâa phǒn-láp jà òok maa dii rǔe leo-ráai khâe nǎi, khǒo hâi a-nin jam wái ná khá wâa yǐng jà yùu trong níi, mâi plòi mue a-nin dèt-khàat",
+      "roman": "tàe níi tòo pai, mâi wâa a-nin jà tàt-sǐn-jai tham à-rai, mâi wâa phǒn-láp jà òok maa dii rǔe leo-ráai khâe nǎi, khǒo hâi a-nin jam wái ná khá wâa yǐng jà yùu trong níi, mâi plòoi mue a-nin dèt-khàat",
       "ko": "앞으로 아닌께서 어떤 결정을 내리시든, 결과가 좋든 나쁘든, 저는 늘 여기 서서 절대 아닌의 손을 놓지 않을 거라는 걸 기억해 주세요.",
       "vocab": [
         [
@@ -8807,7 +8806,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S305",
-      "p": "49",
+      "p": "08",
       "ep": 15,
       "part": 4,
       "vid": "n0Rua7VloME",
@@ -9027,7 +9026,7 @@ window.DRAMA_DATA["loyal-pin"] = {
     },
     {
       "id": "S314",
-      "p": "03",
+      "p": "44",
       "ep": 16,
       "part": 3,
       "vid": "ZLPpe09Yjgg",
@@ -9298,7 +9297,7 @@ window.DRAMA_DATA["loyal-pin"] = {
       "sec": 266,
       "spk": "핀",
       "th": "ลืมอะไรหรือเปล่าคะ",
-      "roman": "luem à-rai rǔe plào khá",
+      "roman": "luem à-rai rǔe plàao khá",
       "ko": "뭐 잊어버린 거 없어요?",
       "vocab": [
         [
@@ -9313,7 +9312,7 @@ window.DRAMA_DATA["loyal-pin"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe plào",
+          "rǔe plàao",
           "~인지 아닌지"
         ]
       ],

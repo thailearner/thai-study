@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["khom-khlang"] = {
   "id": "khom-khlang",
   "titleEn": "Khom Khlang",
@@ -709,7 +708,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "sec": 2327,
       "spk": "핌 ↔ 불란",
       "th": "ฉันขอถามอะไรหน่อยสิ ทำไม... คุณถึงมาเป็นแม่ครู\nพ่อของฉันเป็นพ่อครูที่ชาวบ้านนับถือ ท่านสืบวิชามาจากปู่ของฉันอีกทอดหนึ่ง พอฉันโตขึ้น รู้ความ ก็เลยไม่ค่อยชอบสิ่งที่เป็นอยู่สักเท่าไร",
-      "roman": "chǎn khǒo thǎam à-rai nòi sì, tham-mai... khun thǔeng maa pen mâe-khruu\nphôo khǒong chǎn pen phôo-khruu thîi chaao-bâan náp-thǔe, thân sùep wí-chaa maa jàak pùu khǒong chǎn ìik thôot nùeng, phoo chǎn too khûen rúu-khwaam, kô loei mâi khôi chôop sìng thîi pen yùu sàk thâo-rai",
+      "roman": "chǎn khǒo thǎam à-rai nòoi sì, tham-mai... khun thǔeng maa pen mâe-khruu\nphôo khǒong chǎn pen phôo-khruu thîi chaao-bâan náp-thǔe, thân sùep wí-chaa maa jàak pùu khǒong chǎn ìik thôot nùeng, phoo chǎn too khûen rúu-khwaam, kô loei mâi khôoi chôop sìng thîi pen yùu sàk thâo-rai",
       "ko": "핌 : 저 뭐 하나만 여쭤봐도 될까요? 왜... 매크루가 되신 거예요?\n불란 : 제 아버지는 마을 사람들이 존경하는 주술 스승(퍼크루)이셨어요. 할아버지에게서 법술을 물려받으셨죠. 제가 자라 철이 들면서는 그런 삶이 영 마음에 들지 않았어요.",
       "vocab": [
         [
@@ -732,7 +731,7 @@ window.DRAMA_DATA["khom-khlang"] = {
     },
     {
       "id": "KK_019",
-      "p": "01",
+      "p": "07",
       "ep": 4,
       "part": 1,
       "vid": "local-ep4",
@@ -792,7 +791,7 @@ window.DRAMA_DATA["khom-khlang"] = {
     },
     {
       "id": "KK_021",
-      "p": "12",
+      "p": "05",
       "ep": 4,
       "part": 1,
       "vid": "local-ep4",
@@ -1134,12 +1133,12 @@ window.DRAMA_DATA["khom-khlang"] = {
       "sec": 2671,
       "spk": "핌 ↔ 불란",
       "th": "ฉันไม่เคยถามคุณเลยว่า ยันต์พวกนี้ช่วยเรื่องอะไรบ้าง\nสร้อยสังวาล พุทธคุณด้านเมตตาบารมี กำแพงแก้ว พุทธคุณด้านแคล้วคลาดปลอดภัย เช่นเดียวกับยันต์แปดทิศกลางหลังฉัน",
-      "roman": "chǎn mâi khoei thǎam khun loei wâa, yan phûak níi chûai rûeang à-rai bâang\nsôi sǎng-waan, phút-thá-khun dâan mêet-taa baa-rá-mii. kam-phaeng kâeo, phút-thá-khun dâan khláeo-khlâat plòot-phai, chên diao kàp yan pàet thít klaang lǎng chǎn",
+      "roman": "chǎn mâi khoei thǎam khun loei wâa, yan phûak níi chûai rûeang à-rai bâang\nsôoi sǎng-waan, phút-thá-khun dâan mêet-taa baa-rá-mii. kam-phaeng kâeo, phút-thá-khun dâan khláeo-khlâat plòot-phai, chên diao kàp yan pàet thít klaang lǎng chǎn",
       "ko": "핌 : 한 번도 여쭤본 적이 없는데, 이 부적 문신들은 각각 어떤 효험이 있는 거예요?\n불란 : 쏘이쌍완(보배 사슬 문양)은 자비와 위엄의 기운을, 깜팽깨오(보석의 성벽)는 재난을 피하고 안전을 지키는 기운을 지녀요. 제 등 한가운데 있는 얀뻿팃(팔방 부적)과 같죠.",
       "vocab": [
         [
           "สร้อยสังวาล",
-          "sôi sǎng-waan",
+          "sôoi sǎng-waan",
           "보배 사슬 문양 부적(자비·위엄)"
         ],
         [
@@ -1239,7 +1238,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "sec": 113,
       "spk": "불란 ↔ 핌",
       "th": "เช้านี้ ฉันจะได้อยู่กับพ่อต่ออีกสักหน่อย ก่อนพ่อจะไปทำงาน\nคุณนี่ก็น่ารัก มีมุมขี้อ้อนเหมือนกันนะคะเนี่ย ฉันอยากให้คุณมีประจำเดือนบ่อย ๆ แล้วสิ ถ้าจะน่ารักแล้วก็ขี้อ้อนขนาดนี้",
-      "roman": "cháo níi, chǎn jà dâi yùu kàp phôo tòo ìik sàk nòi, kòon phôo jà pai tham-ngaan\nkhun nîi kô nâa-rák, mii mum khîi-ôon mǔean-kan ná khá nîa, chǎn yàak hâi khun mii prà-jam-duean bòi-bòi láeo sì, thâa jà nâa-rák láeo kô khîi-ôon khà-nàat níi",
+      "roman": "cháo níi, chǎn jà dâi yùu kàp phôo tòo ìik sàk nòoi, kòon phôo jà pai tham-ngaan\nkhun nîi kô nâa-rák, mii mum khîi-ôon mǔean-kan ná khá nîa, chǎn yàak hâi khun mii prà-jam-duean bòoi-bòoi láeo sì, thâa jà nâa-rák láeo kô khîi-ôon khà-nàat níi",
       "ko": "불란 : 오늘 아침, 당신이 일하러 가시기 전에 조금이라도 더 같이 있고 싶어서요.\n핌 : 당신도 참 귀여우시네요, 이렇게 어리광 부리는 면도 있으시고요. 이렇게 귀엽고 애교가 넘치신다면 생리를 자주 하셨으면 좋겠는걸요.",
       "vocab": [
         [
@@ -1314,7 +1313,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "sec": 208,
       "spk": "핌 ↔ 불란",
       "th": "ไหน ๆ ก็ไหน ๆ แล้ว ผ้าปูเปื้อนขนาดนี้แล้ว... เราก็... ต่ออีกสักหน่อยดีไหมคะ\nฉันก็ไม่เคยขัดพ่ออยู่แล้ว",
-      "roman": "nǎi-nǎi kô nǎi-nǎi láeo, phâa-puu pûean khà-nàat níi láeo... rao kô... tòo ìik sàk nòi dii mǎi khá\nchǎn kô mâi khoei khàt phôo yùu láeo",
+      "roman": "nǎi-nǎi kô nǎi-nǎi láeo, phâa-puu pûean khà-nàat níi láeo... rao kô... tòo ìik sàk nòoi dii mǎi khá\nchǎn kô mâi khoei khàt phôo yùu láeo",
       "ko": "핌 : 이왕 이렇게 된 거, 시트도 이만큼 버렸는데... 우리... 조금만 더 이어 갈까요?\n불란 : 저는 원래 당신 뜻이라면 한 번도 거역한 적 없잖아요.",
       "vocab": [
         [
@@ -1604,7 +1603,7 @@ window.DRAMA_DATA["khom-khlang"] = {
       "sec": 1943,
       "spk": "핌 → 불란",
       "th": "ไม่ว่าวันข้างหน้ามันจะเกิดอะไรขึ้น ฉันสัญญาค่ะว่า... ฉันจะจับมือแม่ครูบุหลัน ไม่ปล่อยไปไหน",
-      "roman": "mâi wâa wan khâang-nâa man jà kòet à-rai khûen, chǎn sǎn-yaa khâ wâa... chǎn jà jàp mue mâe-khruu bù-lǎn, mâi plòi pai nǎi",
+      "roman": "mâi wâa wan khâang-nâa man jà kòet à-rai khûen, chǎn sǎn-yaa khâ wâa... chǎn jà jàp mue mâe-khruu bù-lǎn, mâi plòoi pai nǎi",
       "ko": "앞으로 어떤 일이 벌어지더라도 약속드려요... 매크루 불란의 손을 잡고 절대 놓지 않을게요.",
       "vocab": [
         [
@@ -1657,7 +1656,7 @@ window.DRAMA_DATA["khom-khlang"] = {
     },
     {
       "id": "KK_051",
-      "p": "03",
+      "p": "05",
       "ep": 8,
       "part": 1,
       "vid": "local-ep8",

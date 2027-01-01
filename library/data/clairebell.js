@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["clairebell"] = {
   "id": "clairebell",
   "titleEn": "ClaireBell",
@@ -302,10 +301,10 @@ window.DRAMA_DATA["clairebell"] = {
     {
       "id": "07",
       "th": "ขอ~หน่อย(ได้ไหม)",
-      "roman": "khǒo ~ nòi (dâi mǎi)",
+      "roman": "khǒo ~ nòoi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까?",
-      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
-      "nuance": "หน่อย(nòi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
+      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
+      "nuance": "หน่อย(nòoi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
     },
     {
       "id": "08",
@@ -663,7 +662,7 @@ window.DRAMA_DATA["clairebell"] = {
   "scenes": [
     {
       "id": "CB001",
-      "p": "39",
+      "p": "41",
       "ep": 1,
       "part": 2,
       "vid": "xLcbrwWtWtI",
@@ -850,7 +849,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 539,
       "spk": "케 → 벨",
       "th": "ถ้ารู้จักมีสังคมหน่อย ที่นี่มันก็ไม่ได้แย่อย่างที่คิดหรอก",
-      "roman": "thâa rúu-jàk mii sǎng-khom nòi, thîi nîi man kô mâi dâi yâe yàang thîi khít ròok",
+      "roman": "thâa rúu-jàk mii sǎng-khom nòoi, thîi nîi man kô mâi dâi yâe yàang thîi khít ròok",
       "ko": "어울릴 줄만 알면 여기도 생각만큼 나쁘진 않아.",
       "vocab": [
         [
@@ -1105,7 +1104,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 363,
       "spk": "클레어 → 벨",
       "th": "ทิ้งมันไว้เลย ไม่เป็นไร เดี๋ยวค่อยมากินใหม่",
-      "roman": "thíng man wái loei, mâi pen rai, dǐao khôi maa kin mài",
+      "roman": "thíng man wái loei, mâi pen rai, dǐao khôoi maa kin mài",
       "ko": "그냥 놔둬, 괜찮아. 나중에 다시 먹으면 돼.",
       "vocab": [
         [
@@ -1115,7 +1114,7 @@ window.DRAMA_DATA["clairebell"] = {
         ],
         [
           "ค่อย",
-          "khôi",
+          "khôoi",
           "나중에, 천천히"
         ]
       ],
@@ -1430,7 +1429,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 25,
       "spk": "클레어 → 폰할머니",
       "th": "ป้าจะได้เรียกหาหนูบ่อย ๆ ไง",
-      "roman": "pâa jà dâi rîak hǎa nǔu bòi-bòi ngai",
+      "roman": "pâa jà dâi rîak hǎa nǔu bòoi-bòoi ngai",
       "ko": "할머니가 저 자주 부르시라고 그런 거죠.",
       "vocab": [
         [
@@ -1440,7 +1439,7 @@ window.DRAMA_DATA["clairebell"] = {
         ],
         [
           "บ่อย ๆ",
-          "bòi-bòi",
+          "bòoi-bòoi",
           "자주"
         ]
       ],
@@ -1455,7 +1454,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 12,
       "spk": "폰할머니 → 벨",
       "th": "ป้าก็รอมาทั้งปีแล้วน่ะ จะรออีกสักหน่อยก็คงได้",
-      "roman": "pâa kô roo maa tháng pii láeo nâ, jà roo ìik sàk nòi kô khong dâi",
+      "roman": "pâa kô roo maa tháng pii láeo nâ, jà roo ìik sàk nòoi kô khong dâi",
       "ko": "할머니는 일 년 내내 기다려 왔는데, 조금 더 기다리는 것도 괜찮겠지.",
       "vocab": [
         [
@@ -1465,7 +1464,7 @@ window.DRAMA_DATA["clairebell"] = {
         ],
         [
           "อีกสักหน่อย",
-          "ìik sàk nòi",
+          "ìik sàk nòoi",
           "조금 더"
         ]
       ],
@@ -2510,7 +2509,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 234,
       "spk": "벨 → 클레어",
       "th": "เราถามอะไรหน่อยได้ป่ะ ทำไมเธอถึงช่วยเราตลอดเลยอ่ะ",
-      "roman": "rao thǎam à-rai nòi dâi pà, tham-mai thoe thǔeng chûai rao tà-lòot loei à",
+      "roman": "rao thǎam à-rai nòoi dâi pà, tham-mai thoe thǔeng chûai rao tà-lòot loei à",
       "ko": "하나만 물어봐도 돼? 넌 왜 계속 나를 도와주는 거야?",
       "vocab": [
         [
@@ -3075,12 +3074,12 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 115,
       "spk": "벨 → 클레어",
       "th": "อย่างแคลร์เนี่ยนะ คงเข้มแข็งที่สุดในนี้แล้วแหละ",
-      "roman": "yàang khlae nîa ná, khong khêem-khǎeng thîi sùt nai níi láeo làe",
+      "roman": "yàang khlae nîa ná, khong khêm-khǎeng thîi sùt nai níi láeo làe",
       "ko": "클레어 너야말로 여기선 제일 강한 사람일 거야.",
       "vocab": [
         [
           "เข้มแข็ง",
-          "khêem-khǎeng",
+          "khêm-khǎeng",
           "강인하다, 씩씩하다"
         ]
       ],
@@ -3343,7 +3342,7 @@ window.DRAMA_DATA["clairebell"] = {
     },
     {
       "id": "CB112",
-      "p": "46",
+      "p": "48",
       "ep": 5,
       "part": 1,
       "vid": "LOhM4gX78xs",
@@ -3400,7 +3399,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 246,
       "spk": "클레어 → 벨",
       "th": "นี่มันครั้งแรกของเรา ใจเย็น ๆ หน่อยสิ",
-      "roman": "nîi man khráng râek khǒong rao, jai-yen-yen nòi sì",
+      "roman": "nîi man khráng râek khǒong rao, jai-yen-yen nòoi sì",
       "ko": "나 처음 그려 보는 거라고, 좀 진정하고 기다려 봐.",
       "vocab": [
         [
@@ -3515,7 +3514,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 438,
       "spk": "벨 → 클레어",
       "th": "ไม่เป็นไร แค่มาหากันบ่อย ๆ ก็พอ",
-      "roman": "mâi pen rai, khâe maa hǎa kan bòi-bòi kô phoo",
+      "roman": "mâi pen rai, khâe maa hǎa kan bòoi-bòoi kô phoo",
       "ko": "괜찮아, 그냥 자주 보러 와 주기만 하면 돼.",
       "vocab": [
         [
@@ -3590,12 +3589,12 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 107,
       "spk": "벨 → 클레어",
       "th": "ปลูกต้นไม้อ่ะนะ ต้องใจเย็น ๆ อย่าใจร้อน",
-      "roman": "plùuk tôn-mái à ná, tông jai-yen-yen, yàa jai-róon",
+      "roman": "plùuk tôn-máai à ná, tông jai-yen-yen, yàa jai-róon",
       "ko": "식물 키울 땐 차분해야 해, 성급하게 굴지 말고.",
       "vocab": [
         [
           "ปลูกต้นไม้",
-          "plùuk tôn-mái",
+          "plùuk tôn-máai",
           "식물을 기르다"
         ],
         [
@@ -3710,7 +3709,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 110,
       "spk": "클레어 → 벨",
       "th": "ขอมือหน่อยสิ เราไม่เอามือเธอไปตัดเล่นหรอก",
-      "roman": "khǒo mue nòi sì, rao mâi ao mue thoe pai tàt lên ròok",
+      "roman": "khǒo mue nòoi sì, rao mâi ao mue thoe pai tàt lên ròok",
       "ko": "손 좀 줘 봐. 네 손 잘라 버릴 거 아니니까.",
       "vocab": [
         [
@@ -3820,7 +3819,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 336,
       "spk": "벨 → 클레어",
       "th": "เพิ่งสอนไปเองว่าปลูกต้นไม้อ่ะให้ใจเย็น ๆ",
-      "roman": "phôeng sǒon pai eeng wâa plùuk tôn-mái à hâi jai-yen-yen",
+      "roman": "phôeng sǒon pai eeng wâa plùuk tôn-máai à hâi jai-yen-yen",
       "ko": "방금 알려 줬잖아, 식물 키울 땐 여유를 가져야 한다고.",
       "vocab": [
         [
@@ -4070,7 +4069,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 120,
       "spk": "벨 → 클레어",
       "th": "ดอกไม้บานทันต้อนรับเธอพอดีเลย",
-      "roman": "dòok-mái baan than tôon-ráp thoe phoo-dii loei",
+      "roman": "dòok-máai baan than tôon-ráp thoe phoo-dii loei",
       "ko": "너를 맞이할 때 딱 맞춰서 꽃이 피었어.",
       "vocab": [
         [
@@ -4240,7 +4239,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 477,
       "spk": "클레어 → 벨",
       "th": "ตอนเรามาที่นี่แรก ๆ อ่ะ เราฟุ้งซ่านมาก ป้าพรก็เลยแนะนำให้เราไปปลูกต้นไม้ดู",
-      "roman": "toon rao maa thîi nîi râek-râek à, rao fúng-sâan mâak, pâa phoon kô loei náe-nam hâi rao pai plùuk tôn-mái duu",
+      "roman": "toon rao maa thîi nîi râek-râek à, rao fúng-sâan mâak, pâa phoon kô loei náe-nam hâi rao pai plùuk tôn-máai duu",
       "ko": "여기 처음 왔을 때 생각이 너무 복잡해서 폰 할머니가 식물 한번 키워 보라고 권해 주셨어.",
       "vocab": [
         [
@@ -4875,7 +4874,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 14,
       "spk": "클레어 → 벨",
       "th": "รู้ละ ทำไมปลูกต้นไม้เก่ง",
-      "roman": "rúu lá, tham-mai plùuk tôn-mái kèng",
+      "roman": "rúu lá, tham-mai plùuk tôn-máai kèng",
       "ko": "이제 알겠다, 왜 식물을 그렇게 잘 키우는지.",
       "vocab": [
         [
@@ -5255,7 +5254,7 @@ window.DRAMA_DATA["clairebell"] = {
       "sec": 100,
       "spk": "클레어 → 벨",
       "th": "นี่ ถามอะไรหน่อยสิ สามปีที่ผ่านมาเนี่ย มีใครมานอนที่นี่บ้างป่ะ",
-      "roman": "nîi, thǎam à-rai nòi sì, sǎam pii thîi phàan maa nîa, mii khrai maa noon thîi nîi bâang pà",
+      "roman": "nîi, thǎam à-rai nòoi sì, sǎam pii thîi phàan maa nîa, mii khrai maa noon thîi nîi bâang pà",
       "ko": "저기, 하나만 물어볼게. 지난 3년 동안 여기 와서 자고 간 사람 있어?",
       "vocab": [
         [

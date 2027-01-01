@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["shades"] = {
   "id": "shades",
   "titleEn": "Shades",
@@ -1075,7 +1074,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 319,
       "spk": "날린 ↔ 벨",
       "th": "ทำไมไม่ลองแข่งดูหน่อยอ่ะ เห็นเพื่อน ๆ บอกว่าเธอเก่งมากเลยนี่ / หนูไม่ใช่ไก่ ไม่ชอบการแข่งขัน",
-      "roman": "tham-mai mâi loong khàeng duu nòi à, hěn phûean-phûean bòok wâa thoe kèng mâak loei nîi / nǔu mâi châi kài, mâi chôop kaan khàeng-khǎn",
+      "roman": "tham-mai mâi loong khàeng duu nòoi à, hěn phûean-phûean bòok wâa thoe kèng mâak loei nîi / nǔu mâi châi kài, mâi chôop kaan khàeng-khǎn",
       "ko": "한번 대회에 나가 보지 그래? 친구들이 네가 엄청 잘한다던데. / 전 닭이 아니에요, 경쟁하는 거 싫어해요.",
       "vocab": [
         [
@@ -1455,12 +1454,12 @@ window.DRAMA_DATA["shades"] = {
       "sec": 657,
       "spk": "언 → 젠",
       "th": "เจนมีอะไรบอกเราได้นะ ถึงเราจะช่วยอะไรไม่ค่อยได้ แต่ว่าบอกเราได้จริง ๆ",
-      "roman": "jeen mii à-rai bòok rao dâi ná, thǔeng rao jà chûai à-rai mâi khôi dâi, tàe wâa bòok rao dâi jing-jing",
+      "roman": "jeen mii à-rai bòok rao dâi ná, thǔeng rao jà chûai à-rai mâi khôoi dâi, tàe wâa bòok rao dâi jing-jing",
       "ko": "젠, 무슨 일 있으면 나한테 말해도 돼. 내가 크게 도울 순 없더라도 정말 말해도 돼.",
       "vocab": [
         [
           "ไม่ค่อยได้",
-          "mâi khôi dâi",
+          "mâi khôoi dâi",
           "별로 ~할 수 없다"
         ],
         [
@@ -1760,7 +1759,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 533,
       "spk": "벨 → 언",
       "th": "ถ้าในอนาคตมีคนมาล้อเอิญว่าเอิญทำงานนี้เพราะหิวเงิน บอกเราได้นะ เดี๋ยวไปต่อยหน้ามันให้",
-      "roman": "thâa nai à-naa-khót mii khon maa lóo oen wâa oen tham ngaan níi phró hǐu ngoen, bòok rao dâi ná, dǐao pai tòi nâa man hâi",
+      "roman": "thâa nai à-naa-khót mii khon maa lóo oen wâa oen tham ngaan níi phró hǐu ngoen, bòok rao dâi ná, dǐao pai tòoi nâa man hâi",
       "ko": "나중에 누가 돈 밝힌다고 널 놀리면 나한테 말해. 내가 가서 한 대 때려 줄게.",
       "vocab": [
         [
@@ -1770,7 +1769,7 @@ window.DRAMA_DATA["shades"] = {
         ],
         [
           "ต่อยหน้า",
-          "tòi nâa",
+          "tòoi nâa",
           "얼굴을 때리다"
         ]
       ],
@@ -2050,7 +2049,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 709,
       "spk": "벨 → 날린",
       "th": "เอาจริง ๆ ก่อนหน้านี้หนูก็ไม่ค่อยอยากเอาอะไรกับชีวิตแล้วอ่ะ แต่ถ้าเป็นตอนนี้ อะไรหลาย ๆ อย่างก็อาจจะดีขึ้นก็ได้มั้ง",
-      "roman": "ao jing-jing, kòon nâa níi nǔu kô mâi khôi yàak ao à-rai kàp chii-wít láeo à, tàe thâa pen toon níi, à-rai lǎai-lǎai yàang kô àat jà dii khûen kô dâi máng",
+      "roman": "ao jing-jing, kòon nâa níi nǔu kô mâi khôoi yàak ao à-rai kàp chii-wít láeo à, tàe thâa pen toon níi, à-rai lǎai-lǎai yàang kô àat jà dii khûen kô dâi máng",
       "ko": "솔직히 전에는 인생에 아무 미련도 없었어요. 근데 지금이라면, 여러 가지가 좀 나아질지도 모르겠네요.",
       "vocab": [
         [
@@ -2150,7 +2149,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 186,
       "spk": "언 → 벨",
       "th": "คือเราอยากให้เบลช่วยถ่ายรูปให้เราหน่อยอ่ะ เราเลยคิดว่าถ้ามีคนถ่ายรูปให้ก็น่าจะสวยกว่า",
-      "roman": "khue rao yàak hâi bel chûai thàai-rûup hâi rao nòi à, rao loei khít wâa thâa mii khon thàai-rûup hâi kô nâa jà sǔai kwàa",
+      "roman": "khue rao yàak hâi bel chûai thàai-rûup hâi rao nòoi à, rao loei khít wâa thâa mii khon thàai-rûup hâi kô nâa jà sǔai kwàa",
       "ko": "벨이 나 사진 좀 찍어 줬으면 해서. 누가 찍어 주면 더 예쁘게 나올 것 같았거든.",
       "vocab": [
         [
@@ -2698,7 +2697,7 @@ window.DRAMA_DATA["shades"] = {
     },
     {
       "id": "SHD085",
-      "p": "08",
+      "p": "23",
       "ep": 4,
       "part": 3,
       "vid": "Ua2-JKbsQGU",
@@ -3205,12 +3204,12 @@ window.DRAMA_DATA["shades"] = {
       "sec": 463,
       "spk": "아이운 → 에미",
       "th": "เวลาเศร้าแล้วไม่รู้ว่าต้องทำไงอ่ะ ก็แค่ปล่อยให้มันค่อย ๆ ดีขึ้นเองอ่ะ หนูว่ายิ่งไปฝืน ยิ่งมีแต่จะหายช้าลงนะ",
-      "roman": "wee-laa sâo láeo mâi rúu wâa tông tham ngai à, kô khâe plòi hâi man khôi-khôi dii khûen eeng à, nǔu wâa yîng pai fǔen, yîng mii tàe jà hǎai cháa long ná",
+      "roman": "wee-laa sâo láeo mâi rúu wâa tông tham ngai à, kô khâe plòoi hâi man khôoi-khôoi dii khûen eeng à, nǔu wâa yîng pai fǔen, yîng mii tàe jà hǎai cháa long ná",
       "ko": "슬플 때 어떡해야 할지 모르겠으면 그냥 서서히 나아지게 두면 돼요. 억지로 버틸수록 회복만 더 느려질 뿐이에요.",
       "vocab": [
         [
           "ค่อย ๆ ดีขึ้น",
-          "khôi-khôi dii khûen",
+          "khôoi-khôoi dii khûen",
           "서서히 나아지다"
         ],
         [
@@ -3400,7 +3399,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 380,
       "spk": "젠 ↔ 나노",
       "th": "ก่อนหน้านี้เราขอโทษนะที่พูดแรงกับแกอ่ะ / ไม่เป็นไรอ่ะ เรารู้แล้วว่าแกปากไม่ค่อยดี ล้อเล่น",
-      "roman": "kòon nâa níi rao khǒo-thôot ná thîi phûut raeng kàp kae à / mâi pen rai à, rao rúu láeo wâa kae pàak mâi khôi dii, lóo-lên",
+      "roman": "kòon nâa níi rao khǒo-thôot ná thîi phûut raeng kàp kae à / mâi pen rai à, rao rúu láeo wâa kae pàak mâi khôoi dii, lóo-lên",
       "ko": "아까 너한테 심하게 말해서 미안해. / 괜찮아, 네가 원래 말투가 좀 센 건 알고 있었어. 농담이야.",
       "vocab": [
         [
@@ -3790,7 +3789,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 625,
       "spk": "젠 → 나노",
       "th": "ไม่ต้องกลัวเราทวงต่อหน้าเพื่อนนะ เราไม่บอกใครด้วย ค่อย ๆ คืนก็ได้ เราโอเค",
-      "roman": "mâi tông klua rao thuang tòo nâa phûean ná, rao mâi bòok khrai dûai, khôi-khôi khuen kô dâi, rao oo-khee",
+      "roman": "mâi tông klua rao thuang tòo nâa phûean ná, rao mâi bòok khrai dûai, khôoi-khôoi khuen kô dâi, rao oo-khee",
       "ko": "친구들 앞에서 갚으라고 재촉할까 봐 걱정 마. 아무한테도 안 말할게. 천천히 갚아도 돼, 난 괜찮아.",
       "vocab": [
         [
@@ -3805,7 +3804,7 @@ window.DRAMA_DATA["shades"] = {
         ],
         [
           "ค่อย ๆ คืน",
-          "khôi-khôi khuen",
+          "khôoi-khôoi khuen",
           "천천히 갚다"
         ]
       ],
@@ -3965,7 +3964,7 @@ window.DRAMA_DATA["shades"] = {
       "sec": 1156,
       "spk": "나노 ↔ 젠",
       "th": "ขอบคุณนะที่คอยช่วยเรามาตลอดเลยอ่ะ คือเราคืนเงินพี่ ๆ ไปหมดแล้วอ่ะ / งี้ก็ดีดิ งี้ต้องฉลองหน่อยป่ะ / เอาดิ เราเลี้ยงเอง",
-      "roman": "khòop-khun ná thîi khooi chûai rao maa tà-lòot loei à, khue rao khuen ngoen phîi-phîi pai mòt láeo à / ngîi kô dii dì, ngîi tông chà-lǒong nòi pà / ao dì, rao líang eeng",
+      "roman": "khòop-khun ná thîi khooi chûai rao maa tà-lòot loei à, khue rao khuen ngoen phîi-phîi pai mòt láeo à / ngîi kô dii dì, ngîi tông chà-lǒong nòoi pà / ao dì, rao líang eeng",
       "ko": "그동안 계속 도와줘서 고마워. 선배들한테 돈 다 갚았어. / 잘됐다! 그럼 축하해야지? / 좋아, 내가 쏠게.",
       "vocab": [
         [

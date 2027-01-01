@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["gap"] = {
   "id": "gap",
   "titleEn": "GAP The Series",
@@ -593,7 +592,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 221,
       "spk": "몬",
       "th": "ทุกอย่างที่เกี่ยวกับคุณสาม ฉันรู้หมด เพราะฉันเป็นด้อมของคุณสามมาตั้งแต่ตอนประถม",
-      "roman": "thúk-yàang thîi kìao-kàp khun sǎam, chǎn rúu mòt, phró chǎn pen dôm khǒong khun sǎam maa tâng-tàe toon prà-thǒm",
+      "roman": "thúk-yàang thîi kìao-kàp khun sǎam, chǎn rúu mòt, phró chǎn pen dôom khǒong khun sǎam maa tâng-tàe toon prà-thǒm",
       "ko": "쿤 쌈에 관한 모든 걸 난 다 알아. 초등학생 때부터 쿤 쌈의 팬이었거든.",
       "vocab": [
         [
@@ -608,7 +607,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "ด้อม",
-          "dôm",
+          "dôom",
           "팬덤, 덕후"
         ],
         [
@@ -713,7 +712,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 472,
       "spk": "쌈",
       "th": "แต่สามกลัวว่าถ้าสามปล่อยเอาไว้แบบนี้ กลัวน้องจะตาย",
-      "roman": "tàe sǎam klua wâa thâa sǎam plòi ao wái bàep níi, klua nóong jà taai",
+      "roman": "tàe sǎam klua wâa thâa sǎam plòoi ao wái bàep níi, klua nóong jà taai",
       "ko": "하지만 이렇게 그냥 내버려 두면 강아지가 죽을까 봐 무서워요.",
       "vocab": [
         [
@@ -723,7 +722,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "ปล่อยเอาไว้",
-          "plòi ao wái",
+          "plòoi ao wái",
           "그냥 내버려 두다"
         ]
       ],
@@ -1868,7 +1867,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 1276,
       "spk": "몬",
       "th": "ยิ้มหน่อยสิคะ",
-      "roman": "yím nòi sì khá",
+      "roman": "yím nòoi sì khá",
       "ko": "조금만 웃어 보세요.",
       "vocab": [
         [
@@ -1878,7 +1877,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "หน่อย",
-          "nòi",
+          "nòoi",
           "조금, 좀"
         ],
         [
@@ -3088,7 +3087,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 2140,
       "spk": "쌈",
       "th": "เราอยากให้ตัวมาค้างที่นี่บ่อยๆ",
-      "roman": "rao yàak hâi tua maa kháang thîi-nîi bòi-bòi",
+      "roman": "rao yàak hâi tua maa kháang thîi-nîi bòoi-bòoi",
       "ko": "네가 여기 자주 와서 자고 갔으면 좋겠어.",
       "vocab": [
         [
@@ -3103,7 +3102,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "บ่อยๆ",
-          "bòi-bòi",
+          "bòoi-bòoi",
           "자주"
         ]
       ],
@@ -3143,7 +3142,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 2314,
       "spk": "쌈",
       "th": "ต่อไปนี้เรามาเล่นกัดปากด้วยกันบ่อยๆ นะ",
-      "roman": "tòo-pai-níi rao maa lên kàt pàak dûai-kan bòi-bòi ná",
+      "roman": "tòo-pai-níi rao maa lên kàt pàak dûai-kan bòoi-bòoi ná",
       "ko": "앞으로 우리 입술 깨물기 놀이 자주 하자.",
       "vocab": [
         [
@@ -3571,7 +3570,7 @@ window.DRAMA_DATA["gap"] = {
       "note": ""
     },
     {
-      "p": "33",
+      "p": "02",
       "ep": 6,
       "part": 1,
       "vid": "9fv79mJQBQY",
@@ -4418,7 +4417,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 1384,
       "spk": "몬",
       "th": "คุณสามไม่ได้ทำอะไรผิดค่ะ ม่อนแค่ตกใจนิดหน่อย",
-      "roman": "khun sǎam mâi dâi tham à-rai phìt khâ, môn khâe tòk-jai nít-nòi",
+      "roman": "khun sǎam mâi dâi tham à-rai phìt khâ, môn khâe tòk-jai nít-nòoi",
       "ko": "쿤 쌈은 아무 잘못 안 하셨어요. 제가 그냥 조금 놀랐을 뿐이에요.",
       "vocab": [
         [
@@ -4428,7 +4427,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "นิดหน่อย",
-          "nít-nòi",
+          "nít-nòoi",
           "조금"
         ]
       ],
@@ -4788,7 +4787,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 3454,
       "spk": "몬",
       "th": "ม่อนขอกลับบ้านก่อนนะคะ ไว้ให้คุณสามอารมณ์เย็นลงก่อนแล้วค่อยมาคุยกัน",
-      "roman": "môn khǒo klàp bâan kòon ná khá, wái hâi khun sǎam aa-rom yen long kòon láeo khôi maa khui kan",
+      "roman": "môn khǒo klàp bâan kòon ná khá, wái hâi khun sǎam aa-rom yen long kòon láeo khôoi maa khui kan",
       "ko": "저 먼저 집에 갈게요. 쿤 쌈 감정이 좀 가라앉으면 그때 다시 얘기해요.",
       "vocab": [
         [
@@ -5206,7 +5205,7 @@ window.DRAMA_DATA["gap"] = {
       "note": ""
     },
     {
-      "p": "35",
+      "p": "49",
       "ep": 9,
       "part": 1,
       "vid": "YCuNcbplGgs",
@@ -5293,7 +5292,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 3291,
       "spk": "몬",
       "th": "ถึงม่อนจะไปอังกฤษบ่อย แต่ม่อนก็ไม่ชอบนั่งเครื่องบินอยู่ดีอ่ะ",
-      "roman": "thǔeng môn jà pai ang-krìt bòi, tàe môn kô mâi chôop nâng khrûeang-bin yùu-dii à",
+      "roman": "thǔeng môn jà pai ang-krìt bòoi, tàe môn kô mâi chôop nâng khrûeang-bin yùu-dii à",
       "ko": "제가 영국에 자주 가긴 하지만 그래도 비행기 타는 건 여전히 싫어요.",
       "vocab": [
         [
@@ -5903,12 +5902,12 @@ window.DRAMA_DATA["gap"] = {
       "sec": 271,
       "spk": "쌈",
       "th": "ย่าปล่อยให้สามได้เลือกชีวิตของสามเองได้ไหมคะ",
-      "roman": "yâa plòi hâi sǎam dâi lûeak chii-wít khǒong sǎam eeng dâi mǎi khá",
+      "roman": "yâa plòoi hâi sǎam dâi lûeak chii-wít khǒong sǎam eeng dâi mǎi khá",
       "ko": "할머니, 제가 제 인생을 스스로 선택하게 내버려 두시면 안 될까요?",
       "vocab": [
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "~하게 두다"
         ],
         [
@@ -6393,7 +6392,7 @@ window.DRAMA_DATA["gap"] = {
       "sec": 74,
       "spk": "몬",
       "th": "ให้เวลากับตัวเองสักหน่อย แล้วเดี๋ยวเราค่อยกลับไปหาหม่อมย่ากันนะคะ",
-      "roman": "hâi wee-laa kàp tua-eeng sàk nòi, láeo dǐao rao khôi klàp pai hǎa mòm yâa kan ná khá",
+      "roman": "hâi wee-laa kàp tua-eeng sàk nòoi, láeo dǐao rao khôoi klàp pai hǎa mòm yâa kan ná khá",
       "ko": "스스로에게 시간을 좀 주세요. 그리고 나서 이따가 같이 할머니를 찾아뵈어요.",
       "vocab": [
         [
@@ -6403,7 +6402,7 @@ window.DRAMA_DATA["gap"] = {
         ],
         [
           "สักหน่อย",
-          "sàk nòi",
+          "sàk nòoi",
           "조금만"
         ]
       ],

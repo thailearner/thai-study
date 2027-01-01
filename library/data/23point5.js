@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["23point5"] = {
   "id": "23point5",
   "titleEn": "23.5",
@@ -381,10 +380,10 @@ window.DRAMA_DATA["23point5"] = {
     {
       "id": "07",
       "th": "ขอ~หน่อย(ได้ไหม)",
-      "roman": "khǒo ~ nòi (dâi mǎi)",
+      "roman": "khǒo ~ nòoi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까?",
-      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
-      "nuance": "หน่อย(nòi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
+      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
+      "nuance": "หน่อย(nòoi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
     },
     {
       "id": "08",
@@ -653,9 +652,9 @@ window.DRAMA_DATA["23point5"] = {
     {
       "id": "41",
       "th": "~เกินไป / ~ไปหน่อย",
-      "roman": "~koen pai / ~pai nòi",
+      "roman": "~koen pai / ~pai nòoi",
       "ko": "너무 ~하다 / 조금 지나치다",
-      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòi, 좀 ~하다)",
+      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòoi, 좀 ~하다)",
       "nuance": "정도가 적정선을 넘었음을 지적하는 표현. เกินไป는 직설적으로 '지나치다'고 말하고, ไปหน่อย는 หน่อย를 더해 완곡하게 '좀 과하다'고 표현."
     },
     {
@@ -1313,7 +1312,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 616,
       "spk": "옹사 → 에일린",
       "th": "คือเราขอปรึกษาเรื่องชมรมหน่อยได้ไหม",
-      "roman": "khue rao khǒo prùek-sǎa rûeang chom-rom nòi dâi mǎi",
+      "roman": "khue rao khǒo prùek-sǎa rûeang chom-rom nòoi dâi mǎi",
       "ko": "동아리 문제 좀 의논해도 될까?",
       "vocab": [
         [
@@ -2341,7 +2340,7 @@ window.DRAMA_DATA["23point5"] = {
     },
     {
       "id": "T235_067",
-      "p": "47",
+      "p": "23",
       "ep": 4,
       "part": 1,
       "vid": "EsbrZhL0FXM",
@@ -2696,7 +2695,7 @@ window.DRAMA_DATA["23point5"] = {
     },
     {
       "id": "T235_083",
-      "p": "40",
+      "p": "51",
       "ep": 5,
       "part": 1,
       "vid": "xIvSeHGavFo",
@@ -2788,7 +2787,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 422,
       "spk": "루나 → 썬",
       "th": "เอาเป็นว่าต่อจากนี้ถ้าซันรู้ว่าเอลินเจอเรื่องอะไร ฝากซันมาบอกพวกพี่หน่อยได้ไหม",
-      "roman": "ao pen wâa tòo-jàak-níi thâa san rúu wâa ee-lin joe rûeang à-rai, fàak san maa bòok phûak phîi nòi dâi mǎi",
+      "roman": "ao pen wâa tòo-jàak-níi thâa san rúu wâa ee-lin joe rûeang à-rai, fàak san maa bòok phûak phîi nòoi dâi mǎi",
       "ko": "아무튼 앞으로 에일린이 무슨 일 겪는지 알게 되면 언니들한테 좀 알려 줄래?",
       "vocab": [
         [
@@ -3051,7 +3050,7 @@ window.DRAMA_DATA["23point5"] = {
     },
     {
       "id": "T235_099",
-      "p": "04",
+      "p": "34",
       "ep": 5,
       "part": 4,
       "vid": "dspPhlEh1os",
@@ -3418,7 +3417,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 180,
       "spk": "썬 → 옹사",
       "th": "เราอยากให้องศาคุยกับเราตรง ๆ องศาคุยกับเราหน่อยได้ไหม",
-      "roman": "rao yàak hâi ong-sǎa khui kàp rao trong-trong, ong-sǎa khui kàp rao nòi dâi mǎi",
+      "roman": "rao yàak hâi ong-sǎa khui kàp rao trong-trong, ong-sǎa khui kàp rao nòoi dâi mǎi",
       "ko": "옹사가 나랑 솔직히 얘기해 줬으면 좋겠어. 잠깐만 얘기 좀 할래?",
       "vocab": [
         [
@@ -3623,12 +3622,12 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 514,
       "spk": "썬 → 옹사",
       "th": "เราสองคนมาค่อย ๆ เป็นค่อย ๆ ไปกันดีไหม เราเองก็ไม่อยากให้องศาอึดอัดแบบนี้กับเราเหมือนกัน",
-      "roman": "rao sǒong khon maa khôi-khôi pen khôi-khôi pai kan dii mǎi, rao eeng kô mâi yàak hâi ong-sǎa ùet-àt bàep níi kàp rao mǔean kan",
+      "roman": "rao sǒong khon maa khôoi-khôoi pen khôoi-khôoi pai kan dii mǎi, rao eeng kô mâi yàak hâi ong-sǎa ùet-àt bàep níi kàp rao mǔean kan",
       "ko": "우리 둘 천천히 시작해 볼까? 나도 옹사가 나랑 있으면서 불편해하지 않았으면 좋겠어.",
       "vocab": [
         [
           "ค่อย ๆ เป็นค่อย ๆ ไป",
-          "khôi-khôi pen khôi-khôi pai",
+          "khôoi-khôoi pen khôoi-khôoi pai",
           "천천히 차근차근 진행하다"
         ]
       ],
@@ -3748,7 +3747,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 730,
       "spk": "썬 → 옹사",
       "th": "เราอยากให้องศามั่นใจนะ เราไม่อยากให้องศาคิดว่าตัวเองด้อยกว่าคนอื่น",
-      "roman": "rao yàak hâi ong-sǎa mân-jai ná, rao mâi yàak hâi ong-sǎa khít wâa tua-eeng dôi kwàa khon ùen",
+      "roman": "rao yàak hâi ong-sǎa mân-jai ná, rao mâi yàak hâi ong-sǎa khít wâa tua-eeng dôoi kwàa khon ùen",
       "ko": "옹사가 자신감을 가졌으면 좋겠어. 남들보다 부족하다고 생각하지 말았으면 해.",
       "vocab": [
         [
@@ -3758,7 +3757,7 @@ window.DRAMA_DATA["23point5"] = {
         ],
         [
           "ด้อยกว่า",
-          "dôi kwàa",
+          "dôoi kwàa",
           "~보다 못하다"
         ]
       ],
@@ -3973,7 +3972,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 58,
       "spk": "옹사 → 알파",
       "th": "หนูจะขอยืมแผ่นมาส์กหน้าพี่หน่อยอ่ะ พอดีว่าเดี๋ยวซันจะคอลมา",
-      "roman": "nǔu jà khǒo yuem phàen máak nâa phîi nòi à, phoo-dii wâa dǐao san jà khoo maa",
+      "roman": "nǔu jà khǒo yuem phàen máak nâa phîi nòoi à, phoo-dii wâa dǐao san jà khoo maa",
       "ko": "언니 마스크팩 좀 빌려줘. 마침 이따 썬이 영상통화 걸기로 했거든.",
       "vocab": [
         [
@@ -4288,7 +4287,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 811,
       "spk": "옹사",
       "th": "ถึงจะตะกุกตะกักไปซะหน่อย แต่จูบแรกแบบนี้โคตรจะโรแมนติกเลย",
-      "roman": "thǔeng jà tà-kùk-tà-kàk pai sá nòi, tàe jùup râek bàep níi khôot jà roo-maen-tìk loei",
+      "roman": "thǔeng jà tà-kùk-tà-kàk pai sá nòoi, tàe jùup râek bàep níi khôot jà roo-maen-tìk loei",
       "ko": "조금 어설프긴 했지만, 이런 첫 키스 진짜 너무 로맨틱해.",
       "vocab": [
         [
@@ -4423,7 +4422,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 764,
       "spk": "썬 → 옹사",
       "th": "เอาน่า ค่อย ๆ ฝึก เราฝึกตั้งหลายวีคแน่ะกว่าจะปั่นได้",
-      "roman": "ao nâa, khôi-khôi fùek, rao fùek tâng lǎai wíik nâe kwàa jà pàn dâi",
+      "roman": "ao nâa, khôoi-khôoi fùek, rao fùek tâng lǎai wíik nâe kwàa jà pàn dâi",
       "ko": "에이, 천천히 연습해. 나도 자전거 탈 수 있게 되기까지 몇 주나 연습했어.",
       "vocab": [
         [
@@ -5058,7 +5057,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 903,
       "spk": "알파 → 옹사",
       "th": "ดึกแล้ว กลับก่อนเหอะ พรุ่งนี้ค่อยมาใหม่",
-      "roman": "dùek láeo, klàp kòon hòe, phrûng-níi khôi maa mài",
+      "roman": "dùek láeo, klàp kòon hòe, phrûng-níi khôoi maa mài",
       "ko": "늦었어, 일단 들어가자. 내일 다시 오면 돼.",
       "vocab": [
         [
@@ -5268,7 +5267,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 408,
       "spk": "알파 → 옹사",
       "th": "ไม่เป็นไรนะ วันนี้ง้อไม่สำเร็จ พรุ่งนี้ค่อยมาง้อใหม่ก็ได้",
-      "roman": "mâi pen rai ná, wan-níi ngóo mâi sǎm-rèt, phrûng-níi khôi maa ngóo mài kô dâi",
+      "roman": "mâi pen rai ná, wan-níi ngóo mâi sǎm-rèt, phrûng-níi khôoi maa ngóo mài kô dâi",
       "ko": "괜찮아, 오늘 화해 못 했으면 내일 다시 달래러 오면 되지.",
       "vocab": [
         [
@@ -5593,7 +5592,7 @@ window.DRAMA_DATA["23point5"] = {
       "sec": 324,
       "spk": "썬 → 옹사",
       "th": "ไม่ได้เห็นโลกเป็นของตายสักหน่อย เห็นว่าเป็นของคู่กันต่างหาก",
-      "roman": "mâi dâi hěn lôok pen khǒong taai sàk nòi, hěn wâa pen khǒong khûu kan tàang-hàak",
+      "roman": "mâi dâi hěn lôok pen khǒong taai sàk nòoi, hěn wâa pen khǒong khûu kan tàang-hàak",
       "ko": "지구를 당연하게 여긴 게 아니야, 늘 함께하는 짝이라고 생각하는 거지.",
       "vocab": [
         [

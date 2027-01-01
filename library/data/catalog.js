@@ -246,9 +246,24 @@ window.LIBRARY_CATALOG = [
 
 window.LIBRARY_RESTRICTED_CATALOG = [
   {
-    "id": "my-safe-zone",
+    "id": "secret-of-us",
     "restricted": true,
     "folioNo": "No. 01",
+    "titleEn": "The Secret of Us",
+    "titleTh": "ใจซ่อนรัก",
+    "subtitle": "Fahlada & Earn · 6h 18m",
+    "epBadge": "8 EP · Full",
+    "spineColor": "#DFD5EA",
+    "cover": "./covers/secret-of-us.jpg",
+    "coverPos": "50% 28%",
+    "dataFile": "./data/secret-of-us.js",
+    "totalScenes": 224,
+    "totalPatterns": 50
+  },
+  {
+    "id": "my-safe-zone",
+    "restricted": true,
+    "folioNo": "No. 02",
     "titleEn": "My Safe Zone",
     "titleTh": "รักสุดท้าย",
     "subtitle": "Lin & Jane · 6h 05m",

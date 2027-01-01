@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["affair"] = {
   "id": "affair",
   "titleEn": "Affair The Series",
@@ -281,10 +280,10 @@ window.DRAMA_DATA["affair"] = {
     {
       "id": "07",
       "th": "ขอ~หน่อย(ได้ไหม)",
-      "roman": "khǒo ~ nòi (dâi mǎi)",
+      "roman": "khǒo ~ nòoi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까?",
-      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
-      "nuance": "หน่อย(nòi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
+      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
+      "nuance": "หน่อย(nòoi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
     },
     {
       "id": "08",
@@ -1044,17 +1043,17 @@ window.DRAMA_DATA["affair"] = {
       "sec": 724,
       "spk": "완 → 플렝",
       "th": "คุณเพลงช่วยเค้าหน่อยสิ หาแฟนให้เค้าหน่อยนะ",
-      "roman": "khun phleeng chûai kháo nòi sì, hǎa faen hâi kháo nòi ná",
+      "roman": "khun phleeng chûai kháo nòoi sì, hǎa faen hâi kháo nòoi ná",
       "ko": "플렝, 나 좀 도와줘. 나 애인 좀 구해 줘.",
       "vocab": [
         [
           "หน่อยสิ",
-          "nòi sì",
+          "nòoi sì",
           "좀 ~해 줘요"
         ],
         [
           "หน่อย",
-          "nòi",
+          "nòoi",
           "좀, 조금(부탁 완화)"
         ],
         [
@@ -1094,7 +1093,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "เปล่า",
-          "plào",
+          "plàao",
           "아니, 아무것도 아닌, 비어 있는"
         ]
       ],
@@ -1389,7 +1388,7 @@ window.DRAMA_DATA["affair"] = {
       "sec": 145,
       "spk": "완 → 플렝",
       "th": "ฟังเค้าหน่อยนะ เค้าขอร้อง",
-      "roman": "fang kháo nòi ná, kháo khǒo-róong",
+      "roman": "fang kháo nòoi ná, kháo khǒo-róong",
       "ko": "내 말 좀 들어 줘, 제발 부탁이야.",
       "vocab": [
         [
@@ -1399,7 +1398,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "หน่อย",
-          "nòi",
+          "nòoi",
           "좀, 조금(부탁 완화)"
         ],
         [
@@ -1559,7 +1558,7 @@ window.DRAMA_DATA["affair"] = {
       "sec": 467,
       "spk": "플렝 → 완",
       "th": "คุณไม่ได้จะมาเดินย่อยหรอกใช่ไหม",
-      "roman": "khun mâi dâi jà maa doen yôi ròok châi mǎi",
+      "roman": "khun mâi dâi jà maa doen yôoi ròok châi mǎi",
       "ko": "소화시키러 나온 거 아니지?",
       "vocab": [
         [
@@ -1569,7 +1568,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "เดินย่อย",
-          "doen yôi",
+          "doen yôoi",
           "소화시키려고 걷다, 산책하다"
         ],
         [
@@ -2054,7 +2053,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "เปล่า",
-          "plào",
+          "plàao",
           "아니, 아무것도 아닌, 비어 있는"
         ]
       ],
@@ -2069,7 +2068,7 @@ window.DRAMA_DATA["affair"] = {
       "sec": 411,
       "spk": "플렝 → 완",
       "th": "ก็ถ้ายังไม่หลับ ก็คุยเป็นเพื่อนหน่อยสิ เค้านอนไม่หลับ",
-      "roman": "kô thâa yang mâi làp, kô khui pen phûean nòi sì, kháo noon mâi làp",
+      "roman": "kô thâa yang mâi làp, kô khui pen phûean nòoi sì, kháo noon mâi làp",
       "ko": "아직 안 자는 거면 말동무 좀 해 줘. 나 잠이 안 와.",
       "vocab": [
         [
@@ -2084,7 +2083,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "หน่อยสิ",
-          "nòi sì",
+          "nòoi sì",
           "좀 ~해 줘요"
         ],
         [
@@ -2434,7 +2433,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ],
         [
@@ -2609,7 +2608,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "เข้มแข็ง",
-          "khêem-khǎeng",
+          "khêm-khǎeng",
           "강인하다"
         ],
         [
@@ -2634,7 +2633,7 @@ window.DRAMA_DATA["affair"] = {
       "sec": 177,
       "spk": "완 → 플렝",
       "th": "ร้องออกมาเลย เค้าจะเป็นคนคอยเช็ดน้ำตาให้คุณเอง",
-      "roman": "róong òok maa loei, kháo jà pen khon khooi chét nám-taa hâi khun eeng",
+      "roman": "róong òok maa loei, kháo jà pen khon khooi chét náam-taa hâi khun eeng",
       "ko": "그냥 소리 내서 울어. 내가 네 눈물 다 닦아 줄게.",
       "vocab": [
         [
@@ -3204,7 +3203,7 @@ window.DRAMA_DATA["affair"] = {
       "vocab": [
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ],
         [
@@ -3589,12 +3588,12 @@ window.DRAMA_DATA["affair"] = {
       "sec": 1070,
       "spk": "플렝 → 완",
       "th": "คุณอย่าปล่อยให้เรื่องในอดีต มาทำร้ายหัวใจคุณอีกเลยนะ",
-      "roman": "khun yàa plòi hâi rûeang nai à-dìit maa tham-ráai hǔa-jai khun ìik loei ná",
+      "roman": "khun yàa plòoi hâi rûeang nai à-dìit maa tham-ráai hǔa-jai khun ìik loei ná",
       "ko": "다시는 과거의 일 때문에 네 마음이 다치게 두지 마.",
       "vocab": [
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "~하게 내버려 두다"
         ],
         [
@@ -4464,7 +4463,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "เปล่า",
-          "plào",
+          "plàao",
           "아니, 아무것도 아닌, 비어 있는"
         ],
         [
@@ -4679,7 +4678,7 @@ window.DRAMA_DATA["affair"] = {
       "vocab": [
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ],
         [
@@ -5264,7 +5263,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ],
         [
@@ -5714,7 +5713,7 @@ window.DRAMA_DATA["affair"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ],
         [

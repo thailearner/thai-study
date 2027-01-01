@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["girl-rules"] = {
   "id": "girl-rules",
   "titleEn": "Girl Rules",
@@ -594,9 +593,9 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "25",
       "th": "~เกินไป / ~ไปหน่อย",
-      "roman": "~koen pai / ~pai nòi",
+      "roman": "~koen pai / ~pai nòoi",
       "ko": "너무 ~하다 / 조금 지나치다",
-      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòi, 좀 ~하다)",
+      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòoi, 좀 ~하다)",
       "nuance": "정도가 적정선을 넘었음을 지적하는 표현. เกินไป는 직설적으로 '지나치다'고 말하고, ไปหน่อย는 หน่อย를 더해 완곡하게 '좀 과하다'고 표현."
     },
     {
@@ -1048,7 +1047,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 67,
       "spk": "밤비 → 프림",
       "th": "รู้มั้ยว่าฉันโคตรคิดถึงแกเลย",
-      "roman": "rúu mǎi wâa chǎn khôt khít-thǔeng kae loei",
+      "roman": "rúu mǎi wâa chǎn khôot khít-thǔeng kae loei",
       "ko": "내가 너 진짜 얼마나 보고 싶었는지 알아?",
       "vocab": [
         [
@@ -1058,7 +1057,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "โคตร",
-          "khôt",
+          "khôot",
           "엄청, 진짜(구어)"
         ],
         [
@@ -1899,7 +1898,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 689,
       "spk": "밤비 → 프림",
       "th": "ถ่ายให้หน่อยไม่ได้เหรอ แกเป็นคนเดียวที่รู้มุมดี ๆ ของฉันเสมอเลยนะ",
-      "roman": "thàai hâi nòi mâi dâi rǒe, kae pen khon diao thîi rúu mum dii-dii khǒong chǎn sà-mǒe loei ná",
+      "roman": "thàai hâi nòoi mâi dâi rǒe, kae pen khon diao thîi rúu mum dii-dii khǒong chǎn sà-mǒe loei ná",
       "ko": "사진 좀 찍어 주면 안 돼? 내 예쁜 각도를 늘 제일 잘 아는 건 너뿐이잖아.",
       "vocab": [
         [
@@ -1955,7 +1954,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 114,
       "spk": "프래우 → 민",
       "th": "พี่มินไม่ต้องเกร็งนะพี่ ปล่อยชิลๆ ตามสบายได้เลย",
-      "roman": "phîi min mâi tông kreng ná phîi, plòi chiu-chiu taam sà-baai dâi loei",
+      "roman": "phîi min mâi tông kreng ná phîi, plòoi chiu-chiu taam sà-baai dâi loei",
       "ko": "민 언니 긴장하지 마요, 편하게 힘 빼고 계시면 돼요.",
       "vocab": [
         [
@@ -2292,7 +2291,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR158",
       "pair": "chacha-kornya",
-      "p": "05",
+      "p": "34",
       "ep": 3,
       "part": 4,
       "vid": "t-0CyIwwX80",
@@ -2339,7 +2338,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR160",
       "pair": "prim-bambi",
-      "p": "21",
+      "p": "22",
       "ep": 4,
       "part": 1,
       "vid": "daXnghV3VeU",
@@ -2496,7 +2495,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 225,
       "spk": "민 → 프래우",
       "th": "ให้เวลาพี่หน่อย พี่อยากมั่นใจจริงๆ",
-      "roman": "hâi wee-laa phîi nòi, phîi yàak mân-jai jing-jing",
+      "roman": "hâi wee-laa phîi nòoi, phîi yàak mân-jai jing-jing",
       "ko": "언니한테 시간 좀 줘, 정말 확실히 확신하고 싶어서 그래.",
       "vocab": [
         [
@@ -2522,7 +2521,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 225,
       "spk": "민 → 프래우",
       "th": "พี่รู้ แต่แกก็อย่าเพิ่งกดดันพี่ ให้เวลาพี่หน่อย",
-      "roman": "phîi rúu, tàe kae kô yàa-phôeng kòt-dan phîi, hâi wee-laa phîi nòi",
+      "roman": "phîi rúu, tàe kae kô yàa-phôeng kòt-dan phîi, hâi wee-laa phîi nòoi",
       "ko": "언니도 알아, 근데 너도 너무 압박하지 마. 언니한테 시간 좀 줘.",
       "vocab": [
         [
@@ -2532,7 +2531,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "หน่อย",
-          "nòi",
+          "nòoi",
           "좀(부탁 완화)"
         ]
       ],
@@ -2704,7 +2703,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 225,
       "spk": "프래우 → 민",
       "th": "พี่มิน แพรวอยากให้พี่รู้ไว้นะว่าพี่โคตรเจ๋งเลย",
-      "roman": "phîi min, phraeo yàak hâi phîi rúu wái ná wâa phîi khôt jěng loei",
+      "roman": "phîi min, phraeo yàak hâi phîi rúu wái ná wâa phîi khôot jěng loei",
       "ko": "민 언니, 언니 진짜 엄청 멋지다는 걸 알아 뒀으면 좋겠어요.",
       "vocab": [
         [
@@ -2714,7 +2713,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "โคตรเจ๋ง",
-          "khôt jěng",
+          "khôot jěng",
           "진짜 멋지다(구어)"
         ]
       ],
@@ -2886,7 +2885,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 276,
       "spk": "밤비 → 프림",
       "th": "ถ้าสักวันหนึ่งเราพร้อมกันจริงๆ เราค่อยกลับมาคบกันใหม่ก็ได้ แต่วันนี้เราเป็นเพื่อนกันดีกว่า",
-      "roman": "thâa sàk wan nueng rao phróom kan jing-jing, rao khôi klàp maa khóp kan mài kô-dâi, tàe wan níi rao pen phûean kan dii kwàa",
+      "roman": "thâa sàk wan nueng rao phróom kan jing-jing, rao khôoi klàp maa khóp kan mài kô-dâi, tàe wan níi rao pen phûean kan dii kwàa",
       "ko": "언젠가 우리가 진짜 준비가 되면 그때 다시 사귀어도 돼. 근데 오늘은 친구로 지내는 게 낫겠다.",
       "vocab": [
         [
@@ -2939,7 +2938,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 570,
       "spk": "샤샤 → 꺼야",
       "th": "จะไม่ขอบคุณเราหน่อยเหรอที่หางานเงินเยอะให้แบบเนี้ย",
-      "roman": "jà mâi khòop-khun rao nòi rǒe thîi hǎa ngaan ngoen yóe hâi bàep nía",
+      "roman": "jà mâi khòop-khun rao nòoi rǒe thîi hǎa ngaan ngoen yóe hâi bàep nía",
       "ko": "이렇게 돈 많이 주는 일 잡아 줬는데 고맙다는 말 한마디 안 해?",
       "vocab": [
         [
@@ -3162,7 +3161,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 288,
       "spk": "꺼야 → 밤비",
       "th": "แต่ที่เธอคอยตามหาเรื่องฉันแบบนี้ เพราะไม่มั่นใจหรือเปล่า",
-      "roman": "tàe thîi thoe khooi taam hǎa rûeang chǎn bàep níi, phró mâi mân-jai rǔe-plào",
+      "roman": "tàe thîi thoe khooi taam hǎa rûeang chǎn bàep níi, phró mâi mân-jai rǔe-plàao",
       "ko": "근데 네가 이렇게 자꾸 나한테 시비 거는 거, 자신 없어서 그런 거 아니야?",
       "vocab": [
         [
@@ -3177,7 +3176,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "หรือเปล่า",
-          "rǔe-plào",
+          "rǔe-plàao",
           "~인지 아닌지"
         ]
       ],
@@ -3271,12 +3270,12 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 406,
       "spk": "꺼야 → 샤샤",
       "th": "ขอโทษนะที่ปล่อยให้รอ คุยกับลูกค้าอยู่อ่ะ",
-      "roman": "khǒo-thôot ná thîi plòi hâi roo, khui kàp lûuk-kháa yùu â",
+      "roman": "khǒo-thôot ná thîi plòoi hâi roo, khui kàp lûuk-kháa yùu â",
       "ko": "기다리게 해서 미안해, 고객이랑 얘기하고 있었어.",
       "vocab": [
         [
           "ปล่อยให้รอ",
-          "plòi hâi roo",
+          "plòoi hâi roo",
           "기다리게 두다"
         ],
         [
@@ -3345,7 +3344,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 210,
       "spk": "프림 → 민",
       "th": "ให้เกียรติน้องเขาหน่อยดิ ต้องชัดเจนกับเขาหน่อยสิ",
-      "roman": "hâi kìat nóong khǎo nòi dì, tông chát-jeen kàp khǎo nòi sì",
+      "roman": "hâi kìat nóong khǎo nòoi dì, tông chát-jeen kàp khǎo nòoi sì",
       "ko": "동생 좀 존중해 줘. 관계를 확실하게 해 줘야지.",
       "vocab": [
         [
@@ -3658,7 +3657,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 428,
       "spk": "밤비 → 프림",
       "th": "แกยังให้โอกาสฉันได้เลย ทำไมไม่ลองให้โอกาสพ่อเขาดูหน่อยล่ะ",
-      "roman": "kae yang hâi oo-kàat chǎn dâi loei, tham-mai mâi loong hâi oo-kàat phôo khǎo duu nòi lâ",
+      "roman": "kae yang hâi oo-kàat chǎn dâi loei, tham-mai mâi loong hâi oo-kàat phôo khǎo duu nòoi lâ",
       "ko": "너 나한테도 기회를 줬잖아. 아버지께도 한번 기회를 드려 보는 건 어때?",
       "vocab": [
         [
@@ -3751,7 +3750,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 112,
       "spk": "프래우 → 민",
       "th": "แพรวขอโทษนะพี่ เมื่อกี้โมโหแรงไปหน่อยอ่ะ",
-      "roman": "phraeo khǒo-thôot ná phîi, mûea-kîi moo-hǒo raeng pai nòi â",
+      "roman": "phraeo khǒo-thôot ná phîi, mûea-kîi moo-hǒo raeng pai nòoi â",
       "ko": "언니 죄송해요, 아까 제가 너무 심하게 화냈어요.",
       "vocab": [
         [
@@ -3766,7 +3765,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "แรงไปหน่อย",
-          "raeng pai nòi",
+          "raeng pai nòoi",
           "좀 지나치게 세다"
         ]
       ],
@@ -4305,7 +4304,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR192",
       "pair": "prim-bambi",
-      "p": "41",
+      "p": "39",
       "ep": 7,
       "part": 3,
       "vid": "OyghV4SB9xk",
@@ -4482,7 +4481,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR198",
       "pair": "prim-min",
-      "p": "29",
+      "p": "31",
       "ep": 7,
       "part": 4,
       "vid": "0tUsxpxGgoI",
@@ -4597,7 +4596,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 814,
       "spk": "민 → 프래우",
       "th": "แบตสำรองมีมั้ย ถ้าไม่มีจะซื้อให้ / ไม่เป็นไร เดี๋ยวแพรวซื้อเอง พี่มินมีอะไรหรือเปล่า",
-      "roman": "bàet sǎm-roong mii mǎi, thâa mâi mii jà súe hâi / mâi pen rai, dǐao phraeo súe eeng, phîi min mii à-rai rǔe-plào",
+      "roman": "bàet sǎm-roong mii mǎi, thâa mâi mii jà súe hâi / mâi pen rai, dǐao phraeo súe eeng, phîi min mii à-rai rǔe-plàao",
       "ko": "보조배터리 있어? 없으면 사 줄게. / 괜찮아요, 제가 직접 살게요. 민 언니 무슨 일 있어요?",
       "vocab": [
         [
@@ -4612,7 +4611,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "มีอะไรหรือเปล่า",
-          "mii à-rai rǔe-plào",
+          "mii à-rai rǔe-plàao",
           "무슨 일 있어요?"
         ]
       ],
@@ -4763,14 +4762,14 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR203",
       "pair": "prim-bambi",
-      "p": "38",
+      "p": "11",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
       "sec": 814,
       "spk": "프림 → 애리",
       "th": "ถ้าเศร้าอ่ะ ระบายออกมาให้หมดเลยได้นะ ให้เวลากับมันแล้วค่อยฮึด",
-      "roman": "thâa sâo à, rá-baai òok maa hâi mòt loei dâi ná, hâi wee-laa kàp man láeo khôi húet",
+      "roman": "thâa sâo à, rá-baai òok maa hâi mòt loei dâi ná, hâi wee-laa kàp man láeo khôoi húet",
       "ko": "슬프면 다 털어놔도 돼. 충분히 시간을 두고 나서 다시 힘내면 돼.",
       "vocab": [
         [
@@ -4789,7 +4788,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR204",
       "pair": "prim-bambi",
-      "p": "23",
+      "p": "09",
       "ep": 8,
       "part": 2,
       "vid": "vCTs24dUWcU",
@@ -4873,12 +4872,12 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 229,
       "spk": "꺼야 → 샤샤",
       "th": "อย่าปล่อยให้คนเลวมันมีที่ยืนในสังคม ทุกคนพร้อมช่วยเธออยู่แล้ว เธอไม่ได้อยู่คนเดียว",
-      "roman": "yàa plòi hâi khon leo man mii thîi yuen nai sǎng-khom, thúk khon phróom chûai thoe yùu láeo, thoe mâi dâi yùu khon diao",
+      "roman": "yàa plòoi hâi khon leo man mii thîi yuen nai sǎng-khom, thúk khon phróom chûai thoe yùu láeo, thoe mâi dâi yùu khon diao",
       "ko": "나쁜 사람이 사회에 설 자리를 내주지 마. 다들 널 도울 준비가 돼 있어, 넌 혼자가 아니야.",
       "vocab": [
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "~하게 내버려 두다"
         ],
         [
@@ -4897,14 +4896,14 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "min-praew",
-      "p": "39",
+      "p": "37",
       "ep": 8,
       "part": 3,
       "vid": "H28BLji7KtQ",
       "sec": 381,
       "spk": "민 → 프래우",
       "th": "คือพี่ไม่ใช่ไม่อยากเปิดตัวแกเลยนะ พี่โคตรอยากบอกทุกคนว่าเราคบกัน",
-      "roman": "khue phîi mâi châi mâi yàak pòet-tua kae loei ná, phîi khôt yàak bòok thúk khon wâa rao khóp kan",
+      "roman": "khue phîi mâi châi mâi yàak pòet-tua kae loei ná, phîi khôot yàak bòok thúk khon wâa rao khóp kan",
       "ko": "언니가 널 공개하기 싫은 게 전혀 아니야, 우리 사귄다고 다들한테 말하고 싶어 죽겠어.",
       "vocab": [
         [
@@ -5091,7 +5090,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 262,
       "spk": "크리스 → 꺼야",
       "th": "แล้วกับชาช่าเธอเขินแบบนี้ด้วยหรือเปล่า",
-      "roman": "láeo kàp chaa-châa thoe khǒen bàep níi dûai rǔe-plào",
+      "roman": "láeo kàp chaa-châa thoe khǒen bàep níi dûai rǔe-plàao",
       "ko": "그럼 샤샤랑 있을 때도 이렇게 부끄러워해?",
       "vocab": [
         [
@@ -5101,7 +5100,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "ด้วยหรือเปล่า",
-          "dûai rǔe-plào",
+          "dûai rǔe-plàao",
           "~도 마찬가지야?"
         ]
       ],
@@ -5252,7 +5251,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 691,
       "spk": "프림 → 밤비",
       "th": "ก็แค่อยากรู้เฉยๆ อ่ะว่ายังเหมือนเดิมอยู่หรือเปล่า",
-      "roman": "kô khâe yàak rúu chǒei-chǒei â wâa yang mǔean doem yùu rǔe-plào",
+      "roman": "kô khâe yàak rúu chǒei-chǒei â wâa yang mǔean doem yùu rǔe-plàao",
       "ko": "그냥 아직도 예전 그대로인지 궁금해서 물어본 거야.",
       "vocab": [
         [
@@ -5262,7 +5261,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "ยังเหมือนเดิมอยู่หรือเปล่า",
-          "yang mǔean doem yùu rǔe-plào",
+          "yang mǔean doem yùu rǔe-plàao",
           "아직 예전 그대로인지"
         ]
       ],
@@ -5329,7 +5328,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR206",
       "pair": "prim-bambi",
-      "p": "13",
+      "p": "01",
       "ep": 9,
       "part": 2,
       "vid": "x_SuoehHioQ",
@@ -5454,7 +5453,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR210",
       "pair": "min-praew",
-      "p": "48",
+      "p": "47",
       "ep": 9,
       "part": 2,
       "vid": "x_SuoehHioQ",
@@ -5527,7 +5526,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR213",
       "pair": "prim-bambi",
-      "p": "47",
+      "p": "20",
       "ep": 9,
       "part": 2,
       "vid": "x_SuoehHioQ",
@@ -5547,7 +5546,7 @@ window.DRAMA_DATA["girl-rules"] = {
     },
     {
       "pair": "chacha-bambi",
-      "p": "38",
+      "p": "40",
       "ep": 9,
       "part": 3,
       "vid": "UjdNgeL6DGM",
@@ -5809,7 +5808,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 308,
       "spk": "밤비 → 프림",
       "th": "แกดูแลฉันดีเกินไปหรือเปล่า / ก็ฉันกลัวแกเป็นอะไรไปอีกอ่ะ",
-      "roman": "kae duu-lae chǎn dii koen-pai rǔe-plào / kô chǎn klua kae pen à-rai pai ìik â",
+      "roman": "kae duu-lae chǎn dii koen-pai rǔe-plàao / kô chǎn klua kae pen à-rai pai ìik â",
       "ko": "너 나 너무 과하게 챙기는 거 아니야? / 네가 또 무슨 일 생길까 봐 무서워서 그래.",
       "vocab": [
         [
@@ -6176,7 +6175,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 386,
       "spk": "샤샤 → 꺼야",
       "th": "ขอแค่เข้านอนแล้วก็ตื่นเช้าไปวิ่งด้วยกันแบบนี้บ่อย ๆ ก็พอ",
-      "roman": "khǒo khâe khâo noon láeo kô tùen cháo pai wîng dûai-kan bàep níi bòi-bòi kô phoo",
+      "roman": "khǒo khâe khâo noon láeo kô tùen cháo pai wîng dûai-kan bàep níi bòoi-bòoi kô phoo",
       "ko": "그저 같이 잠들고 아침에 일어나 함께 달리기만 자주 할 수 있으면 충분해.",
       "vocab": [
         [
@@ -6248,7 +6247,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 438,
       "spk": "꺼야 → 샤샤",
       "th": "ดีแล้ว จะได้ใช้เวลาอยู่กับแม่บ้าง อย่าพูดแบบนี้ ให้โอกาสเขาหน่อย",
-      "roman": "dii láeo, jà-dâi chái wee-laa yùu kàp mâe bâang, yàa phûut bàep níi, hâi oo-kàat khǎo nòi",
+      "roman": "dii láeo, jà-dâi chái wee-laa yùu kàp mâe bâang, yàa phûut bàep níi, hâi oo-kàat khǎo nòoi",
       "ko": "잘됐네, 어머니랑 시간도 좀 보낼 수 있잖아. 그렇게 말하지 말고 기회 좀 드려 봐.",
       "vocab": [
         [
@@ -6587,7 +6586,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 52,
       "spk": "꺼야 → 프림",
       "th": "พี่กับพี่มินเป็นเพื่อนรักกันนะ สร้างบริษัทนี้มาด้วยกัน ที่พี่ได้เข้าชิงก็เพราะพี่ทำมาด้วยกัน นะ ง้อพี่มินหน่อยเหอะ",
-      "roman": "phîi kàp phîi min pen phûean rák kan ná, sâang bòo-rì-sàt níi maa dûai-kan, thîi phîi dâi khâo-ching kô phró phîi tham maa dûai-kan, ná ngóo phîi min nòi hòe",
+      "roman": "phîi kàp phîi min pen phûean rák kan ná, sâang bòo-rì-sàt níi maa dûai-kan, thîi phîi dâi khâo-ching kô phró phîi tham maa dûai-kan, ná ngóo phîi min nòoi hòe",
       "ko": "언니랑 민 언니는 절친이잖아요, 이 회사도 같이 만들었고 후보에 오른 것도 함께 해낸 거잖아요. 민 언니 좀 달래 줘요.",
       "vocab": [
         [
@@ -6648,7 +6647,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR243",
       "pair": "chacha-kornya",
-      "p": "05",
+      "p": "29",
       "ep": 11,
       "part": 3,
       "vid": "J7jZNdRPyF0",
@@ -6674,7 +6673,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR244",
       "pair": "min-praew",
-      "p": "21",
+      "p": "20",
       "ep": 11,
       "part": 3,
       "vid": "J7jZNdRPyF0",
@@ -6702,7 +6701,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 343,
       "spk": "프래우 → 민",
       "th": "ได้ ถึงในใจจะค้านก็เถอะ แต่ค่อยพูดทีหลังแล้วกัน",
-      "roman": "dâi, thǔeng nai jai jà kháan kô thòe, tàe khôi phûut thii lǎng láeo-kan",
+      "roman": "dâi, thǔeng nai jai jà kháan kô thòe, tàe khôoi phûut thii lǎng láeo-kan",
       "ko": "알았어요, 속으론 반대해도 일단 나중에 말할게요.",
       "vocab": [
         [
@@ -6721,7 +6720,7 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR246",
       "pair": "prim-bambi",
-      "p": "27",
+      "p": "20",
       "ep": 11,
       "part": 3,
       "vid": "J7jZNdRPyF0",
@@ -6992,7 +6991,7 @@ window.DRAMA_DATA["girl-rules"] = {
       "sec": 591,
       "spk": "샤샤 → 밤비",
       "th": "การที่เราร้องไห้แล้วมีคนอยู่ข้างๆ เนี่ยมันรู้สึกดีนะ แต่ตอนที่เรามีความสุข ประสบความสำเร็จ มีคนที่เรารักอยู่ด้วยเนี่ย มันโคตรจะดีกว่าเลย",
-      "roman": "kaan-thîi rao róong-hâi láeo mii khon yùu khâang-khâang nîa man rúu-sùek dii ná, tàe toon thîi rao mii khwaam-sùk, prà-sòp khwaam-sǎm-rèt, mii khon thîi rao rák yùu dûai nîa, man khôt jà dii kwàa loei",
+      "roman": "kaan-thîi rao róong-hâi láeo mii khon yùu khâang-khâang nîa man rúu-sùek dii ná, tàe toon thîi rao mii khwaam-sùk, prà-sòp khwaam-sǎm-rèt, mii khon thîi rao rák yùu dûai nîa, man khôot jà dii kwàa loei",
       "ko": "울 때 옆에 누가 있어 주는 것도 좋지만, 행복하고 성공했을 때 사랑하는 사람이 곁에 있는 건 훨씬 더 좋아.",
       "vocab": [
         [
@@ -7002,7 +7001,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "โคตรจะดีกว่า",
-          "khôt jà dii kwàa",
+          "khôot jà dii kwàa",
           "훨씬 더 좋다"
         ]
       ],
@@ -7449,14 +7448,14 @@ window.DRAMA_DATA["girl-rules"] = {
     {
       "id": "GR257",
       "pair": "prim-bambi",
-      "p": "47",
+      "p": "09",
       "ep": 12,
       "part": 4,
       "vid": "O0uTfyJAKEA",
       "sec": 547,
       "spk": "밤비 ↔ 프림",
       "th": "แล้วถ้าแกต้องกอดฉันคนเดียวไปตลอดชีวิตอ่ะ ฉันไม่ให้แกกอดใครแล้วนะ / ได้สิ ฉันจะกอดแกแน่น ๆ ไม่ปล่อยให้ไปไหนเลย",
-      "roman": "láeo thâa kae tông kòot chǎn khon diao pai tà-lòot chii-wít à, chǎn mâi hâi kae kòot khrai láeo ná / dâi sì, chǎn jà kòot kae nâen-nâen mâi plòi hâi pai nǎi loei",
+      "roman": "láeo thâa kae tông kòot chǎn khon diao pai tà-lòot chii-wít à, chǎn mâi hâi kae kòot khrai láeo ná / dâi sì, chǎn jà kòot kae nâen-nâen mâi plòoi hâi pai nǎi loei",
       "ko": "평생 나만 안아 줘야 한다면 어떨 것 같아? 다른 사람 안는 건 안 돼. / 좋지, 어디도 못 가게 너만 꽉 안고 있을 거야.",
       "vocab": [
         [
@@ -7466,7 +7465,7 @@ window.DRAMA_DATA["girl-rules"] = {
         ],
         [
           "ไม่ปล่อย",
-          "mâi plòi",
+          "mâi plòoi",
           "놓지 않다"
         ]
       ],

@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["rollercoaster"] = {
   "id": "rollercoaster",
   "titleEn": "Rollercoaster the Series",
@@ -2769,7 +2768,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 119,
       "spk": "퓨어 → 로프트",
       "th": "ลองทำไปก่อน ประคองดีๆ ทำให้มันตรงกลางหน่อย",
-      "roman": "loong tham pai kòon, prà-khoong dii-dii, tham hâi man trong klaang nòi",
+      "roman": "loong tham pai kòon, prà-khoong dii-dii, tham hâi man trong klaang nòoi",
       "ko": "일단 한번 해 봐, 잘 받쳐 주고. 가운데로 좀 맞춰 봐.",
       "vocab": [
         [
@@ -2949,7 +2948,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 568,
       "spk": "에어 → 퓨어",
       "th": "แล้วคุณกินอะไรหรือยังคะ ยังเลยค่ะ แต่ไม่ค่อยหิวอ่ะ มาแต่ตัวก็พอนะ",
-      "roman": "láeo khun kin à-rai rǔe yang khá, yang loei khâ, tàe mâi khôi hǐu à, maa tàe tua kô phoo ná",
+      "roman": "láeo khun kin à-rai rǔe yang khá, yang loei khâ, tàe mâi khôoi hǐu à, maa tàe tua kô phoo ná",
       "ko": "밥은 먹었어요? 아직이요, 근데 별로 안 고파요. 빈손으로 몸만 와도 돼요.",
       "vocab": [
         [
@@ -2959,7 +2958,7 @@ window.DRAMA_DATA["rollercoaster"] = {
         ],
         [
           "ไม่ค่อย",
-          "mâi khôi",
+          "mâi khôoi",
           "별로 ~않다"
         ],
         [
@@ -3039,7 +3038,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 159,
       "spk": "에어 → 퓨어",
       "th": "ถึงจะเหนื่อยหน่อย แต่ก็แฮปปี้ใช่ไหมคะ",
-      "roman": "thǔeng jà nùeai nòi, tàe kô haep-pîi châi mǎi khá",
+      "roman": "thǔeng jà nùeai nòoi, tàe kô haep-pîi châi mǎi khá",
       "ko": "좀 힘들긴 해도 행복하죠?",
       "vocab": [
         [
@@ -3149,7 +3148,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 627,
       "spk": "퓨어 → 로프트",
       "th": "แล้วนี่หิวหรือยัง อืม ไม่ค่อยอ่ะ พี่เพียวจะว่ายน้ำต่อก็ได้นะคะ",
-      "roman": "láeo nîi hǐu rǔe yang, uem mâi khôi à, phîi phiao jà wâai-náam tòo kô dâi ná khá",
+      "roman": "láeo nîi hǐu rǔe yang, uem mâi khôoi à, phîi phiao jà wâai-náam tòo kô dâi ná khá",
       "ko": "배 안 고파? 응, 별로요. 퓨어 언니 더 수영하셔도 돼요.",
       "vocab": [
         [
@@ -3234,7 +3233,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 922,
       "spk": "로프트 → 퓨어",
       "th": "มาถึงขนาดนี้ละ จะถอยก็ไม่ได้ เหลือทางเดียวก็คงต้องปล่อยตัวไปกับมัน ยิ่งเสี่ยงก็ยิ่งตื่นเต้น",
-      "roman": "maa thǔeng khà-nàat níi lá, jà thǒi kô mâi dâi, lǔea thaang diao kô khong tông plòi tua pai kàp man, yîng sìang kô yîng tùen-tên",
+      "roman": "maa thǔeng khà-nàat níi lá, jà thǒi kô mâi dâi, lǔea thaang diao kô khong tông plòoi tua pai kàp man, yîng sìang kô yîng tùen-tên",
       "ko": "여기까지 왔는데 물러설 수도 없잖아요. 남은 길은 하나뿐, 그냥 몸을 맡기는 거죠. 위험할수록 더 짜릿해요.",
       "vocab": [
         [
@@ -3939,7 +3938,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 260,
       "spk": "에어 → 퓨어",
       "th": "พี่กำลังจะเคลียร์ตัวเอง มันอาจจะใช้เวลาสักหน่อย แต่ว่าเพียวรอพี่ได้ไหมคะ",
-      "roman": "phîi kam-lang jà khlia tua-eeng, man àat jà chái wee-laa sàk nòi, tàe wâa phiao roo phîi dâi mǎi khá",
+      "roman": "phîi kam-lang jà khlia tua-eeng, man àat jà chái wee-laa sàk nòoi, tàe wâa phiao roo phîi dâi mǎi khá",
       "ko": "언니가 지금 내 상황 정리하려고 해. 시간이 조금 걸릴 수도 있겠지만, 퓨어가 언니 기다려 줄 수 있을까?",
       "vocab": [
         [
@@ -4084,7 +4083,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 46,
       "spk": "에어 → 퓨어",
       "th": "เพียว พี่ต้องแต่งงานกับเขา พี่ปล่อยให้บริษัทของคุณพ่อพี่เป็นแบบนั้นไม่ได้",
-      "roman": "phiao, phîi tông tàeng-ngaan kàp khǎo, phîi plòi hâi boo-rí-sàt khǒong khun phôo phîi pen bàep nán mâi dâi",
+      "roman": "phiao, phîi tông tàeng-ngaan kàp khǎo, phîi plòoi hâi boo-rí-sàt khǒong khun phôo phîi pen bàep nán mâi dâi",
       "ko": "퓨어야, 언니는 그 사람이랑 결혼해야 해. 아버지 회사를 저렇게 내버려 둘 순 없어.",
       "vocab": [
         [
@@ -4094,7 +4093,7 @@ window.DRAMA_DATA["rollercoaster"] = {
         ],
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "내버려 두다"
         ],
         [
@@ -4669,7 +4668,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 210,
       "spk": "로프트 → 퓨어",
       "th": "อยู่กับเราอ่ะ ไม่จำเป็นต้องทำตัวเข้มแข็งตลอดเวลาก็ได้",
-      "roman": "yùu kàp rao à, mâi jam-pen tông tham tua khêem-khǎeng tà-lòot wee-laa kô dâi",
+      "roman": "yùu kàp rao à, mâi jam-pen tông tham tua khêm-khǎeng tà-lòot wee-laa kô dâi",
       "ko": "나랑 있을 때는 항상 강한 척할 필요 없어요.",
       "vocab": [
         [
@@ -4679,7 +4678,7 @@ window.DRAMA_DATA["rollercoaster"] = {
         ],
         [
           "เข้มแข็ง",
-          "khêem-khǎeng",
+          "khêm-khǎeng",
           "강하다 / 씩씩하다"
         ],
         [
@@ -4999,7 +4998,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 386,
       "spk": "퓨어 → 로프트",
       "th": "รับสายหน่อยได้ไหมอ่ะ อย่าเงียบไปแบบนี้ได้ไหม พี่อยากคุยกับเราจริงๆ นะ",
-      "roman": "ráp sǎai nòi dâi mǎi à, yàa ngîap pai bàep níi dâi mǎi, phîi yàak khui kàp rao jing-jing ná",
+      "roman": "ráp sǎai nòoi dâi mǎi à, yàa ngîap pai bàep níi dâi mǎi, phîi yàak khui kàp rao jing-jing ná",
       "ko": "전화 좀 받아 줄 수 있어? 이렇게 연락 끊지 말아 줄래? 언니가 너랑 정말 얘기하고 싶어.",
       "vocab": [
         [
@@ -5727,7 +5726,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "id": "RC182"
     },
     {
-      "p": "40",
+      "p": "11",
       "ep": 8,
       "part": 2,
       "vid": "9ljh96Jfw-8",
@@ -5934,7 +5933,7 @@ window.DRAMA_DATA["rollercoaster"] = {
       "sec": 210,
       "spk": "로프트 → 퓨어",
       "th": "พี่เพียวไม่ต้องขอโทษ ลอฟต์ต่างหากที่ต้องขอโทษ ที่ปล่อยให้เรื่องทุกอย่างมันบานปลายขนาดเนี้ย",
-      "roman": "phîi phiao mâi tông khǒo-thôot, lóoft tàang-hàak thîi tông khǒo-thôot, thîi plòi hâi rûeang thúk yàang man baan-plaai khà-nàat nía",
+      "roman": "phîi phiao mâi tông khǒo-thôot, lóoft tàang-hàak thîi tông khǒo-thôot, thîi plòoi hâi rûeang thúk yàang man baan-plaai khà-nàat nía",
       "ko": "퓨어 언니가 사과할 필요 없어요. 일이 이렇게 커지도록 내버려 둔 로프트가 오히려 사과해야죠.",
       "vocab": [
         [

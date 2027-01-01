@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["pluto"] = {
   "id": "pluto",
   "titleEn": "Pluto",
@@ -355,9 +354,9 @@ window.DRAMA_DATA["pluto"] = {
     {
       "id": "04",
       "th": "ค่อย ๆ~ขึ้น / ~ขึ้นเรื่อย ๆ",
-      "roman": "khôi-khôi~khûen / ~khûen rûeai-rûeai",
+      "roman": "khôoi-khôoi~khûen / ~khûen rûeai-rûeai",
       "ko": "서서히 / 점점 더 ~해지다",
-      "formula": "ค่อย ๆ (khôi-khôi, 천천히) + 동사/형용사 + ขึ้น (khûen) / + เรื่อย ๆ (rûeai-rûeai, 계속)",
+      "formula": "ค่อย ๆ (khôoi-khôoi, 천천히) + 동사/형용사 + ขึ้น (khûen) / + เรื่อย ๆ (rûeai-rûeai, 계속)",
       "nuance": "ค่อย ๆ(서서히)와 ขึ้น(변화 상승)·เรื่อย ๆ(끊임없이)가 결합해 상태나 감정이 시간을 두고 점진적으로 커지거나 나아짐을 표현."
     },
     {
@@ -443,9 +442,9 @@ window.DRAMA_DATA["pluto"] = {
     {
       "id": "15",
       "th": "ปล่อยให้~",
-      "roman": "plòi hâi~",
+      "roman": "plòoi hâi~",
       "ko": "~하게 내버려 두다 / 놓아주다",
-      "formula": "ปล่อยให้ (plòi hâi, ~하도록 두다) + 대상 + 동사/상태",
+      "formula": "ปล่อยให้ (plòoi hâi, ~하도록 두다) + 대상 + 동사/상태",
       "nuance": "어떤 상태가 되도록 방치하거나 막지 못했을 때, 또는 상대를 자유롭게 놓아주고 허용할 때 모두 쓰이는 사역·방임 구문."
     },
     {
@@ -732,7 +731,7 @@ window.DRAMA_DATA["pluto"] = {
   "scenes": [
     {
       "id": "PL071",
-      "p": "15",
+      "p": "47",
       "ep": 1,
       "part": 1,
       "vid": "dObc3WRi6TU",
@@ -794,7 +793,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 702,
       "spk": "옵움",
       "th": "พี่ไม่จำเป็นจะต้องรู้รายละเอียดหรอก",
-      "roman": "phîi mâi jam-pen jà tông rúu raai-lá-ìat ròk",
+      "roman": "phîi mâi jam-pen jà tông rúu raai-lá-ìat ròok",
       "ko": "언니가 세부 사항까지 알 필요는 없어.",
       "vocab": [
         [
@@ -1584,12 +1583,12 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 413,
       "spk": "아이운",
       "th": "ไม่เป็นไรหรอก ก็เมย์มองไม่เห็นนี่",
-      "roman": "mâi pen rai ròk, kô May mong mâi hěn nîi",
+      "roman": "mâi pen rai ròok, kô May mong mâi hěn nîi",
       "ko": "괜찮아, 메이는 안 보이잖아.",
       "vocab": [
         [
           "หรอก",
-          "ròk",
+          "ròok",
           "~아냐 (부드러운 어기조사)"
         ],
         [
@@ -1889,7 +1888,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 32,
       "spk": "아이운",
       "th": "เราว่ามันไม่ได้อยู่ที่ไอติมหรอก มันอยู่ที่เมย์ต่างหาก",
-      "roman": "rao wâa man mâi dâi yùu thîi ai-tim ròk, man yùu thîi May tàang-hàak",
+      "roman": "rao wâa man mâi dâi yùu thîi ai-tim ròok, man yùu thîi May tàang-hàak",
       "ko": "내 생각엔 아이스크림 때문이 아니라 메이 때문이지.",
       "vocab": [
         [
@@ -2349,12 +2348,12 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 386,
       "spk": "메이",
       "th": "อย่าปล่อยให้ตัวเองตัวเล็กลงอีกล่ะ",
-      "roman": "yàa plòi hâi tua-eng tua lék long ìik lâ",
+      "roman": "yàa plòoi hâi tua-eng tua lék long ìik lâ",
       "ko": "다시는 스스로를 작아지게 내버려 두지 마.",
       "vocab": [
         [
           "ปล่อยให้",
-          "plòi hâi",
+          "plòoi hâi",
           "~하게 내버려 두다"
         ],
         [
@@ -2984,7 +2983,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 706,
       "spk": "아이운",
       "th": "ขอโทษนะเมย์ เมย์รอเราอีกหน่อยนะ",
-      "roman": "khǒo-thôot ná May, May roo rao ìik nòi ná",
+      "roman": "khǒo-thôot ná May, May roo rao ìik nòoi ná",
       "ko": "미안해 메이, 조금만 더 기다려 줘.",
       "vocab": [
         [
@@ -2994,7 +2993,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "อีกหน่อย",
-          "ìik nòi",
+          "ìik nòoi",
           "조금만 더"
         ]
       ],
@@ -3334,7 +3333,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 576,
       "spk": "메이",
       "th": "รอวันที่อุ้มบอกเลิกแล้วปล่อยให้เมย์เป็นอิสระ",
-      "roman": "roo wan thîi Oom bòok lôek láeo plòi hâi May pen ìt-sà-rà",
+      "roman": "roo wan thîi Oom bòok lôek láeo plòoi hâi May pen ìt-sà-rà",
       "ko": "움이 이별을 말하고 날 자유롭게 놓아줄 날을 기다렸어.",
       "vocab": [
         [
@@ -4314,7 +4313,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 798,
       "spk": "메이",
       "th": "แค่เป็นอุ้มก็ไม่มีอะไรแย่ทั้งนั้น ค่อยรู้สึกอยากมีชีวิตอยู่ต่อหน่อย",
-      "roman": "khâe pen ûm kô mâi mii à-rai yâe tháng-nán, khôi rúu-sùek yàak mii chii-wít yùu tòo nòi",
+      "roman": "khâe pen ûm kô mâi mii à-rai yâe tháng-nán, khôoi rúu-sùek yàak mii chii-wít yùu tòo nòoi",
       "ko": "움이기만 하면 나쁜 건 아무것도 없어. 이제야 계속 살고 싶다는 마음이 좀 드네.",
       "vocab": [
         [
@@ -4437,14 +4436,14 @@ window.DRAMA_DATA["pluto"] = {
     },
     {
       "id": "PL140",
-      "p": "34",
+      "p": "22",
       "ep": 3,
       "part": 3,
       "vid": "GlfTc0zptuw",
       "sec": 109,
       "spk": "메이",
       "th": "งั้นอุ้มบอกเมย์เท่าที่อุ้มอยากให้เมย์รู้ก็ได้ค่ะ ไว้เมื่อไหร่ที่อุ้มอยากบอกเมย์ทุกอย่าง อุ้มค่อยบอก เมย์จะรอฟัง",
-      "roman": "ngán ûm bòok mee thâo thîi ûm yàak hâi mee rúu kô dâi khâ, wái mûea-rài thîi ûm yàak bòok mee thúk yàang, ûm khôi bòok, mee jà roo fang",
+      "roman": "ngán ûm bòok mee thâo thîi ûm yàak hâi mee rúu kô dâi khâ, wái mûea-rài thîi ûm yàak bòok mee thúk yàang, ûm khôoi bòok, mee jà roo fang",
       "ko": "그럼 나한테 말해 주고 싶은 만큼만 말해 줘도 돼요. 언젠가 모든 걸 말하고 싶어질 때 그때 말해 줘, 기다리고 있을게.",
       "vocab": [
         [
@@ -4454,7 +4453,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "ค่อยบอก",
-          "khôi bòok",
+          "khôoi bòok",
           "그때 가서 천천히 말하다"
         ],
         [
@@ -4597,7 +4596,7 @@ window.DRAMA_DATA["pluto"] = {
     },
     {
       "id": "PL146",
-      "p": "05",
+      "p": "33",
       "ep": 3,
       "part": 4,
       "vid": "_g-irx8fNIQ",
@@ -4727,7 +4726,7 @@ window.DRAMA_DATA["pluto"] = {
     },
     {
       "id": "PL151",
-      "p": "01",
+      "p": "05",
       "ep": 4,
       "part": 1,
       "vid": "-oaTxC9wY6A",
@@ -5074,7 +5073,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 47,
       "spk": "아이운",
       "th": "เมย์เป็นห่วงความรู้สึกพลอย แต่เราเป็นห่วงความรู้สึกเมย์ เราปล่อยให้พวกนั้นด่าเมย์โดยที่เราไม่รู้สึกอะไรไม่ได้",
-      "roman": "mee pen hùang khwaam rúu-sùek phlooi, tàe rao pen hùang khwaam rúu-sùek mee, rao plòi hâi phûak nán dàa mee dooi thîi rao mâi rúu-sùek à-rai mâi dâi",
+      "roman": "mee pen hùang khwaam rúu-sùek phlooi, tàe rao pen hùang khwaam rúu-sùek mee, rao plòoi hâi phûak nán dàa mee dooi thîi rao mâi rúu-sùek à-rai mâi dâi",
       "ko": "메이는 플로이 기분을 걱정하지만, 난 네 기분이 걱정돼. 걔들이 널 욕하게 두고 아무렇지 않을 순 없어.",
       "vocab": [
         [
@@ -5084,7 +5083,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "ปล่อยให้~ไม่ได้",
-          "plòi hâi~mâi dâi",
+          "plòoi hâi~mâi dâi",
           "~하게 내버려 둘 수 없다"
         ]
       ],
@@ -5349,7 +5348,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 66,
       "spk": "옵움",
       "th": "สู้สิ อย่าปล่อยให้ตัวเองอ่อนแอแบบนี้ กลับมาเป็นเมธาวีคนเดิม ถ้าทำได้ ฉันจะยอมเลิกกับเธอ",
-      "roman": "sûu sì, yàa plòi hâi tua-eeng òon-ae bàep níi, klàp maa pen mee-thaa-wii khon doem, thâa tham dâi, chǎn jà yoom lôek kàp thoe",
+      "roman": "sûu sì, yàa plòoi hâi tua-eeng òon-ae bàep níi, klàp maa pen mee-thaa-wii khon doem, thâa tham dâi, chǎn jà yoom lôek kàp thoe",
       "ko": "맞서 싸워, 이렇게 약해지도록 내버려 두지 마. 예전의 메타위로 돌아와. 그렇게 해내면 너랑 헤어져 줄게.",
       "vocab": [
         [
@@ -5879,7 +5878,7 @@ window.DRAMA_DATA["pluto"] = {
       "sec": 36,
       "spk": "아이운 (독백)",
       "th": "นิยายเรื่องนี้แต่งเพื่ออุทิศให้ความรักที่มีค่ามากพอให้เรากล้าปล่อยมือ",
-      "roman": "níi-yaai rûeang níi tàeng phûea ù-thít hâi khwaam-rák thîi mii khâa mâak phoo hâi rao klâa plòi mue",
+      "roman": "níi-yaai rûeang níi tàeng phûea ù-thít hâi khwaam-rák thîi mii khâa mâak phoo hâi rao klâa plòoi mue",
       "ko": "이 소설은 기꺼이 손을 놓아 줄 수 있을 만큼 값진 사랑에 바치는 이야기다.",
       "vocab": [
         [
@@ -5894,7 +5893,7 @@ window.DRAMA_DATA["pluto"] = {
         ],
         [
           "ปล่อยมือ",
-          "plòi mue",
+          "plòoi mue",
           "손을 놓다"
         ]
       ],

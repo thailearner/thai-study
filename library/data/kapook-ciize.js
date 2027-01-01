@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["kapook-ciize"] = {
   "id": "kapook-ciize",
   "titleEn": "Kapook•Ciize",
@@ -359,10 +358,10 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "03",
       "th": "ขอ~หน่อย(ได้ไหม)",
-      "roman": "khǒo ~ nòi (dâi mǎi)",
+      "roman": "khǒo ~ nòoi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까?",
-      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
-      "nuance": "หน่อย(nòi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
+      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
+      "nuance": "หน่อย(nòoi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
     },
     {
       "id": "04",
@@ -795,7 +794,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 821,
       "spk": "핌 → 팽",
       "th": "พูดตรงจัง โกหกสักนิดก็ได้ เจ็บนะรู้เปล่า",
-      "roman": "phûut trong jang, koo-hòk sàk nít kô dâi, jèp ná rúu plào",
+      "roman": "phûut trong jang, koo-hòk sàk nít kô dâi, jèp ná rúu plàao",
       "ko": "너무 솔직하네. 조금쯤은 거짓말해 줘도 되는데, 아픈 거 알아?",
       "vocab": [
         [
@@ -881,7 +880,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 50,
       "spk": "핌 → 짼",
       "th": "หนึ่งปีมันไม่มีความหมายเลยอ่ะ ทุกๆ อย่างเลยอ่ะ ร้านแรกที่เราเจอกัน ต้นไม้ต้นแรกที่เราซื้อด้วยกัน เขาลืมมันไปหมดแล้วอ่ะ",
-      "roman": "nùeng pii man mâi mii khwaam-mǎai loei â, thúk-thúk yàang loei â, ráan râek thîi rao joe kan, tôn-mái tôn râek thîi rao súe dûai kan, khǎo luem man pai mòt láeo â",
+      "roman": "nùeng pii man mâi mii khwaam-mǎai loei â, thúk-thúk yàang loei â, ráan râek thîi rao joe kan, tôn-máai tôn râek thîi rao súe dûai kan, khǎo luem man pai mòt láeo â",
       "ko": "1년이 아무 의미도 없었나 봐. 처음 만났던 가게도, 같이 샀던 첫 화분도 다 잊어버렸어.",
       "vocab": [
         [
@@ -891,7 +890,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
         ],
         [
           "ต้นไม้",
-          "tôn-mái",
+          "tôn-máai",
           "나무, 화분"
         ],
         [
@@ -940,7 +939,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 825,
       "spk": "짼 → 핌",
       "th": "ตอนนี้ไม่ได้ห่วงแล้ว แต่ที่ไม่อยากไปอ่ะ เพราะว่าหวงมากกว่า ถ้าหายเจ็บใจแล้วจะมีใครเก็บใจนี้ไปหรือเปล่า ฉันเจอก่อนด้วย",
-      "roman": "toon níi mâi dâi hùang láeo, tàe thîi mâi yàak pai â phró wâa hǔang mâak kwàa, thâa hǎai jèp-jai láeo jà mii khrai kèp jai níi pai rǔe plào, chǎn joe kòon dûai",
+      "roman": "toon níi mâi dâi hùang láeo, tàe thîi mâi yàak pai â phró wâa hǔang mâak kwàa, thâa hǎai jèp-jai láeo jà mii khrai kèp jai níi pai rǔe plàao, chǎn joe kòon dûai",
       "ko": "이젠 걱정돼서가 아니라 욕심이 나서 못 떠나겠어요. 상처가 아물고 나면 누가 그 마음을 가져갈지 모르잖아요. 내가 먼저 발견했는데.",
       "vocab": [
         [
@@ -1088,7 +1087,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC020",
       "work": "pluto",
-      "p": "16",
+      "p": "15",
       "ep": 9,
       "part": 1,
       "vid": "VXm8zPxC67I",
@@ -1545,12 +1544,12 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 597,
       "spk": "프림 ↔ 에어리",
       "th": "ถ้ามีอะไรให้พี่ช่วยอ่ะ บอกได้เลยนะ / แล้วหนูขอกอดพี่หน่อยได้มั้ย ตอนนี้หนูต้องการใครสักคนจริงๆ",
-      "roman": "thâa mii à-rai hâi phîi chûai â bòok dâi loei ná / láeo nǔu khǒo kòot phîi nòi dâi mǎi, toon níi nǔu tông-kaan khrai sàk khon jing-jing",
+      "roman": "thâa mii à-rai hâi phîi chûai â bòok dâi loei ná / láeo nǔu khǒo kòot phîi nòoi dâi mǎi, toon níi nǔu tông-kaan khrai sàk khon jing-jing",
       "ko": "도울 일 있으면 언제든 말해. / 그럼 언니 한 번만 안아도 될까요? 지금 누군가가 정말 필요해요.",
       "vocab": [
         [
           "ขอกอด...หน่อยได้มั้ย",
-          "khǒo kòot ... nòi dâi mǎi",
+          "khǒo kòot ... nòoi dâi mǎi",
           "좀 안아도 될까요?"
         ],
         [
@@ -1786,7 +1785,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 26,
       "spk": "프라우 → 땡꽈",
       "th": "เอ่อ แตงกวา ขอบคุณนะ แต่ว่าอันนี้มันน้ำพราวอ่ะ แล้วนั่นก็ที่นั่งพราวด้วย",
-      "roman": "oe taeng-kwaa khòop-khun ná, tàe wâa an níi man nám phraao â, láeo nân kô thîi-nâng phraao dûai",
+      "roman": "oe taeng-kwaa khòop-khun ná, tàe wâa an níi man náam phraao â, láeo nân kô thîi-nâng phraao dûai",
       "ko": "어, 땡꽈 고마운데 이건 프라우 음료예요. 그리고 저기도 프라우 자리고요.",
       "vocab": [
         [
@@ -1934,7 +1933,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
     {
       "id": "KC048",
       "work": "enemies",
-      "p": "20",
+      "p": "12",
       "ep": 6,
       "part": 1,
       "vid": "m7N0L1C0nig",
@@ -2133,7 +2132,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
       "sec": 410,
       "spk": "프라우 ↔ 땡꽈",
       "th": "คืนนั้นน่ะ ที่เราจูบ... / ไม่เป็นไร คืนนั้นคงเมาสินะ / เปล่านะ เราไม่ได้เมา / งั้นคงคิดว่าเราคือพี่ไวน์เหรอ",
-      "roman": "khuen nán nâ, thîi rao jùup... / mâi pen rai, khuen nán khong mao sì ná / plào ná, rao mâi dâi mao / ngán khong khít wâa rao khue phîi wai rǒe",
+      "roman": "khuen nán nâ, thîi rao jùup... / mâi pen rai, khuen nán khong mao sì ná / plàao ná, rao mâi dâi mao / ngán khong khít wâa rao khue phîi wai rǒe",
       "ko": "그날 밤에 우리가 키스한 거... / 괜찮아, 그날 밤엔 취했었나 보지. / 아니야, 나 안 취했었어. / 그럼 내가 와인 언니라고 생각한 거야?",
       "vocab": [
         [
@@ -2148,7 +2147,7 @@ window.DRAMA_DATA["kapook-ciize"] = {
         ],
         [
           "เปล่า",
-          "plào",
+          "plàao",
           "아니야 (부정)"
         ]
       ],

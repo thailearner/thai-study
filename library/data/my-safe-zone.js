@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["my-safe-zone"] = {
   "id": "my-safe-zone",
   "restricted": true,
@@ -282,10 +281,10 @@ window.DRAMA_DATA["my-safe-zone"] = {
     {
       "id": "21",
       "th": "ขอ~หน่อย / ขอ~",
-      "roman": "khǒo ~ nòi / khǒo~",
+      "roman": "khǒo ~ nòoi / khǒo~",
       "ko": "~ 좀 해 줘 / 부탁할게",
-      "formula": "ขอ (khǒo, 청하다) + 동사/명사 (+ หน่อย nòi, 좀)",
-      "nuance": "상대에게 허락·물건·행동을 요청하는 기본 구문. 문장 끝에 หน่อย(nòi, 조금)를 덧붙이면 부탁의 어감이 훨씬 부드럽고 친밀해짐."
+      "formula": "ขอ (khǒo, 청하다) + 동사/명사 (+ หน่อย nòoi, 좀)",
+      "nuance": "상대에게 허락·물건·행동을 요청하는 기본 구문. 문장 끝에 หน่อย(nòoi, 조금)를 덧붙이면 부탁의 어감이 훨씬 부드럽고 친밀해짐."
     },
     {
       "id": "22",
@@ -522,7 +521,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 808,
       "spk": "린 ↔ 제인",
       "th": "แต่ลินคิดถึงเจนนะ\nถ้าคิดถึงทำไมไม่ติดต่อมา ทำไมไม่โทรมา ถ้าจะโกหกก็ให้มันเนียนหน่อย",
-      "roman": "tàe lin khít-thǔeng jen ná\nthâa khít-thǔeng tham-mai mâi tìt-tòo maa, tham-mai mâi thoo maa, thâa jà koo-hòk kô hâi man nian nòi",
+      "roman": "tàe lin khít-thǔeng jen ná\nthâa khít-thǔeng tham-mai mâi tìt-tòo maa, tham-mai mâi thoo maa, thâa jà koo-hòk kô hâi man nian nòoi",
       "ko": "린 : 그래도 나 제인 보고 싶었어.\n제인 : 보고 싶었으면 왜 연락 안 했어? 왜 전화 안 했어? 거짓말할 거면 좀 티 안 나게 해."
     },
     {
@@ -786,7 +785,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 2249,
       "spk": "린 → 제인",
       "th": "นี่เจน จะไม่สนใจลินหน่อยเหรอ",
-      "roman": "nîi jen, jà mâi sǒn-jai lin nòi rǒe",
+      "roman": "nîi jen, jà mâi sǒn-jai lin nòoi rǒe",
       "ko": "저기 제인, 나한테 관심 좀 안 가져 줄 거야?"
     },
     {
@@ -1074,7 +1073,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 3931,
       "spk": "제인 → 린",
       "th": "ก็ดี แต่มันเร็วไปหน่อยไหม ถ้าจะคบคนนี้ให้ลืมเกดอะ",
-      "roman": "kô dii, tàe man reo pai nòi mǎi, thâa jà khóp khon níi hâi luem kèet à",
+      "roman": "kô dii, tàe man reo pai nòoi mǎi, thâa jà khóp khon níi hâi luem kèet à",
       "ko": "좋긴 한데, 케이트 잊으려고 이 사람이랑 사귀는 건 좀 이르지 않아?"
     },
     {
@@ -1098,7 +1097,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 4050,
       "spk": "제인 → 린",
       "th": "พรุ่งนี้ไปซื้อของทำไข่พะโล้เป็นเพื่อนหน่อยนะ",
-      "roman": "phrûng níi pai súe khǒong tham khài phá-lóo pen phûean nòi ná",
+      "roman": "phrûng níi pai súe khǒong tham khài phá-lóo pen phûean nòoi ná",
       "ko": "내일 카이팔로 재료 사러 같이 가 줘."
     },
     {
@@ -1122,7 +1121,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 4213,
       "spk": "제인 ↔ 린",
       "th": "มาทำไม กลางคืนไม่นอนเหรอ\nลืมถามว่านอกจากกล้องต้องเตรียมอะไรไปอีกไหม",
-      "roman": "maa tham-mai, klaang-khuen mâi noon rǒe\nluem thǎam wâa nôok-jàak klông tông triam à-rai pai ìik mǎi",
+      "roman": "maa tham-mai, klaang-khuen mâi noon rǒe\nluem thǎam wâa nôok-jàak klôong tông triam à-rai pai ìik mǎi",
       "ko": "제인 : 왜 왔어? 밤에 안 자?\n린 : 카메라 말고 또 챙겨 갈 거 있는지 물어보는 걸 깜빡해서."
     },
     {
@@ -1187,7 +1186,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
     },
     {
       "id": "MSZ_059",
-      "p": "06",
+      "p": "18",
       "ep": 2,
       "part": 1,
       "vid": "TIGPcIkWWIE",
@@ -1638,7 +1637,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 7978,
       "spk": "린 → 제인",
       "th": "อยากโกรธก็โกรธไปเลย จะไม่ฟังกันหน่อยเหรอว่าจะอธิบายอะไรบ้างอะ",
-      "roman": "yàak kròot kô kròot pai loei, jà mâi fang kan nòi rǒe wâa jà à-thí-baai à-rai bâang à",
+      "roman": "yàak kròot kô kròot pai loei, jà mâi fang kan nòoi rǒe wâa jà à-thí-baai à-rai bâang à",
       "ko": "화내고 싶으면 마음대로 해! 내 설명 좀 들어 보지도 않을 거야?"
     },
     {
@@ -1674,7 +1673,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 8709,
       "spk": "린 → 제인",
       "th": "เจน ลินขอคุยด้วยหน่อยได้ไหมอะ นี่เจนจะไม่คุยกับลินหน่อยเลยเหรอ",
-      "roman": "jen, lin khǒo khui dûai nòi dâi mǎi à, nîi jen jà mâi khui kàp lin nòi loei rǒe",
+      "roman": "jen, lin khǒo khui dûai nòoi dâi mǎi à, nîi jen jà mâi khui kàp lin nòoi loei rǒe",
       "ko": "제인, 얘기 좀 하면 안 돼? 정말 나랑 한마디도 안 할 거야?"
     },
     {
@@ -1710,7 +1709,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 8988,
       "spk": "제인 ↔ 린",
       "th": "ขอเวลาเจนหน่อยนะ\nลินให้เวลาเจนได้ แต่ลินจะไม่ยอมให้เจนหันหลังให้กับลินในสิ่งที่ลินไม่ได้ทำเด็ดขาด",
-      "roman": "khǒo wee-laa jen nòi ná\nlin hâi wee-laa jen dâi, tàe lin jà mâi yoom hâi jen hǎn lǎng hâi kàp lin nai sìng thîi lin mâi dâi tham dèt-khàat",
+      "roman": "khǒo wee-laa jen nòoi ná\nlin hâi wee-laa jen dâi, tàe lin jà mâi yoom hâi jen hǎn lǎng hâi kàp lin nai sìng thîi lin mâi dâi tham dèt-khàat",
       "ko": "제인 : 나한테 시간 좀 줘.\n린 : 시간은 줄 수 있어. 하지만 내가 하지도 않은 일로 등 돌리는 건 절대 용납 못 해."
     },
     {
@@ -1835,7 +1834,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
     },
     {
       "id": "MSZ_113",
-      "p": "02",
+      "p": "32",
       "ep": 4,
       "part": 1,
       "vid": "TIGPcIkWWIE",
@@ -1950,7 +1949,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 11381,
       "spk": "제인 ↔ 린",
       "th": "เพี้ยง หาย\nเพี้ยง รักลิน หลงลิน\nแค่นี้ก็รักจะแย่แล้ว",
-      "roman": "phîang, hǎai\nphîang, rák lin lǒng lin\nkhâe níi kô rák jà yâe láeo",
+      "roman": "phíang, hǎai\nphíang, rák lin lǒng lin\nkhâe níi kô rák jà yâe láeo",
       "ko": "제인 : 얍, 나아라.\n린 : 얍, 린한테 푹 빠져라.\n제인 : 지금도 미칠 만큼 사랑하고 있거든."
     },
     {
@@ -1998,7 +1997,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 11546,
       "spk": "린 → 제인",
       "th": "ลินมีเรื่องอยากจะขอให้เจนช่วย ถูสบู่ให้หน่อยได้ไหม ใส่เฝือกอาบไม่ถนัด",
-      "roman": "lin mii rûeang yàak jà khǒo hâi jen chûai, thǔu sà-bùu hâi nòi dâi mǎi, sài fùeak àap mâi thà-nàt",
+      "roman": "lin mii rûeang yàak jà khǒo hâi jen chûai, thǔu sà-bùu hâi nòoi dâi mǎi, sài fùeak àap mâi thà-nàt",
       "ko": "제인, 부탁 하나만 해도 돼? 비누칠 좀 해 줄래? 깁스해서 씻기가 불편해."
     },
     {
@@ -2082,7 +2081,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 12246,
       "spk": "린 → 제인",
       "th": "ขึ้นมานอนเป็นเพื่อนหน่อยสิ",
-      "roman": "khûen maa noon pen phûean nòi sì",
+      "roman": "khûen maa noon pen phûean nòoi sì",
       "ko": "올라와서 같이 누워 줘."
     },
     {
@@ -2190,7 +2189,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 13342,
       "spk": "제인 → 린",
       "th": "มีอะไร ยิ้มหน่อย ยิ้มให้แฟนหน่อยได้ไหม",
-      "roman": "mii à-rai, yím nòi, yím hâi faen nòi dâi mǎi",
+      "roman": "mii à-rai, yím nòoi, yím hâi faen nòoi dâi mǎi",
       "ko": "무슨 일 있어? 웃어 봐, 애인한테 한번 웃어 줄래?"
     },
     {
@@ -2334,7 +2333,7 @@ window.DRAMA_DATA["my-safe-zone"] = {
       "sec": 15083,
       "spk": "제인 → 린",
       "th": "ก็เพราะว่าคนถ่ายคือลินไง มีเหตุผลที่จะยิ้มให้กล้อง เพราะเหมือนเจนยิ้มให้ลิน",
-      "roman": "kô phró wâa khon thàai khue lin ngai, mii hèet-phǒn thîi jà yím hâi klông, phró mǔean jen yím hâi lin",
+      "roman": "kô phró wâa khon thàai khue lin ngai, mii hèet-phǒn thîi jà yím hâi klôong, phró mǔean jen yím hâi lin",
       "ko": "찍어 주는 사람이 린이니까 그렇지. 카메라 보고 웃을 이유가 생기잖아, 너한테 웃어 주는 것 같아서."
     },
     {

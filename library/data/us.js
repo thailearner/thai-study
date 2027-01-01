@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["us"] = {
   "id": "us",
   "titleEn": "Us",
@@ -379,10 +378,10 @@ window.DRAMA_DATA["us"] = {
     {
       "id": "07",
       "th": "ขอ~หน่อย(ได้ไหม)",
-      "roman": "khǒo ~ nòi (dâi mǎi)",
+      "roman": "khǒo ~ nòoi (dâi mǎi)",
       "ko": "~ 좀 부탁해 / ~해도 될까?",
-      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
-      "nuance": "หน่อย(nòi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
+      "formula": "ขอ (khǒo, 청하다) + 명사/동사 + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
+      "nuance": "หน่อย(nòoi, 조금)로 요청의 부담을 줄이고 ได้ไหม(dâi mǎi)로 상대의 의향을 물어 정중하고 부드럽게 부탁·허락을 구하는 일상 필수 패턴."
     },
     {
       "id": "08",
@@ -419,9 +418,9 @@ window.DRAMA_DATA["us"] = {
     {
       "id": "12",
       "th": "ช่วย~(ให้)~หน่อย(ได้ไหม)",
-      "roman": "chûai~(hâi)~nòi (dâi mǎi)",
+      "roman": "chûai~(hâi)~nòoi (dâi mǎi)",
       "ko": "~ 좀 도와줄래? / ~ 좀 해 줄 수 있어?",
-      "formula": "ช่วย (chûai, 돕다) + 동사 + (ให้ hâi) + หน่อย (nòi, 좀) (+ ได้ไหม dâi mǎi)",
+      "formula": "ช่วย (chûai, 돕다) + 동사 + (ให้ hâi) + หน่อย (nòoi, 좀) (+ ได้ไหม dâi mǎi)",
       "nuance": "상대에게 구체적인 도움을 청하는 공손하고 부드러운 부탁 구문. ช่วย와 หน่อย가 어우러져 명령이 아닌 협조 요청의 어감을 만듦."
     },
     {
@@ -555,9 +554,9 @@ window.DRAMA_DATA["us"] = {
     {
       "id": "29",
       "th": "~เกินไป / ~ไปหน่อย",
-      "roman": "~koen pai / ~pai nòi",
+      "roman": "~koen pai / ~pai nòoi",
       "ko": "너무 ~하다 / 조금 지나치다",
-      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòi, 좀 ~하다)",
+      "formula": "형용사/부사 + เกินไป (koen pai, 너무 지나치다) / ไปหน่อย (pai nòoi, 좀 ~하다)",
       "nuance": "정도가 적정선을 넘었음을 지적하는 표현. เกินไป는 직설적으로 '지나치다'고 말하고, ไปหน่อย는 หน่อย를 더해 완곡하게 '좀 과하다'고 표현."
     },
     {
@@ -619,9 +618,9 @@ window.DRAMA_DATA["us"] = {
     {
       "id": "37",
       "th": "ไม่ค่อย~",
-      "roman": "mâi khôi~",
+      "roman": "mâi khôoi~",
       "ko": "별로 ~하지 않다 / 그다지 ~않아",
-      "formula": "주어 + ไม่ค่อย (mâi khôi, 별로 ~않다) + 동사/형용사",
+      "formula": "주어 + ไม่ค่อย (mâi khôoi, 별로 ~않다) + 동사/형용사",
       "nuance": "단순 ไม่(mâi)처럼 단정적으로 부정하지 않고, 빈도나 정도가 낮음을 완곡하고 부드럽게 표현하는 부분 부정 부사."
     },
     {
@@ -739,8 +738,8 @@ window.DRAMA_DATA["us"] = {
       "sec": 191,
       "spk": "팸 → 독락",
       "th": "ไหมขัดฟันล่ะ ก็ใช้บ้างหรือเปล่า",
-      "roman": "mǎi khàt fan lâ kô chái bâang rǔe-plào",
-      "ko": "치실은요? 좀 쓰고 있어요?",
+      "roman": "mǎi khàt fan lâ kô chái bâang rǔe-plàao",
+      "ko": "치실은요? 좀 쓰기는 해요?",
       "vocab": [
         [
           "ไหมขัดฟัน",
@@ -824,7 +823,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 217,
       "spk": "독락 → 팸",
       "th": "ปกติพี่แพมไม่ค่อยพูดอ่ะ ชอบนิ่ง",
-      "roman": "pòk-kà-tì phîi phaem mâi-khôi phûut â chôop nîng",
+      "roman": "pòk-kà-tì phîi phaem mâi-khôoi phûut â chôop nîng",
       "ko": "평소에 팸 언니는 말을 잘 안 하잖아요, 무표정하게 있고.",
       "vocab": [
         [
@@ -889,7 +888,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 735,
       "spk": "독락 → 팸",
       "th": "เป็นอะไรหรือเปล่าคะพี่หมอ",
-      "roman": "pen à-rai rǔe-plào khá phîi mǒo",
+      "roman": "pen à-rai rǔe-plàao khá phîi mǒo",
       "ko": "선생님, 무슨 일 있으세요?",
       "vocab": [
         [
@@ -944,7 +943,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 59,
       "spk": "팸 → 독락",
       "th": "พี่มีอะไรอยากจะถามเราหน่อยอ่ะ",
-      "roman": "phîi mii à-rai yàak jà thǎam rao nòi â",
+      "roman": "phîi mii à-rai yàak jà thǎam rao nòoi â",
       "ko": "언니가 너한테 좀 물어보고 싶은 게 있어.",
       "vocab": [
         [
@@ -994,7 +993,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 104,
       "spk": "팸 → 독락",
       "th": "รักบอกพี่หน่อยสิ พี่สามารถไว้ใจพี่ชายรักได้ไหม",
-      "roman": "rák bòok phîi nòi sì phîi sǎa-mâat wái-jai phîi-chaai rák dâi mǎi",
+      "roman": "rák bòok phîi nòoi sì phîi sǎa-mâat wái-jai phîi-chaai rák dâi mǎi",
       "ko": "락, 언니한테 말해 줘. 언니가 락 오빠를 믿어도 될까?",
       "vocab": [
         [
@@ -1109,7 +1108,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 554,
       "spk": "독락 → 팸",
       "th": "ไม่ต้องก็ได้พี่แพม ลำบากเปล่าๆ",
-      "roman": "mâi tông kô-dâi phîi phaem lam-bàak plào-plào",
+      "roman": "mâi tông kô-dâi phîi phaem lam-bàak plàao-plàao",
       "ko": "안 데려다줘도 돼요 팸 언니, 괜히 번거롭잖아요.",
       "vocab": [
         [
@@ -1174,7 +1173,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 130,
       "spk": "팸 → 독락",
       "th": "กินหน่อยนะ กินของหวานๆ จะได้รู้สึกดีขึ้น",
-      "roman": "kin nòi ná kin khǒong-wǎan-wǎan jà-dâi rúu-sùek dii khûen",
+      "roman": "kin nòoi ná kin khǒong-wǎan-wǎan jà-dâi rúu-sùek dii khûen",
       "ko": "좀 먹어. 달달한 걸 먹어야 기분이 좀 나아지지.",
       "vocab": [
         [
@@ -1419,7 +1418,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 120,
       "spk": "독락 → 팸",
       "th": "รักคิดว่ากลิ่นวานิลลามันช่วยทำให้เราผ่อนคลายได้",
-      "roman": "rák khít wâa klìn waa-níi-laa man chûai tham-hâi rao phòn-khlaai dâi",
+      "roman": "rák khít wâa klìn waa-níi-laa man chûai tham-hâi rao phòon-khlaai dâi",
       "ko": "바닐라 향이 마음을 편안하게 풀어 주는 데 도움이 되는 것 같아요.",
       "vocab": [
         [
@@ -1444,7 +1443,7 @@ window.DRAMA_DATA["us"] = {
         ],
         [
           "ผ่อนคลาย",
-          "phòn-khlaai",
+          "phòon-khlaai",
           "긴장을 풀다"
         ]
       ],
@@ -1634,8 +1633,8 @@ window.DRAMA_DATA["us"] = {
       "sec": 707,
       "spk": "독락 → 팸",
       "th": "รีบไปหน่อย ปากเกือบพอง",
-      "roman": "rîip pai nòi pàak kùeap phoong",
-      "ko": "좀 너무 급하게 먹었어요, 입 데일 뻔했네.",
+      "roman": "rîip pai nòoi pàak kùeap phoong",
+      "ko": "좀 급하게 먹었더니 입 데일 뻔했네요.",
       "vocab": [
         [
           "รีบ",
@@ -2174,7 +2173,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 928,
       "spk": "독락 → 팸",
       "th": "แสงมันคงไม่พอมั้ง รักเห็นไม่ค่อยชัดเลยอ่ะ",
-      "roman": "sǎeng man khong mâi phoo máng rák hěn mâi-khôi chát loei â",
+      "roman": "sǎeng man khong mâi phoo máng rák hěn mâi-khôoi chát loei â",
       "ko": "빛이 좀 부족한가 봐요, 잘 안 보이네요.",
       "vocab": [
         [
@@ -2459,7 +2458,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 671,
       "spk": "팸 → 독락",
       "th": "ลุกไหวไหม ค่อยๆ นะ หนึ่ง สอง สาม",
-      "roman": "lúk wǎi mǎi khôi-khôi ná nùeng sǒong sǎam",
+      "roman": "lúk wǎi mǎi khôoi-khôoi ná nùeng sǒong sǎam",
       "ko": "일어설 수 있겠어? 천천히, 하나 둘 셋.",
       "vocab": [
         [
@@ -2599,7 +2598,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 16,
       "spk": "독락 → 팸",
       "th": "พี่แพม รักขอถามอะไรหน่อยสิ ทำไมพี่แพมถึงจูบรัก",
-      "roman": "phîi phaem rák khǒo thǎam à-rai nòi sì tham-mai phîi phaem thǔeng jùup rák",
+      "roman": "phîi phaem rák khǒo thǎam à-rai nòoi sì tham-mai phîi phaem thǔeng jùup rák",
       "ko": "팸 언니, 뭐 좀 물어봐도 돼요? 왜 언니가 저한테 키스했어요?",
       "vocab": [
         [
@@ -3244,7 +3243,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 247,
       "spk": "독락 → 팸",
       "th": "ที่พี่แพมเลิกกับพี่กวี เป็นเพราะรักเมาวันนั้นหรือเปล่าคะ",
-      "roman": "thîi phîi phaem lôek kàp phîi kà-wii pen phró rák mao wan nán rǔe-plào khá",
+      "roman": "thîi phîi phaem lôek kàp phîi kà-wii pen phró rák mao wan nán rǔe-plàao khá",
       "ko": "팸 언니가 카위 오빠랑 헤어진 거, 그날 제가 취해서 그런 건가요?",
       "vocab": [
         [
@@ -3499,7 +3498,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 243,
       "spk": "팸 → 독락",
       "th": "สักวันถ้าพี่มีรถ พี่จะขับให้รักนั่งบ่อยๆ นะ",
-      "roman": "sàk-wan thâa phîi mii rót phîi jà khàp hâi rák nâng bòi-bòi ná",
+      "roman": "sàk-wan thâa phîi mii rót phîi jà khàp hâi rák nâng bòoi-bòoi ná",
       "ko": "언젠가 언니가 차가 생기면, 너 태우고 자주 운전해 줄게.",
       "vocab": [
         [
@@ -3524,7 +3523,7 @@ window.DRAMA_DATA["us"] = {
         ],
         [
           "บ่อยๆ",
-          "bòi-bòi",
+          "bòoi-bòoi",
           "자주"
         ]
       ],
@@ -3729,7 +3728,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 380,
       "spk": "독락 → 팸",
       "th": "ถ้าพี่แพมยอมเข้าครัวทำอาหารให้รักกินบ่อยๆ รักก็จะลองเก็บไปพิจารณาดู",
-      "roman": "thâa phîi phaem yoom khâo khrua tham aa-hǎan hâi rák kin bòi-bòi rák kô jà loong kèp pai phí-jaa-rá-naa duu",
+      "roman": "thâa phîi phaem yoom khâo khrua tham aa-hǎan hâi rák kin bòoi-bòoi rák kô jà loong kèp pai phí-jaa-rá-naa duu",
       "ko": "팸 언니가 부엌에서 자주 요리해 주기로 하면, 한번 진지하게 고민해 볼게요.",
       "vocab": [
         [
@@ -4144,12 +4143,12 @@ window.DRAMA_DATA["us"] = {
       "sec": 58,
       "spk": "팸 → 독락",
       "th": "ไม่อยากปล่อย",
-      "roman": "mâi yàak plòi",
+      "roman": "mâi yàak plòoi",
       "ko": "놓기 싫어.",
       "vocab": [
         [
           "ปล่อย",
-          "plòi",
+          "plòoi",
           "놓아주다"
         ]
       ],
@@ -4164,7 +4163,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 814,
       "spk": "팸 → 독락",
       "th": "ก็พี่หนาวอ่ะ ขอซุกๆ หน่อยนะ",
-      "roman": "kô phîi nǎao â khǒo súk-súk nòi ná",
+      "roman": "kô phîi nǎao â khǒo súk-súk nòoi ná",
       "ko": "언니 추워서 그래, 좀 파고들게 해 줘.",
       "vocab": [
         [
@@ -4514,7 +4513,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 463,
       "spk": "독락 → 팸",
       "th": "เพื่อนที่ไหน สวยหรือเปล่า",
-      "roman": "phûean thîi-nǎi sǔai rǔe-plào",
+      "roman": "phûean thîi-nǎi sǔai rǔe-plàao",
       "ko": "어디 친구예요? 예뻐요?",
       "vocab": [
         [
@@ -4539,7 +4538,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 484,
       "spk": "팸 → 독락",
       "th": "แต่พี่ขี้หึงมากนะ รักก็ระวังไว้หน่อย",
-      "roman": "tàe phîi khîi-hǔeng mâak ná rák kô rá-wang wái nòi",
+      "roman": "tàe phîi khîi-hǔeng mâak ná rák kô rá-wang wái nòoi",
       "ko": "근데 언니 질투 엄청 많아. 너도 조심해 둬.",
       "vocab": [
         [
@@ -5114,7 +5113,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 360,
       "spk": "팸 → 독락",
       "th": "เครื่องเก่าพี่เองอ่ะ เอาไปใช้ก่อนนะ ค่อยเก็บเงินซื้อเครื่องใหม่ทีหลัง",
-      "roman": "khrûeang kào phîi eeng â ao pai chái kòon ná khôi kèp ngoen súe khrûeang mài thii-lǎng",
+      "roman": "khrûeang kào phîi eeng â ao pai chái kòon ná khôoi kèp ngoen súe khrûeang mài thii-lǎng",
       "ko": "언니가 쓰던 폰이야, 일단 먼저 쓰고 나중에 돈 모아서 새 폰 사.",
       "vocab": [
         [
@@ -5309,7 +5308,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 673,
       "spk": "독락 → 팸",
       "th": "ขอนอนต่ออีกหน่อยไม่ได้เหรอ",
-      "roman": "khǒo noon tòo ìik nòi mâi-dâi rǒe",
+      "roman": "khǒo noon tòo ìik nòoi mâi-dâi rǒe",
       "ko": "조금만 더 자면 안 돼요?",
       "vocab": [
         [
@@ -5454,7 +5453,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 1034,
       "spk": "팸 → 독락",
       "th": "ถ้ามีสาวคนไหนมาถามชื่ออีกอ่ะ ห้ามบอกนะ รู้เปล่า",
-      "roman": "thâa mii sǎao khon nǎi maa thǎam chûe ìik â hâam bòok ná rúu-plào",
+      "roman": "thâa mii sǎao khon nǎi maa thǎam chûe ìik â hâam bòok ná rúu-plàao",
       "ko": "다른 여자가 또 이름 물어보면 절대 말하지 마, 알았지?",
       "vocab": [
         [
@@ -5559,7 +5558,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 394,
       "spk": "독락 → 팸",
       "th": "พี่แพมโอเคไหม มีอะไรไม่สบายใจหรือเปล่า",
-      "roman": "phîi phaem oo-khee mǎi mii à-rai mâi sà-baai-jai rǔe-plào",
+      "roman": "phîi phaem oo-khee mǎi mii à-rai mâi sà-baai-jai rǔe-plàao",
       "ko": "팸 언니 괜찮아요? 마음 불편한 일 있어요?",
       "vocab": [
         [
@@ -5784,7 +5783,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 68,
       "spk": "독락 → 팸",
       "th": "รักว่าถ้าบ้านพี่แพมมีสัตว์เลี้ยงสักหน่อย น่าจะมีชีวิตชีวาขึ้นนะ",
-      "roman": "rák wâa thâa bâan phîi phaem mii sàt-líang sàk-nòi nâa-jà mii chii-wít chii-waa khûen ná",
+      "roman": "rák wâa thâa bâan phîi phaem mii sàt-líang sàk-nòoi nâa-jà mii chii-wít chii-waa khûen ná",
       "ko": "팸 언니 집에 반려동물이 좀 있으면 훨씬 생기가 돌 것 같아요.",
       "vocab": [
         [
@@ -6054,7 +6053,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 894,
       "spk": "독락 → 팸",
       "th": "พี่แพมหิวหรือเปล่า กินอะไรก่อนไหม",
-      "roman": "phîi phaem hǐu rǔe-plào kin à-rai kòon mǎi",
+      "roman": "phîi phaem hǐu rǔe-plàao kin à-rai kòon mǎi",
       "ko": "팸 언니 배고파요? 뭐 좀 먼저 드실래요?",
       "vocab": [
         [
@@ -6574,7 +6573,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 765,
       "spk": "독락 → 팸",
       "th": "ไม่ต้องมาแกล้งรักเลย ทำอะไรให้รักกินหน่อยสิคะ",
-      "roman": "mâi tông maa klâeng rák loei tham à-rai hâi rák kin nòi sì khá",
+      "roman": "mâi tông maa klâeng rák loei tham à-rai hâi rák kin nòoi sì khá",
       "ko": "놀리지 마요, 저 뭐 좀 만들어 주세요.",
       "vocab": [
         [
@@ -6774,7 +6773,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 612,
       "spk": "팸 → 독락",
       "th": "มองหน้าพี่ทำไม มีอะไรหรือเปล่าคะ",
-      "roman": "moong nâa phîi tham-mai mii à-rai rǔe-plào khá",
+      "roman": "moong nâa phîi tham-mai mii à-rai rǔe-plàao khá",
       "ko": "왜 언니 얼굴을 그렇게 쳐다봐? 무슨 일 있어?",
       "vocab": [
         [
@@ -7117,7 +7116,7 @@ window.DRAMA_DATA["us"] = {
     },
     {
       "id": "US200",
-      "p": "36",
+      "p": "48",
       "ep": 11,
       "part": 4,
       "vid": "3JJzwoy4JNk",
@@ -7634,7 +7633,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 621,
       "spk": "독락 → 팸",
       "th": "หนาวอ่ะ ขอกอดหน่อย",
-      "roman": "nǎao â khǒo kòot nòi",
+      "roman": "nǎao â khǒo kòot nòoi",
       "ko": "추워요, 좀 안아 주세요.",
       "vocab": [
         [
@@ -7979,12 +7978,12 @@ window.DRAMA_DATA["us"] = {
       "sec": 778,
       "spk": "독락 (독백)",
       "th": "หรือฉันควรจะปล่อยเรื่องนี้ไป ทำเป็นจำมันไม่ได้ ซ่อนมันไว้ในใจแค่คนเดียว",
-      "roman": "rǔe chǎn khuan jà plòi rûeang níi pai, tham pen jam man mâi dâi, sôon man wái nai jai khâe khon diao",
+      "roman": "rǔe chǎn khuan jà plòoi rûeang níi pai, tham pen jam man mâi dâi, sôon man wái nai jai khâe khon diao",
       "ko": "아니면 이 일을 그냥 흘려보내야 할까? 기억 안 나는 척, 혼자 마음속에만 숨겨 두고.",
       "vocab": [
         [
           "ปล่อย~ไป",
-          "plòi~pai",
+          "plòoi~pai",
           "~를 놓아주다, 흘려보내다"
         ],
         [
@@ -8034,12 +8033,12 @@ window.DRAMA_DATA["us"] = {
       "sec": 856,
       "spk": "독락 → 팸",
       "th": "รักขอถามอะไรหน่อยสิ ทำไมพี่แพมถึงจูบรัก",
-      "roman": "rák khǒo thǎam à-rai nòi sì, tham-mai phîi phaem thǔeng jùup rák",
+      "roman": "rák khǒo thǎam à-rai nòoi sì, tham-mai phîi phaem thǔeng jùup rák",
       "ko": "하나만 물어볼게요. 팸 언니, 왜 저한테 키스했어요?",
       "vocab": [
         [
           "ขอถามหน่อยสิ",
-          "khǒo thǎam nòi sì",
+          "khǒo thǎam nòoi sì",
           "좀 물어볼게요"
         ],
         [
@@ -8284,12 +8283,12 @@ window.DRAMA_DATA["us"] = {
       "sec": 483,
       "spk": "오트 ↔ 네네",
       "th": "แล้วถ้าทิ้ง คุณเนเน่จะกลับเท้าเปล่าเหรอคะ / ก็ดีกว่าทนใส่รองเท้าพังๆ",
-      "roman": "láeo thâa thíng, khun nee-nêe jà klàp tháao plào rǒe khá / kô dii kwàa thon sài roong-tháao phang-phang",
+      "roman": "láeo thâa thíng, khun nee-nêe jà klàp tháao plàao rǒe khá / kô dii kwàa thon sài roong-tháao phang-phang",
       "ko": "버리시면 맨발로 돌아가시려고요? / 망가진 구두를 참고 신는 것보단 낫죠.",
       "vocab": [
         [
           "เท้าเปล่า",
-          "tháao plào",
+          "tháao plàao",
           "맨발"
         ],
         [
@@ -8884,12 +8883,12 @@ window.DRAMA_DATA["us"] = {
       "sec": 135,
       "spk": "네네 → 오트",
       "th": "ชีวิตฉันไม่ค่อยมีคนดีๆ ผ่านเข้ามาหรอก",
-      "roman": "chii-wít chǎn mâi khôi mii khon dii-dii phàan khâo maa ròok",
+      "roman": "chii-wít chǎn mâi khôoi mii khon dii-dii phàan khâo maa ròok",
       "ko": "내 인생엔 좋은 사람들이 별로 스쳐 지나간 적이 없거든.",
       "vocab": [
         [
           "ไม่ค่อยมี",
-          "mâi khôi mii",
+          "mâi khôoi mii",
           "별로 없다"
         ],
         [
@@ -9309,7 +9308,7 @@ window.DRAMA_DATA["us"] = {
       "sec": 1073,
       "spk": "독락 ↔ 팸",
       "th": "ไม่ว่าจะไปอยู่บ้านใหม่กี่หลัง เค้าก็จะพาเตงไปด้วย รักที่สุดอ่ะ / นี่กวนพี่เหรอ / เปล่า รักไม่ได้กวนซะหน่อย",
-      "roman": "mâi wâa jà pai yùu bâan mài kìi lǎng, kháo kô jà phaa teng pai dûai, rák thîi-sùt à / nîi kuan phîi rǒe / plào, rák mâi dâi kuan sá nòi",
+      "roman": "mâi wâa jà pai yùu bâan mài kìi lǎng, kháo kô jà phaa teng pai dûai, rák thîi-sùt à / nîi kuan phîi rǒe / plàao, rák mâi dâi kuan sá nòoi",
       "ko": "새집에 몇 번을 이사 가든 널 꼭 데려갈 거야, 제일 사랑해! / 지금 언니 놀리는 거야? / 아니에요, 안 놀렸어요.",
       "vocab": [
         [

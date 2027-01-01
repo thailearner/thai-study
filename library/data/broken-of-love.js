@@ -1,4 +1,3 @@
-window.DRAMA_DATA = window.DRAMA_DATA || {};
 window.DRAMA_DATA["broken-of-love"] = {
   "id": "broken-of-love",
   "titleEn": "Broken of Love",
@@ -1514,7 +1513,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "sec": 11,
       "spk": "아리사 → 라린",
       "th": "เหนื่อยจังเลยอ่ะ ขอเติมคุณหนูหน่อยได้ไหมคะ",
-      "roman": "nùeai jang loei à, khǒo toem khun nǔu nòi dâi mǎi khá",
+      "roman": "nùeai jang loei à, khǒo toem khun nǔu nòoi dâi mǎi khá",
       "ko": "너무 피곤하네요. 아가씨 에너지 좀 충전해도 될까요?",
       "vocab": [
         [
@@ -1834,12 +1833,12 @@ window.DRAMA_DATA["broken-of-love"] = {
       "sec": 828,
       "spk": "아리사 → 라린",
       "th": "ฉันอยากให้สร้อยเส้นนี้เป็นตัวแทนของฉัน ในวันที่เราไม่ได้อยู่ข้างๆ กัน",
-      "roman": "chǎn yàak hâi sôi sên níi pen tua-thaen khǒong chǎn, nai wan thîi rao mâi dâi yùu khâang-khâang kan",
+      "roman": "chǎn yàak hâi sôoi sên níi pen tua-thaen khǒong chǎn, nai wan thîi rao mâi dâi yùu khâang-khâang kan",
       "ko": "우리가 곁에 함께 있지 못하는 날에도 이 목걸이가 내 대신이 되어주길 바라요.",
       "vocab": [
         [
           "สร้อย",
-          "sôi",
+          "sôoi",
           "목걸이"
         ],
         [
@@ -2689,7 +2688,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "sec": 93,
       "spk": "라린 → 아리사",
       "th": "แต่ว่าช่วงนี้ไม่ค่อยเห็นคุณขับรถแข่งแล้วอ่ะ แสดงว่าไม่ค่อยโกรธแล้วใช่ไหม",
-      "roman": "tàe-wâa chûang níi mâi khôi hěn khun khàp rót khàeng láeo à, sà-daeng wâa mâi khôi kròot láeo châi mǎi",
+      "roman": "tàe-wâa chûang níi mâi khôoi hěn khun khàp rót khàeng láeo à, sà-daeng wâa mâi khôoi kròot láeo châi mǎi",
       "ko": "근데 요즘은 레이싱카 타는 걸 잘 못 본 것 같아요. 이제 화가 많이 가라앉았다는 뜻이죠?",
       "vocab": [
         [
@@ -3059,12 +3058,12 @@ window.DRAMA_DATA["broken-of-love"] = {
       "sec": 121,
       "spk": "아리사 → 라린",
       "th": "ฉันต่อยมัน ต่อให้มันล้มฉันก็ไม่หยุด",
-      "roman": "chǎn tòi man, tòo hâi man lóm chǎn kô mâi yùt",
+      "roman": "chǎn tòoi man, tòo hâi man lóm chǎn kô mâi yùt",
       "ko": "그 애를 때렸어요. 설령 쓰러져도 멈추지 않았죠.",
       "vocab": [
         [
           "ต่อย",
-          "tòi",
+          "tòoi",
           "주먹으로 치다"
         ],
         [
@@ -3564,7 +3563,7 @@ window.DRAMA_DATA["broken-of-love"] = {
       "sec": 306,
       "spk": "라린 → 아리사",
       "th": "ฉันจะอยู่ข้างๆ คุณ ฉันจะอยู่ตรงนี้ ฉันจะไม่ไปไหน คุณพร้อมเมื่อไหร่ค่อยบอกฉันก็ได้ ฉันรอได้",
-      "roman": "chǎn jà yùu khâang-khâang khun, chǎn jà yùu trong níi, chǎn jà mâi pai nǎi, khun phróom mûea-rài khôi bòok chǎn kô dâi, chǎn roo dâi",
+      "roman": "chǎn jà yùu khâang-khâang khun, chǎn jà yùu trong níi, chǎn jà mâi pai nǎi, khun phróom mûea-rài khôoi bòok chǎn kô dâi, chǎn roo dâi",
       "ko": "당신 곁에 있을게요. 여기 있을게요, 어디도 안 가요. 준비되면 그때 말해 줘도 돼요. 기다릴 수 있어요.",
       "vocab": [
         [
