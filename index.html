@@ -1019,6 +1019,63 @@ footer{padding:13px 16px 16px;margin-top:12px}
   color:var(--text-muted);
   padding:8px 0 4px;
 }
+.daily-pill-btn.save-btn{
+  background:var(--accent);
+  color:var(--accent-text);
+  border-color:var(--accent);
+  font-weight:500;
+}
+.daily-pill-btn.save-btn:hover{opacity:.9;background:var(--accent)}
+.daily-save-backdrop{
+  position:fixed;inset:0;background:rgba(20,18,16,.62);
+  display:flex;align-items:center;justify-content:center;
+  padding:16px;z-index:1200;backdrop-filter:blur(3px);
+}
+.daily-save-backdrop.hidden{display:none}
+.daily-save-box{
+  width:100%;max-width:420px;max-height:92vh;overflow-y:auto;
+  background:var(--surface);border-radius:8px;border:1px solid var(--border-strong);
+  padding:16px;box-shadow:0 20px 50px rgba(0,0,0,.32);
+}
+.daily-save-head{
+  display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;
+}
+.daily-save-title{font-size:14px;font-weight:600;color:var(--text)}
+.daily-save-close{
+  background:none;border:none;font-size:22px;line-height:1;
+  color:var(--text-sub);cursor:pointer;padding:2px 6px;
+}
+.daily-save-opts{
+  display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:12px;
+}
+.daily-save-chip{
+  padding:5px 10px;border-radius:999px;font-size:11.5px;
+  border:1px solid var(--border-strong);background:var(--bg);color:var(--text-sub);
+  cursor:pointer;font-family:inherit;
+}
+.daily-save-chip.on{
+  background:var(--accent);color:var(--accent-text);border-color:var(--accent);font-weight:600;
+}
+.daily-save-frame{
+  background:var(--paper-warm);border:1px solid var(--border);border-radius:6px;
+  padding:10px;display:flex;justify-content:center;align-items:center;margin-bottom:12px;
+}
+#dailyCardPreviewImg{
+  max-width:100%;max-height:52vh;border-radius:3px;
+  box-shadow:0 8px 24px rgba(33,31,28,.18);display:block;
+}
+.daily-save-actions{display:flex;gap:8px}
+.daily-save-act{
+  flex:1;padding:11px 14px;border-radius:6px;font-size:13px;font-weight:600;
+  cursor:pointer;font-family:inherit;border:1px solid var(--accent);
+}
+.daily-save-act.primary{background:var(--accent);color:var(--accent-text)}
+.daily-save-act.secondary{background:var(--surface);color:var(--text)}
+.daily-save-toast{
+  text-align:center;font-size:11.5px;color:var(--accent-warm);
+  min-height:16px;margin-top:8px;
+}
+
 @media(max-width:420px){
   .daily-th-main{font-size:20.5px}
   .daily-home-th{font-size:15.5px}
@@ -1737,6 +1794,10 @@ footer{padding:13px 16px 16px;margin-top:12px}
         <span>천천히</span>
       </button>
       <button type="button" id="dailyToggleBtn" class="daily-pill-btn" onclick="toggleDailyReveal()">발음과 뜻 숨기기</button>
+      <button type="button" class="daily-pill-btn save-btn" onclick="openDailySaveModal()">
+        <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>이미지 저장</span>
+      </button>
     </div>
     <div id="dailyRevealBody">
       <div class="daily-divider"></div>
@@ -1756,6 +1817,31 @@ footer{padding:13px 16px 16px;margin-top:12px}
     <div id="dailyHiddenNote" class="daily-hidden-note hidden">태국어 문장만 먼저 소리 내어 읽어 본 뒤 [발음과 뜻 보기]를 눌러 확인해 보세요.</div>
   </article>
 </section>
+<div id="dailySaveModal" class="daily-save-backdrop hidden" role="dialog" aria-modal="true" aria-label="오늘의 일력 이미지 저장" onclick="if(event.target===this)closeDailySaveModal()">
+  <div class="daily-save-box">
+    <div class="daily-save-head">
+      <span class="daily-save-title">오늘의 카드 이미지 저장</span>
+      <button type="button" class="daily-save-close" onclick="closeDailySaveModal()" aria-label="닫기">&times;</button>
+    </div>
+    <div class="daily-save-opts">
+      <button type="button" class="daily-save-chip on" id="dailyOptR45" onclick="setDailyExportOpt('ratio','4:5')">피드 4:5</button>
+      <button type="button" class="daily-save-chip" id="dailyOptR916" onclick="setDailyExportOpt('ratio','9:16')">스토리 9:16</button>
+      <button type="button" class="daily-save-chip on" id="dailyOptCream" onclick="setDailyExportOpt('theme','cream')">아이보리</button>
+      <button type="button" class="daily-save-chip" id="dailyOptDark" onclick="setDailyExportOpt('theme','dark')">다크 차콜</button>
+      <button type="button" class="daily-save-chip on" id="dailyOptRom" onclick="toggleDailyExportRoman()">병음 포함</button>
+    </div>
+    <div class="daily-save-frame">
+      <img id="dailyCardPreviewImg" alt="일력 카드 미리보기">
+    </div>
+    <div class="daily-save-actions">
+      <button type="button" class="daily-save-act primary" onclick="downloadDailyCardPng()">PNG 저장하기</button>
+      <button type="button" class="daily-save-act secondary" id="dailyShareBtn" onclick="shareDailyCardPng()">공유</button>
+    </div>
+    <div class="daily-save-toast" id="dailySaveToast"></div>
+  </div>
+</div>
+<canvas id="dailyExportCanvas" class="hidden"></canvas>
+
 </main><footer>Thai Study | ㅇㅣㄹ ㅇㅕ</footer>
 <script src="./data-words.js"></script>
 <script src="./data-sentences.js"></script>
@@ -1841,7 +1927,7 @@ function renderFontCompare(tab='cons'){let el=document.getElementById('fcContent
 
 
 const _BACKUP_KEYS=['thaiStudyMyWords','thaiStudyWrong','thaiStudySentenceWrong','thaiStudyGrammarWrong','thaiStudyToneWrong','thaiStudySrs','thaiStudyMastered','thaiStudyHidePron','thaiStudyTtsMode','thaiStudyAutoPlay','thaiStudyLastWord','thaiStudyLastSent','thaiStudyTheme','thaiStudyStreak','thaiStudyHideMeaning','thaiStudySavedSents'];
-function exportStudyData(){let data={app:'ThaiStudy',version:'v69',exportedAt:new Date().toISOString(),storage:{}};let cnt=0;_BACKUP_KEYS.forEach(k=>{let v=localStorage.getItem(k);if(v!==null){data.storage[k]=v;cnt++}});let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');let d=new Date();let stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;a.href=URL.createObjectURL(blob);a.download=`thai-study-backup-${stamp}.json`;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(a.href),1000);alert(cnt?`학습 기록(${cnt}개 항목)을 JSON 파일로 백업했습니다!`:'저장된 기록이 아직 없어 빈 백업 파일을 생성했습니다.')}
+function exportStudyData(){let data={app:'ThaiStudy',version:'v70',exportedAt:new Date().toISOString(),storage:{}};let cnt=0;_BACKUP_KEYS.forEach(k=>{let v=localStorage.getItem(k);if(v!==null){data.storage[k]=v;cnt++}});let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');let d=new Date();let stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;a.href=URL.createObjectURL(blob);a.download=`thai-study-backup-${stamp}.json`;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(a.href),1000);alert(cnt?`학습 기록(${cnt}개 항목)을 JSON 파일로 백업했습니다!`:'저장된 기록이 아직 없어 빈 백업 파일을 생성했습니다.')}
 function importStudyData(input){let file=input&&input.files&&input.files[0];if(!file)return;let reader=new FileReader();reader.onload=()=>{try{let parsed=JSON.parse(reader.result);let st=parsed&&parsed.storage;if(!st||typeof st!=='object')throw new Error('invalid');if(!confirm('현재 브라우저의 학습 기록을 백업 파일 내용으로 덮어쓸까요?'))return;let restored=0;_BACKUP_KEYS.forEach(k=>{if(typeof st[k]==='string'){safeSet(k,st[k]);restored++}});_migrateOldSpellings();_ttsMode=(localStorage.getItem('thaiStudyTtsMode')==='device')?'device':'online';autoPlay=localStorage.getItem('thaiStudyAutoPlay')==='1';hidePron=localStorage.getItem('thaiStudyHidePron')==='1';hideMeaning=localStorage.getItem('thaiStudyHideMeaning')==='1';_applyTheme();_updateTtsBtn();_syncAutoPlayBtns();_syncHideMeaningBtn();applyPronVisibility();_updateResumeBtns();updateHome();refreshSrsBtn();alert(`학습 기록 ${restored}개 항목을 성공적으로 복원했습니다!`)}catch(e){alert('올바른 Thai Study 백업 JSON 파일이 아닙니다.')}finally{input.value=''}};reader.readAsText(file)}
 
 
@@ -2290,12 +2376,214 @@ function _getDayOfYear(dt){
   const start=new Date(dt.getFullYear(),0,1);
   return Math.floor((dt-start)/86400000)+1; // 1..366
 }
+let _dailyMmddMap=null;
+function _getDailyMmddMap(){
+  if(_dailyMmddMap)return _dailyMmddMap;
+  _dailyMmddMap={};
+  if(typeof dailyQuotes!=='undefined'&&Array.isArray(dailyQuotes)){
+    dailyQuotes.forEach(item=>{if(item&&item.mmdd)_dailyMmddMap[item.mmdd]=item;});
+  }
+  return _dailyMmddMap;
+}
 function _getDailyEntry(offset){
   if(typeof dailyQuotes==='undefined'||!Array.isArray(dailyQuotes)||!dailyQuotes.length)return null;
   const dt=_getDailyDateObj(offset);
   const doy=_getDayOfYear(dt);
-  const idx=(doy-1)%dailyQuotes.length;
-  return {dt,doy,q:dailyQuotes[idx]};
+  const yyyy=dt.getFullYear();
+  const mm=String(dt.getMonth()+1).padStart(2,'0');
+  const dd=String(dt.getDate()).padStart(2,'0');
+  const mmdd=`${mm}-${dd}`;
+  const ymd=`${yyyy}-${mmdd}`;
+  if(typeof dailyLunarOverrides!=='undefined'&&dailyLunarOverrides&&dailyLunarOverrides[ymd]){
+    return {dt,doy,mmdd,isLunar:true,q:dailyLunarOverrides[ymd]};
+  }
+  const map=_getDailyMmddMap();
+  const q=map[mmdd]||dailyQuotes[(doy-1)%dailyQuotes.length];
+  return {dt,doy,mmdd,isLunar:false,q};
+}
+const _DAILY_MON_EN=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
+const _dailyExportOpt={ratio:'4:5',theme:'cream',showRoman:true};
+let _dailyExportBlob=null;
+
+function _syncDailyExportChips(){
+  const r45=document.getElementById('dailyOptR45');
+  const r916=document.getElementById('dailyOptR916');
+  const tc=document.getElementById('dailyOptCream');
+  const td=document.getElementById('dailyOptDark');
+  const rm=document.getElementById('dailyOptRom');
+  if(r45)r45.classList.toggle('on',_dailyExportOpt.ratio==='4:5');
+  if(r916)r916.classList.toggle('on',_dailyExportOpt.ratio==='9:16');
+  if(tc)tc.classList.toggle('on',_dailyExportOpt.theme==='cream');
+  if(td)td.classList.toggle('on',_dailyExportOpt.theme==='dark');
+  if(rm)rm.classList.toggle('on',_dailyExportOpt.showRoman);
+}
+function setDailyExportOpt(k,v){
+  _dailyExportOpt[k]=v;
+  _syncDailyExportChips();
+  renderDailyCardCanvas();
+}
+function toggleDailyExportRoman(){
+  _dailyExportOpt.showRoman=!_dailyExportOpt.showRoman;
+  _syncDailyExportChips();
+  renderDailyCardCanvas();
+}
+function openDailySaveModal(){
+  const m=document.getElementById('dailySaveModal');
+  if(!m)return;
+  _dailyExportOpt.theme=document.body.classList.contains('dark')?'dark':'cream';
+  _syncDailyExportChips();
+  const toast=document.getElementById('dailySaveToast');
+  if(toast)toast.textContent='';
+  const sb=document.getElementById('dailyShareBtn');
+  if(sb)sb.style.display=(navigator.share&&navigator.canShare)?'block':'none';
+  m.classList.remove('hidden');
+  renderDailyCardCanvas();
+}
+function closeDailySaveModal(){
+  const m=document.getElementById('dailySaveModal');
+  if(m)m.classList.add('hidden');
+}
+function _wrapDailyCanvasLine(ctx,text,maxW,isThai){
+  const parts=isThai
+    ?(typeof Intl!=='undefined'&&Intl.Segmenter
+      ?Array.from(new Intl.Segmenter('th',{granularity:'word'}).segment(text),s=>s.segment)
+      :text.split(/(\s+)/))
+    :text.split(/(\s+)/);
+  const lines=[];let cur='';
+  for(const seg of parts){
+    const test=cur+seg;
+    if(ctx.measureText(test).width>maxW&&cur.trim()){
+      lines.push(cur.trim());
+      cur=seg.trimStart();
+    }else{
+      cur=test;
+    }
+  }
+  if(cur.trim())lines.push(cur.trim());
+  return lines;
+}
+async function renderDailyCardCanvas(){
+  const info=_getDailyEntry(_dailyOffset);
+  if(!info)return;
+  if(document.fonts&&document.fonts.ready)await document.fonts.ready;
+  const {dt,q}=info;
+  const W=1080;
+  const H=_dailyExportOpt.ratio==='9:16'?1920:1350;
+  const dark=_dailyExportOpt.theme==='dark';
+  const C=dark?{
+    bg:'#1D1B19',card:'#24211E',border:'rgba(245,239,230,0.16)',borderSoft:'rgba(245,239,230,0.09)',
+    ink:'#F6F2EA',sub:'#B8B0A4',accent:'#C9AE8B',badgeBg:'rgba(201,174,139,0.14)',badgeBorder:'rgba(201,174,139,0.30)'
+  }:{
+    bg:'#EFECE5',card:'#FAF8F4',border:'rgba(33,31,28,0.14)',borderSoft:'rgba(33,31,28,0.09)',
+    ink:'#211F1C',sub:'#6E685F',accent:'#7D644B',badgeBg:'#F1EDE6',badgeBorder:'rgba(33,31,28,0.13)'
+  };
+  const canvas=document.getElementById('dailyExportCanvas');
+  if(!canvas)return;
+  canvas.width=W;canvas.height=H;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle=C.bg;ctx.fillRect(0,0,W,H);
+
+  const padX=76,padY=_dailyExportOpt.ratio==='9:16'?150:84;
+  const cardW=W-padX*2,cardH=H-padY*2;
+  ctx.fillStyle=C.card;ctx.fillRect(padX,padY,cardW,cardH);
+  ctx.strokeStyle=C.border;ctx.lineWidth=2;ctx.strokeRect(padX,padY,cardW,cardH);
+  ctx.strokeStyle=C.borderSoft;ctx.lineWidth=1;ctx.strokeRect(padX+20,padY+20,cardW-40,cardH-40);
+
+  const headY=padY+96;
+  const monLabel=`${_DAILY_MON_EN[dt.getMonth()]} ${String(dt.getDate()).padStart(2,'0')}`;
+  ctx.textBaseline='middle';ctx.textAlign='left';
+  ctx.font='italic 600 34px "Cormorant Garamond", Georgia, serif';
+  ctx.fillStyle=C.accent;
+  ctx.fillText(monLabel,padX+64,headY);
+
+  const themeTxt=q.theme||'하루 한 줄';
+  ctx.font='500 24px "Noto Sans KR", sans-serif';
+  const tw=ctx.measureText(themeTxt).width;
+  const pillW=tw+40,pillH=46,pillX=padX+cardW-64-pillW,pillY=headY-pillH/2;
+  ctx.fillStyle=C.badgeBg;ctx.fillRect(pillX,pillY,pillW,pillH);
+  ctx.strokeStyle=C.badgeBorder;ctx.lineWidth=1.5;ctx.strokeRect(pillX,pillY,pillW,pillH);
+  ctx.textAlign='center';ctx.fillStyle=C.sub;
+  ctx.fillText(themeTxt,pillX+pillW/2,headY+1);
+
+  ctx.strokeStyle=C.borderSoft;ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(padX+64,headY+52);ctx.lineTo(padX+cardW-64,headY+52);ctx.stroke();
+
+  const maxTextW=cardW-148;
+  const thRaw=String(q.th||'').split(/\s*\/\s*/).map(s=>s.trim()).filter(Boolean);
+  const romRaw=String(q.roman||'').split(/\s*\/\s*/).map(s=>s.trim()).filter(Boolean);
+  const koRaw=String(q.ko||'').split(/\s*\/\s*/).map(s=>s.trim()).filter(Boolean);
+
+  const thSize=thRaw.length>=3?48:54,thLH=Math.round(thSize*1.62);
+  ctx.font=`500 ${thSize}px "Noto Serif Thai", "Sarabun", serif`;
+  const thLines=thRaw.flatMap(l=>_wrapDailyCanvasLine(ctx,l,maxTextW,true));
+
+  const romSize=31,romLH=48;
+  ctx.font=`italic 500 ${romSize}px "Cormorant Garamond", Georgia, serif`;
+  const romLines=_dailyExportOpt.showRoman?romRaw.flatMap(l=>_wrapDailyCanvasLine(ctx,l,maxTextW,false)):[];
+
+  const koSize=koRaw.length>=3?34:37,koLH=Math.round(koSize*1.72);
+  ctx.font=`700 ${koSize}px "Nanum Myeongjo", Georgia, serif`;
+  const koLines=koRaw.flatMap(l=>_wrapDailyCanvasLine(ctx,l,maxTextW,false));
+
+  const gapTR=_dailyExportOpt.showRoman?34:0,gapDT=52,gapDB=56;
+  const totalH=thLines.length*thLH+gapTR+romLines.length*romLH+gapDT+gapDB+koLines.length*koLH;
+  const topLim=headY+84,botLim=padY+cardH-165;
+  let y=topLim+Math.max(20,(botLim-topLim-totalH)/2);
+
+  ctx.textAlign='center';ctx.textBaseline='top';
+  ctx.fillStyle=C.ink;ctx.font=`500 ${thSize}px "Noto Serif Thai", "Sarabun", serif`;
+  for(const line of thLines){ctx.fillText(line,W/2,y);y+=thLH;}
+
+  if(_dailyExportOpt.showRoman&&romLines.length){
+    y+=gapTR;ctx.fillStyle=C.accent;ctx.font=`italic 500 ${romSize}px "Cormorant Garamond", Georgia, serif`;
+    for(const line of romLines){ctx.fillText(line,W/2,y);y+=romLH;}
+  }
+
+  y+=gapDT;ctx.strokeStyle=C.accent;ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(W/2-42,y);ctx.lineTo(W/2+42,y);ctx.stroke();
+  y+=gapDB;
+
+  ctx.fillStyle=C.ink;ctx.font=`700 ${koSize}px "Nanum Myeongjo", Georgia, serif`;
+  for(const line of koLines){ctx.fillText(line,W/2,y);y+=koLH;}
+
+  const footY=padY+cardH-92;
+  ctx.strokeStyle=C.borderSoft;ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(padX+64,footY-38);ctx.lineTo(padX+cardW-64,footY-38);ctx.stroke();
+
+  ctx.textBaseline='middle';ctx.textAlign='left';
+  ctx.font='400 22px "Nanum Myeongjo", Georgia, serif';ctx.fillStyle=C.sub;
+  ctx.fillText('하루 한 줄 태국어',padX+64,footY+6);
+  ctx.textAlign='right';ctx.font='400 22px "Noto Sans KR", sans-serif';ctx.fillStyle=C.accent;
+  ctx.fillText('ㅇ ㅣ ㄹ  ㅇ ㅕ',padX+cardW-64,footY+6);
+
+  const imgEl=document.getElementById('dailyCardPreviewImg');
+  if(imgEl)imgEl.src=canvas.toDataURL('image/png');
+  canvas.toBlob(b=>{_dailyExportBlob=b;},'image/png');
+}
+function downloadDailyCardPng(){
+  const info=_getDailyEntry(_dailyOffset);
+  if(!info)return;
+  const fname=`thai-daily-${info.mmdd.replace('-','')}.png`;
+  const canvas=document.getElementById('dailyExportCanvas');
+  if(!canvas)return;
+  canvas.toBlob(blob=>{
+    if(!blob)return;
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');
+    a.href=url;a.download=fname;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
+    const toast=document.getElementById('dailySaveToast');
+    if(toast)toast.textContent=`저장 완료! (${fname})`;
+  },'image/png');
+}
+async function shareDailyCardPng(){
+  const info=_getDailyEntry(_dailyOffset);
+  if(!info||!_dailyExportBlob||!navigator.share)return;
+  const file=new File([_dailyExportBlob],`thai-daily-${info.mmdd.replace('-','')}.png`,{type:'image/png'});
+  try{
+    await navigator.share({files:[file],title:'하루 한 줄 태국어',text:`${info.q.th}\n${info.q.ko}`});
+  }catch(e){}
 }
 function _escDailyHtml(s){
   return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -2405,7 +2693,7 @@ document.addEventListener('visibilitychange',()=>{
 });
 
 _migrateOldSpellings();_applyTheme();_syncHideMeaningBtn();updateWqModeDesc();
-_resetSearchInputs();window.addEventListener('pageshow',_resetSearchInputs);_updateTtsBtn();_syncAutoPlayBtns();applyPronVisibility();updateHome();(function(){function _bindSwipe(id,onL,onR){let el=document.getElementById(id);if(!el)return;let sx=0,sy=0,ok=false;el.addEventListener('touchstart',e=>{if(e.touches.length!==1){ok=false;return}let tg=e.target;if(tg&&tg.closest&&tg.closest('button,input,select,textarea,a'))return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;ok=true},{passive:true});el.addEventListener('touchend',e=>{if(!ok||!e.changedTouches.length)return;ok=false;let dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4){if(dx<0)onL();else onR()}},{passive:true})}_bindSwipe('wordSwipeStage',nextWord,prevWord);_bindSwipe('sentSwipeStage',nextSentence,prevSentence)})();try{history.replaceState({view:'home'},'','#home')}catch(e){}window.addEventListener('popstate',e=>{let m=document.getElementById('installModal');if(m&&!m.classList.contains('hidden')){m.classList.add('hidden');return}_navLock=true;try{let v=(e.state&&e.state.view)||'home';let base=v.split(':')[0];let sec=document.getElementById(base);if(!sec)base='home';if(v==='grammar:patterns'){show('grammar',true);let btns=document.querySelectorAll('#grammarTabs .tab-btn');showGrammarTab('patterns',btns[2]||null)}else{show(base,true)}}finally{_navLock=false}});
+_resetSearchInputs();window.addEventListener('pageshow',_resetSearchInputs);_updateTtsBtn();_syncAutoPlayBtns();applyPronVisibility();updateHome();(function(){function _bindSwipe(id,onL,onR){let el=document.getElementById(id);if(!el)return;let sx=0,sy=0,ok=false;el.addEventListener('touchstart',e=>{if(e.touches.length!==1){ok=false;return}let tg=e.target;if(tg&&tg.closest&&tg.closest('button,input,select,textarea,a'))return;sx=e.touches[0].clientX;sy=e.touches[0].clientY;ok=true},{passive:true});el.addEventListener('touchend',e=>{if(!ok||!e.changedTouches.length)return;ok=false;let dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4){if(dx<0)onL();else onR()}},{passive:true})}_bindSwipe('wordSwipeStage',nextWord,prevWord);_bindSwipe('sentSwipeStage',nextSentence,prevSentence)})();try{history.replaceState({view:'home'},'','#home')}catch(e){}window.addEventListener('keydown',e=>{if(e.key==='Escape')closeDailySaveModal();});window.addEventListener('popstate',e=>{let dm=document.getElementById('dailySaveModal');if(dm&&!dm.classList.contains('hidden')){dm.classList.add('hidden');return}let m=document.getElementById('installModal');if(m&&!m.classList.contains('hidden')){m.classList.add('hidden');return}_navLock=true;try{let v=(e.state&&e.state.view)||'home';let base=v.split(':')[0];let sec=document.getElementById(base);if(!sec)base='home';if(v==='grammar:patterns'){show('grammar',true);let btns=document.querySelectorAll('#grammarTabs .tab-btn');showGrammarTab('patterns',btns[2]||null)}else{show(base,true)}}finally{_navLock=false}});
 let _deferredInstall=null;function _isStandalone(){return window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true}function _syncInstallUi(){let r=document.getElementById('pwaInstallRow');if(!r)return;if(_isStandalone()){r.classList.add('hidden');return}r.classList.remove('hidden');let b=document.getElementById('pwaInstallBtn');if(b)b.textContent=_deferredInstall?'홈 화면에 앱 설치 (바로 설치)':'홈 화면에 앱 설치 방법'}window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();_deferredInstall=e;_syncInstallUi()});window.addEventListener('appinstalled',()=>{_deferredInstall=null;let r=document.getElementById('pwaInstallRow');if(r)r.classList.add('hidden');_showToast('홈 화면에 Thai Study 앱이 설치됐어요!',3200)});async function handlePwaInstall(){if(_deferredInstall){try{_deferredInstall.prompt();let ch=await _deferredInstall.userChoice;_deferredInstall=null;_syncInstallUi();if(ch&&ch.outcome==='accepted')_showToast('설치를 진행하고 있어요!',2600)}catch(e){openInstallModal()}}else{openInstallModal()}}function openInstallModal(){let m=document.getElementById('installModal');if(m)m.classList.remove('hidden')}function closeInstallModal(){let m=document.getElementById('installModal');if(m)m.classList.add('hidden')}_syncInstallUi();if(navigator.storage&&navigator.storage.persist){navigator.storage.persist().catch(()=>{})}if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').then(reg=>{reg.addEventListener('updatefound',()=>{let nw=reg.installing;if(!nw)return;nw.addEventListener('statechange',()=>{if(nw.state==='installed'&&navigator.serviceWorker.controller)_showToast('새 버전이 준비됐어요. 다음에 다시 열면 자동 적용돼요!',3600)})})}).catch(()=>{})})}
 
 </script></body></html>
